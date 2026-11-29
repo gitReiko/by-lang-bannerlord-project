@@ -1,6 +1,6 @@
 ---
 name: bannerlord-eoeamericas-review
-description: Review Empires of Europe Americas (EoE Americas, Europe Americas) and Americas WarSails Belarusian localization in this Bannerlord repository for source coverage, local glossary consistency, classical orthography, historical names, naval terminology, and runtime markup. Use for audits, proofreading, or consistency checks; apply fixes only when requested.
+description: Review Empires of Europe Americas (EoE Americas, Europe Americas) and Americas WarSails Belarusian localization in this Bannerlord repository for source coverage, local glossary consistency, classical orthography, historical names, naval terminology, runtime markup, and equivalent shared EoE 1700 strings. Use for audits, proofreading, or consistency checks; apply fixes only when requested.
 ---
 
 # Empires of Europe Americas localization review
@@ -31,6 +31,14 @@ Review historical personal and place names, cultures, factions, and male/female 
 Apply [the shared capitalization checks](../bannerlord-l10n-review/SKILL.md#review-capitalization-of-displayed-names): every significant visible word in displayed entity names takes a capital, including after grammatical tags and in each conditional branch. Include full/short labels, opaque IDs, and repeated inflected names in descriptions. Names of states, cultures, peoples, and their derived adjectives take capitals in prose; named states capitalize all significant components. Internal function words and generic mentions remain lowercase. Glossary case does not override these conventions.
 
 Check natural classical Belarusian, grammar, source meaning, and ASCII `'` (U+0027) for orthographic apostrophes within words and names; distinguish quotation marks and runtime syntax. General `troop/troops` uses inflected `ваяр/ваяры`, while troop-type names can have contextual wording. Consult `слоўнік зброі.txt` for equipment and firearms as an attested inventory with alternatives, subordinate to local context. For naval text, compare ship types, hulls, upgrades, rigging, gun counts, calibers, and units with the source and established local/Core usage. A review does not itself authorize dictionary edits.
+
+## Shared strings with EoE 1700
+
+Many entries are shared with `пераклады/Belarusian.EmpiresofEurope1700`. For shared wording or missing translations, compare Americas' English and BYc `core/` and `warsails/` tables with 1700's `пераклад/зыходнікі/` and `ModuleData/Languages/BYc/` directly, without a `core` subfolder. Include ordinary tables and `static_dll_string.xml` as relevant; a matching filename is not required.
+
+Match case-sensitive IDs first, then English text or meaning when keys differ. Compare both English sources, runtime tokens, grammatical role, historical/mechanical context, and the candidate translation before recommending reuse. Same-ID entries may have different English, and identical English can refer to distinct cultural ranks. Do not assume donor BYc text is translated or correct. Consult the [1700 glossary](<../../../пераклады/Belarusian.EmpiresofEurope1700/пераклад/тэрміны.txt>) to interpret donor choices; its plural filename and terminology do not replace Americas' `тэрмін.txt` or local meanings.
+
+Flag inconsistent Belarusian wording when meanings, contexts, and local terms are equivalent. Explain legitimate differences, including Americas-specific Indigenous, colonial, piracy, and WarSails contexts. Consulting 1700 does not expand editing scope: report relevant discrepancies there and change it only when authorized. If both projects are in scope, assess each against its own source, glossary, IDs, and runtime syntax.
 
 ## Technical and coverage checks
 
