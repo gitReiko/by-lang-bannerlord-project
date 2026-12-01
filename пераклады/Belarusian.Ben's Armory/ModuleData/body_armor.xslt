@@ -1,4 +1,4 @@
-﻿<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:output omit-xml-declaration="yes"/>
   <xsl:template match="@*|node()">
       <xsl:copy>
@@ -198,6 +198,130 @@
 
   <xsl:template match="Item[@id='bb_surcoat_gambeson_t2_heraldry']/@name">
     <xsl:attribute name="name">{=bb_surcoat_gambeson_t2_heraldry.name}[BUA] Surcoat over mail shirt T3 heraldry</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_tabard_belt']/@name">
+    <xsl:attribute name="name">{=bb_tabard_belt.name}[BUA] Tabard T3 girdle</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_jupon_long']/@name">
+    <xsl:attribute name="name">{=bb_jupon_long.name}[BUA] Combat Jupon long</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_jupon_short']/@name">
+    <xsl:attribute name="name">{=bb_jupon_short.name}[BUA] Combat Jupon short</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_jupon_sleeved']/@name">
+    <xsl:attribute name="name">{=bb_jupon_sleeved.name}[BUA] Combat Jupon sleeved</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_jupon_sleeved_t2']/@name">
+    <xsl:attribute name="name">{=bb_jupon_sleeved_t2.name}[BUA] Combat Jupon sleeved T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_jupon_royal_2']/@name">
+    <xsl:attribute name="name">{=bb_jupon_royal_2.name}[BUA] Combat Jupon Royal 2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_kastenbrust_t2']/@name">
+    <xsl:attribute name="name">{=bb_kastenbrust_t2.name}[BUA] Kastenbrust T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_kastenbrust_t1']/@name">
+    <xsl:attribute name="name">{=bb_kastenbrust_t1.name}[BUA] Kastenbrust T1</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_jupon_royal_2_breastplate']/@name">
+    <xsl:attribute name="name">{=bb_jupon_royal_2_breastplate.name}[BUA] Royal Jupon under Breastplate</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_coat_plates_t2']/@name">
+    <xsl:attribute name="name">{=bb_coat_plates_t2.name}[BUA] Coat of plates T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_coat_plates_t2_royal']/@name">
+    <xsl:attribute name="name">{=bb_coat_plates_t2_royal.name}[BUA] Coat of plates T2 Royal</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_tvrtko_tabard']/@name">
+    <xsl:attribute name="name">{=bb_tvrtko_tabard.name}[BUA] King Tvrtko Armor</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_purpoint_1']/@name">
+    <xsl:attribute name="name">{=bb_purpoint_1.name}[BUA] Purpoint</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_brigandine']/@name">
+    <xsl:attribute name="name">{=bb_brigandine.name}[BUA] Brigandine T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_brigandine_t2']/@name">
+    <xsl:attribute name="name">{=bb_brigandine_t2.name}[BUA] Brigandine T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_brigandine_t2_tc']/@name">
+    <xsl:attribute name="name">{=bb_brigandine_t2_tc.name}[BUA] Brigandine T2 Coloured</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_cuirass_tabard']/@name">
+    <xsl:attribute name="name">{=bb_cuirass_tabard.name}[BUA] Long Tabard over Cuirass</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_cuirass_tabard_heraldry']/@name">
+    <xsl:attribute name="name">{=bb_cuirass_tabard_heraldry.name}[BUA] Long Heraldic Tabard over Cuirass</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_cuirass_tabard_t2_heraldry']/@name">
+    <xsl:attribute name="name">{=bb_cuirass_tabard_t2_heraldry.name}[BUA] Long Heraldic Tabard over Cuirass T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_cuirass_tabard_tc']/@name">
+    <xsl:attribute name="name">{=bb_cuirass_tabard_tc.name}[BUA] Long Tabard over Cuirass coloured</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_cuirass_tabard_t2']/@name">
+    <xsl:attribute name="name">{=bb_cuirass_tabard_t2.name}[BUA] Long Tabard over Cuirass T2</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_maille_tabard']/@name">
+    <xsl:attribute name="name">{=bb_maille_tabard.name}[BUA] Tabard over maille shirt and jack chains</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_maille_tabard_heraldry']/@name">
+    <xsl:attribute name="name">{=bb_maille_tabard_heraldry.name}[BUA] Heraldic Tabard over maille shirt and jack chains</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_breastplate_mail_sleeve']/@name">
+    <xsl:attribute name="name">{=bb_breastplate_mail_sleeve.name}[BUA] Breastplate over sleeved mail</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_breastplate_mail_sleeve_gold']/@name">
+    <xsl:attribute name="name">{=bb_breastplate_mail_sleeve_gold.name}[BUA] Breastplate over sleeved mail trimmed</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_hrvoje_armor']/@name">
+    <xsl:attribute name="name">{=bb_hrvoje_armor.name}[BUA] Hrvoje Vukcic harness</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_gambeson_chains']/@name">
+    <xsl:attribute name="name">{=bb_gambeson_chains.name}[BUA] Gambeson with jack chains</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_gambeson_chains_tc']/@name">
+    <xsl:attribute name="name">{=bb_gambeson_chains_tc.name}[BUA] Gambeson with jack chains coloured</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_gambeson_breastplate_chains']/@name">
+    <xsl:attribute name="name">{=bb_gambeson_breastplate_chains.name}[BUA] Gambeson breastplate with jack chains</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_gambeson_breastplate_chains_tc']/@name">
+    <xsl:attribute name="name">{=bb_gambeson_breastplate_chains_tc.name}[BUA] Gambeson breastplate with jack chains</xsl:attribute>
+  </xsl:template>
+
+  <xsl:template match="Item[@id='bb_maille_hauberk']/@name">
+    <xsl:attribute name="name">{=bb_maille_hauberk.name}[BUA] Maille Hauberk</xsl:attribute>
   </xsl:template>
 
 </xsl:stylesheet>
