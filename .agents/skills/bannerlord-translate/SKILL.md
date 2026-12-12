@@ -19,6 +19,8 @@ Translate the requested game or mod text into natural Belarusian in classical or
 
 Always read `пераклады/Belarusian.Core/пераклад/тэрміны.txt` as the shared glossary.
 
+Always read [the preferred word forms](<../../../слоўнікі/пераважныя словаформы.txt>) before translating or correcting text in any project. Each `first = second` entry means use the second (right-hand) form instead of the first (left-hand) form: `зьяднаны = з'яднаны` requires `з'яднаны`. These explicit user preferences take precedence over general classical-orthography rules, glossary spellings, and existing translations. Preserve the intended meaning and use the grammatically appropriate inflection and capitalization; apply replacements only to visible text within the requested scope.
+
 For weapons, armor, protective clothing, shields, ammunition, equipment parts, and horse equipment, also read the repository-root [equipment dictionary](<../../../слоўнік зброі.txt>). This is an inventory of attested translations, not a standardized glossary: preserve its alternatives and use the selected project's glossary and context to choose the translation. Do not treat the first listed variant as approved.
 
 When adding or correcting such terminology in a translation, update `слоўнік зброі.txt` with any new English term or Belarusian variant actually used in the edited `BYc` output. Keep all existing variants until the user requests standardization; record the project, BYc-relative file, and localization ID for each added variant. Search for duplicates before appending. Retain attested spelling; distinguish inflected source forms and questionable correspondences from alternative lemmas.
@@ -76,6 +78,7 @@ After editing:
 - Confirm that placeholders, conditionals, markup tags, and escaped entities required by each source string remain present in its translation.
 - Search the changed target text for unintended English remnants, but treat proper names, product names, abbreviations, and code tokens as possible valid exceptions.
 - Re-read the changed strings in context for classical orthography, grammar, register, and glossary consistency.
+- Check the changed visible text against `слоўнікі/пераважныя словаформы.txt` and use the right-hand forms wherever an applicable left-hand form occurs.
 - Check orthographic apostrophes in changed visible text: they must be ASCII `'` (U+0027), including in names. Flag or correct typographic substitutes within the authorized scope without altering quotation marks or runtime syntax.
 - Compare displayed names with their source entries and verify every significant visible word is capitalized according to the naming rule above, including names preceded by markup and each conditional branch. Check full and short names together and confirm consistent capitalization of repeated and inflected names in descriptions; an initial-letter-only check does not satisfy this verification.
 - Report the files changed, the checks run, and any ambiguous terms that still need a human decision.
