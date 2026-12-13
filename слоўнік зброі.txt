@@ -18,7 +18,7 @@ EN_template, зыходнікаў ці XSLT таго самага праекту
 Для кожнага варыянту пазначаны прыклад ужываньня; гэта ня поўны сьпіс усіх аднолькавых назваў.
 
 Прааналізавана 570 XML-файлаў BYc; 18401 назваў з пазнакамі ў 34 праектах.
-У слоўніку: 502 ангельскія тэрміны; 728 беларускіх адпаведнікаў (разам з паўторамі паміж тэрмінамі).
+У слоўніку: 507 ангельскіх тэрмінаў; 733 беларускія адпаведнікі (разам з паўторамі паміж тэрмінамі).
 
 ========================================================================
 ЗБРОЯ І БОЕПРЫПАСЫ
@@ -288,6 +288,9 @@ Grip = Ручка | Рукаяць
 
 Guandao = Гуаньдао
   Гуаньдао: Realm of Thrones / str_english.xml # yitguand
+
+Guard = Гарда
+  Гарда: EmpiresofEurope1100 / 1100/ee_crafting_pieces.xml # Durendal Guard
 
 Guisarme = Гвізарма
   Гвізарма: Anno Domini 1259 / reiko_fixes/items_ad_1259.xml # XIII_polearm_2.name
@@ -883,8 +886,9 @@ Breastplate / Chestplate = Грудная Пласьціна | Нагрудні�
   Нагруднік: Anno Domini 1259 / items_native.xml # 79I1U8OC
   Нагруднік [у назьве: Нагрудніком]: Ben's Armory / body_armor.xml # bb_gambeson_breastplate.name
 
-Bretache = Брытэш
+Bretache = Брытэш | Брэташ
   Брытэш: Anno Domini 1259 / reiko_fixes/items_eba.xml # bretache1.name
+  Брэташ [у назьве: Брэташам]: Ben's Armory / head_armor.xml # bb_bascinet_bretache_1_torse.name
 
 Brigandine = Брыганціна
   Брыганціна: Realm of Thrones / str_english.xml # brig1
@@ -932,9 +936,10 @@ Chestpiece = Дасьпех | Нагруднік
   Дасьпех: The Old Realms / armory_by/tor_armors.xml # str_tor_empire_body_armor_greatsword_001
   Нагруднік: Wheel of Time / WoTitems.xml # wotmiscpurarmor1
 
-Coat of plates = Паліто | Панцыр
+Coat of plates = Паліто | Панцыр | Пласьцінкавае Паліто
   Паліто: Eastern Europe 1259 / belarusian.xml # lt_coat_of_plates_team_colors
   Панцыр: Vlandian Steel / items/vlandiansteel_items_strings.xml # vs_coat_of_plates1
+  Пласьцінкавае Паліто: Ben's Armory / body_armor.xml # bb_coat_plates_t2.name
 
 Coif = Коіф
   Коіф: Realm of Thrones / str_english.xml # ROTtullycoif
@@ -1473,10 +1478,11 @@ Half barding = Паўбарда
 Half caparison = Паўпапона
   Паўпапона: EOE Flavour Horse Armoury / horse_caparison.xml # eoe_mailcapar_3.name
 
-Harness = Вупраж | Запрэжка | Збруя
+Harness = Вупраж | Запрэжка | Збруя | Панцыр
   Вупраж: Anno Domini 1259 / items_native.xml # y1YTxkmn
   Запрэжка: Anno Domini 1259 / items_native.xml # O37kzdXO
   Збруя: The Old Realms / armory_by/tor_horseandharness.xml # str_tor_harness_vampire1
+  Панцыр: Ben's Armory / body_armor.xml # bb_hrvoje_armor.name — у кантэксьце дасьпеха чалавека, не коннай вупражы
 
 Horse armor / Horse armour = Барда | Конны Панцыр | Панцыр | Папона
   Барда: The Old Realms / armory_by/tor_horseandharness.xml # str_tor_harness_empire1
@@ -1493,6 +1499,9 @@ Horse harness = Вупраж | Запрэжка | Збруя | Конная За
   Збруя: The Old Realms / armory_by/tor_horseandharness.xml # str_tor_harness_vampire1
   Конная Запрэжка: The Old Realms / armory_by/xslt_changes.xml # 33aaUcaX
 
+Mail barding = Кальчужная Барда
+  Кальчужная Барда: EmpiresofEuropeAmericas / static_string_fixes.xml # eoeamericas.item.studded_steppe_barding.name
+
 Saddle = Сядло
   Сядло: Anno Domini 1259 / items_native.xml # k3dvbLDi
 
@@ -1506,12 +1515,18 @@ Spurs = Шпоры
 Apron = Фартух
   Фартух: Anno Domini 1259 / items_native.xml # 2WQTvOLF
 
+Band = Стужка
+  Стужка: EmpiresofEuropeAmericas / items.xml # siouan_feathered_band.name
+
 Bandolier = Бандальер
   Бандальер: EmpiresofEuropeAmericas / items.xml # bandolier.name
 
 Barett = Барэт | Бярэ
   Барэт: Eastern Europe 1259 / belarusian.xml # lt_teuton_monk_hat
   Бярэ: Eastern Europe 1259 / belarusian.xml # lt_teuton_monk_hat
+
+Beanie = Шапачка
+  Шапачка: EmpiresofEuropeAmericas / items.xml # english_seaman_beanie.name
 
 Bearskin = Скура | Футра | Шапка | Шкура
   Скура: Core / Native/std_mpitems_xml_by.xml # 4Q4JVfuT
@@ -1556,6 +1571,9 @@ Chaperon = Шаперон
 
 Chaperone = Шаперон
   Шаперон: Anno Domini 1259 / reiko_fixes/items_eba.xml # chaperone1.name
+
+Chaps = Чапсы
+  Чапсы: EmpiresofEuropeAmericas / items.xml # caddoan_chaps.name
 
 Chiton = Хітон
   Хітон: Anno Domini 1259 / items_osa.xml # osa_ar_empire_armor_p
@@ -1679,11 +1697,15 @@ Leg wrappings = Абкруткі | Абкруткі Ног | Абмоткі
 Longcoat = Паліто
   Паліто: EmpiresofEurope1700 / items.xml # infantry_longcoat.name
 
-Mantle = Мантыя
+Mantle = Мантыя | Намёт
   Мантыя: Eastern Europe 1259 / belarusian.xml # lt_fur_mantle1
+  Намёт [у назьве: Намётам]: Ben's Armory / head_armor.xml # bb_sugarloaf_greathelm_mantle.name — тканкавае пакрыцьцё шалома
 
 Moccasins = Макасіны
   Макасіны: Anno Domini 1259 / items_native.xml # SxqSJK8h
+
+Neckerchief = Шыйная Хустка
+  Шыйная Хустка: EmpiresofEuropeAmericas / items.xml # neckerchief_white.name
 
 Nuometas = Намітка
   Намітка: Eastern Europe 1259 / belarusian.xml # lt_baltic_nuometas
@@ -1870,3 +1892,70 @@ Pauldron cape = Накідка з Палдронам
 
 Cape pauldron = Палдрон з Накідкай
   Палдрон з Накідкай: TAOM / LOTRLOME_items.xml # aom_sk_gd_dol_pauld_cape_noble_elite_a_name
+
+Dress = Сукенка
+  Сукенка: EmpiresofEurope1700 / items.xml # cossack_dress_orange.name
+
+Ballgown = Бальная Сукня
+  Бальная Сукня: EmpiresofEurope1700 / items.xml # french_ballgown.name
+
+Necklace = Каралі
+  Каралі: EmpiresofEurope1700 / items.xml # cossack_coin_necklace.name
+
+Jerkin = Камзол
+  Камзол: EmpiresofEurope1700 / items.xml # ottoman_sailor_jerkin.name
+
+Zucchetto = Пілеолус
+  Пілеолус: EmpiresofEurope1700 / items.xml # zucchetto.name
+
+Wig = Парык
+  Парык: EmpiresofEurope1700 / items.xml # pony_tail.name
+
+Stockings = Панчохі
+  Панчохі: EmpiresofEurope1700 / items.xml # noble_shoes.name
+
+========================================================================
+ДАДАТКІ З АБНАЎЛЕНЬНЯ BEN'S ARMORY 1.5.7
+========================================================================
+
+Chaffron = Налобнік
+  Налобнік [у назьве: Налобнікам]: Ben's Armory / horse_armor.xml # bb_horse_barding_4_1.name
+
+Crown = Карона
+  Карона: Ben's Armory / head_armor.xml # bb_lilium_crown.name
+
+Frogmouth = Шалом Жабіна Пыса
+  Шалом Жабіна Пыса: Ben's Armory / head_armor.xml # bb_frogmouth.name
+
+Garment = Убраньне
+  Убраньне [у назьве: Ўбраньне]: Ben's Armory / civ_armor.xml # bb_civ_garment_1.name
+
+Girdle = Пояс
+  Пояс [у назьве: Поясам]: Ben's Armory / body_armor.xml # bb_tabard_belt.name
+
+Jack chains = Пласьцінкавыя Ланцугі
+  Пласьцінкавыя Ланцугі [у назьве: Пласьцінкавымі Ланцугамі]: Ben's Armory / body_armor.xml # bb_gambeson_chains.name
+
+Kastenbrust = Кастэнбруст
+  Кастэнбруст: Ben's Armory / body_armor.xml # bb_kastenbrust_t2.name
+
+Mail shirt / Maille shirt = Кальчужная Кашуля
+  Кальчужная Кашуля [у назьве: Кальчужнай Кашуляй]: Ben's Armory / body_armor.xml # bb_maille_tabard.name
+
+Mitre = Мітра
+  Мітра [у назьве: Мітрай]: Ben's Armory / head_armor.xml # bb_greathelm_mitre.name
+
+Purpoint = Пурпуэн
+  Пурпуэн: Ben's Armory / body_armor.xml # bb_purpoint_1.name
+
+Splint legs = Пласьцінкавая Ахова Ног
+  Пласьцінкавая Ахова Ног: Ben's Armory / leg_armor.xml # bb_splint_legs_2.name
+
+Standard = Каўнер
+  Каўнер: Ben's Armory / shoulder_armor.xml # bb_standard.name — Maille Standard, кальчужная ахова шыі
+
+Tegulated helmet = Чарапіцавы Шалом
+  Чарапіцавы Шалом: Ben's Armory / head_armor.xml # bb_tegulated_helmet.name
+
+Torse = Бурэлет
+  Бурэлет: Ben's Armory / head_armor.xml # bb_hrvoje_torse.name

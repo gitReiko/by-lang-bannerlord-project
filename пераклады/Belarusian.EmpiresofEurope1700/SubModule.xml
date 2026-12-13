@@ -2,30 +2,141 @@
 <Module>
 	<Name value = "Belarusian Empires of Europe 1700"/>
 	<Id value = "Belarusian Europe 1700"/>
-	<Version value = "v1.3.13.5"/>
+	<Version value = "v1.5.7.1"/>
 	<DefaultModule value="true"/>
 	<SingleplayerModule value="true"/>
 	<MultiplayerModule value="false"/>
 	<Author value="Denis Makouski (Reiko17)" />
   	<Official value="false" />
 	<DependedModules>
-		<DependedModule Id="Native" DependentVersion="v1.3.13"/>
-		<DependedModule Id="SandBoxCore" DependentVersion="v1.3.13"/>
-		<DependedModule Id="Sandbox" DependentVersion="v1.3.13"/>
-		<DependedModule Id="StoryMode" DependentVersion="v1.3.13"/>
-		<DependedModule Id="Belarusian Core" DependentVersion="v1.3.13"/>
-		<DependedModule Id="Europe1700" DependentVersion="v1.3.13.5"/>
+		<DependedModule Id="Native" DependentVersion="v1.5.7"/>
+		<DependedModule Id="SandBoxCore" DependentVersion="v1.5.7"/>
+		<DependedModule Id="Sandbox" DependentVersion="v1.5.7"/>
+		<DependedModule Id="StoryMode" DependentVersion="v1.5.7"/>
+		<DependedModule Id="Belarusian Core" DependentVersion="v1.5.7"/>
+		<DependedModule Id="Europe1700" DependentVersion="v1.5.7"/>
 	</DependedModules>
 	<SubModules/>
 	<Xmls>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npccharacters"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
 
-	<XmlNode>
-      <XmlName id="GameText" path="module_strings"/>
-      <IncludedGameTypes>
-        <GameType value = "Campaign"/>
-		<GameType value = "CustomGame"/>
-      </IncludedGameTypes>
-    </XmlNode>
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npccharacters_2"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
 
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npccharacters_3"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npccharacters_4"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npccharacters_5"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npccharacters_6"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+
+		<XmlNode>
+			<XmlName id="WorkshopTypes" path="spworkshops"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="Settlements" path="settlements"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="Kingdoms" path="spkingdoms"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="SPCultures" path="spcultures"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="GameText" path="module_strings"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="Items" path="items"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
 	</Xmls>
 </Module>
