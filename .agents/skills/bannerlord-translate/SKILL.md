@@ -17,7 +17,7 @@ Translate the requested game or mod text into natural Belarusian in classical or
 
 ## Load terminology before translating
 
-Always read `пераклады/Belarusian.Core/пераклад/тэрміны.txt` as the shared glossary.
+Always read the [shared Core glossary](<../../../пераклады/Belarusian.Core/пераклад/тэрміны.txt>) before translating or reviewing terminology in any Bannerlord project, including mods. Check the relevant English terms against it even when you are editing an existing translation. In battle and interface text, translate `formation` as `фармаваньне` and `formations` as `фармаваньні`, inflected as needed. The Core entry also gives `шыхт` for literary contexts.
 
 Always read [the preferred word forms](<../../../слоўнікі/пераважныя словаформы.txt>) before translating or correcting text in any project. Each `first = second` entry means use the second (right-hand) form instead of the first (left-hand) form: `зьяднаны = з'яднаны` requires `з'яднаны`. These explicit user preferences take precedence over general classical-orthography rules, glossary spellings, and existing translations. Preserve the intended meaning and use the grammatically appropriate inflection and capitalization; apply replacements only to visible text within the requested scope.
 
