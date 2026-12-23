@@ -10,6 +10,7 @@ Review the requested part of [the Eagle Rising - II Punic War translation projec
 ## Check the selected language tables
 
 - Read [the mod glossary](<../../../пераклады/Belarusian.Eagle Rising - II Punic War/пераклад/тэрміны.txt>) and [the Core glossary](<../../../пераклады/Belarusian.Core/пераклад/тэрміны.txt>). Use the mod's own historical names, ranks, troop roles, and cultural equipment labels. Interpret grammatical variants and working notes in context. For items, check that grammatical tags agree with the Belarusian head noun.
+- Check troop names, ranks, and units against [the shared dictionary of troop names, ranks, and units](<../../../слоўнікі/ваяры, чыны, адзьдзелы/ваяры, чыны, адзьдзелы.txt>). Compare the full source name and faction with the entry's source forms and cultural label. Give the mod glossary priority for mod-specific usage.
 - Compare `ModuleData/Languages/BYc/` with the selected English template by case-sensitive ID. Check original keyed XML in `all_strings_with_ids.xml`, XSLT markers in `all_strings_xslt.xml`, and assembly keys in `all_strings_dll.xml`. For a build update, confirm the template agrees with the current source. A persistent ID may refer to a renamed lord, and an older translation can still mask the revised fallback.
 - For coverage or loading, inspect `BYc/language_data.xml` and check for duplicate definitions, missing translations, and conflicting fallbacks. Count a DLL string as missing from a language table only when the DLL supplies a usable localization ID.
 
