@@ -20,7 +20,7 @@ Read `пераклады/Belarusian.Core/пераклад/тэрміны.txt` fo
 
 Always read [the preferred word forms](<../../../слоўнікі/пераважныя словаформы.txt>) for every project. Each `first = second` entry requires the second (right-hand) form instead of the first (left-hand) form: suggest `з'яднаны` for `зьяднаны`. These explicit user preferences take precedence over general classical-orthography rules, glossary spellings, and existing translations. Report applicable left-hand forms in visible text as defects, accounting for context, inflection, and capitalization; apply corrections only when requested.
 
-When reviewing troop names, ranks, or military units, consult [the shared dictionary of troop names, ranks, and units](<../../../слоўнікі/ваяры, чыны, адзьдзелы/ваяры, чыны, адзьдзелы.txt>). Match the relevant source form and check the Belarusian form in context, taking the cultural label and applicable project glossary into account.
+When reviewing troop names, ranks, or military units, use [Bannerlord troop names](../bannerlord-troop-names/SKILL.md) to compare complete labels and component terms. Use [Bannerlord people names](../bannerlord-people-names/SKILL.md) for peoples, cultures, states, and their derived forms. For item names, equipment, or item grammar, use [Bannerlord inventory terms](../bannerlord-inventory-terms/SKILL.md).
 
 When relevant, inspect other project-specific naming resources such as `уласныя імёны.txt`, `імёны.txt`, `пераклад назваў.txt`, and `запазычанні.txt`. Interpret glossary lists as possible inflections or contextual variants, not automatic byte-for-byte replacements.
 
