@@ -504,7 +504,7 @@
     <string id="BC_Treaty_SummaryListPair" text="{FIRST} і {SECOND}" />
     <string id="BC_Treaty_SummaryListAppend" text="{ITEM}, {REST}" />
     <string id="BC_Treaty_SummaryReleaseOnePrisoner" text="{FROM_REALM} вызваляе аднаго палоннага шляхціча для гаспадарства {TO_REALM}" />
-    <string id="BC_Treaty_SummaryReleasePrisoners" text="{FROM_REALM} вызваляе палонную шляхту ({COUNT}) для гаспадарства {TO_REALM}" />
+    <string id="BC_Treaty_SummaryReleasePrisoners" text="{FROM_REALM} вызваляе {COUNT} палонных са шляхты для {TO_REALM}" />
     <string id="BC_Treaty_SummaryReparations" text="{FROM_REALM} выплачвае гаспадарству {TO_REALM} рэпарацыі ў памеры {GOLD} дэнараў" />
     <string id="BC_Treaty_SummaryTribute" text="{FROM_REALM} выплачвае гаспадарству {TO_REALM} штодзённую даніну ў памеры {GOLD} дэнараў цягам {DAYS} дзён" />
     <string id="BC_Treaty_SummaryRenounceClaim" text="клан {CLAN_NAME} адмаўляецца ад прэтэнзіі на {TITLE_NAME}" />
@@ -1326,7 +1326,7 @@
     <string id="BC_UI_Hint_FactionType_Militarists" text="Выступае за няспынную вайну, вайсковы прэстыж і панаваньне сілай замест кампрамісаў." />
     <string id="BC_UI_Hint_FactionType_Aristocrats" text="Абараняе шляхецкія прывілеі, спадкаемства і палітычныя правы магутных кланаў." />
     <string id="BC_UI_Hint_FactionType_Populists" text="Выступае за шырэйшыя магчымасьці, палёгку для дробных паноў і палітыкі на карысьць простага люду." />
-    <string id="BC_UI_Hint_StartClaimFeud" text="Дамагацца тытулу {TITLE_NAME} на падставе прэтэнзіі ({CLAIM_STRENGTH}).&#xA;&#xA;Цяперашні трымальнік: {HOLDER_CLAN}&#xA;&#xA;Гэты наезд пачне прыватную спрэчку паміж вашым домам і трымальнікам тытулу. Калі напружаньне ўзрасьце, справу можна будзе перадаць гаспадару." />
+    <string id="BC_UI_Hint_StartClaimFeud" text="Дамагацца тытулу {TITLE_NAME} на падставе прэтэнзіі з сілай {CLAIM_STRENGTH}.&#xA;&#xA;Цяперашні трымальнік: {HOLDER_CLAN}&#xA;&#xA;Гэты наезд пачне прыватную спрэчку паміж вашым домам і трымальнікам тытулу. Калі напружаньне ўзрасьце, справу можна будзе перадаць гаспадару." />
     <string id="BC_UI_Hint_StartClaimFeudGeneric" text="Пачаць прыватную спрэчку за тытул. Калі напружаньне ўзрасьце, справу можна будзе перадаць гаспадару." />
     <string id="BC_UI_Err_ClaimFeudNoTarget" text="Патрэбная дзейная слабая ці моцная прэтэнзія на тытул іншага васальнага дому ў вашым гаспадарстве. Можна таксама дамагацца тытулу, якім вы валодаеце юрыдычна, а той дом — фактычна." />
     <string id="BC_UI_Err_ClaimFeudCivilWar" text="Падчас грамадзянскай вайны ў гаспадарстве нельга пачынаць новыя прыватныя наезды." />
@@ -1768,65 +1768,65 @@
 
     <!-- IdeologyBehavior.cs Strings -->
     <string id="BC_Ideology_LeaderChange" text="Пасьля сходу сойму ў {KINGDOM_NAME} клан {CLAN_NAME} афіцыйна ўзначаліў фракцыю {FACTION_NAME}." />
-    <string id="BC_Ideology_TensionsBoiled" text="Напружаньне выбухнула падчас сходу фракцыі {FACTION_NAME} ({KINGDOM_NAME})!" />
-    <string id="BC_Ideology_CoalitionTooWeak" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) падбухторвае да адкрытага паўстаньня, але замала сьцягоў адгукаецца на яе заклік. Вялікай кааліцыі бракуе сілы, каб рызыкнуць выставіць ультыматум." />
+    <string id="BC_Ideology_TensionsBoiled" text="Напружаньне выбухнула падчас сходу фракцыі {FACTION_NAME} з {KINGDOM_NAME}!" />
+    <string id="BC_Ideology_CoalitionTooWeak" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} падбухторвае да адкрытага паўстаньня, але замала сьцягоў адгукаецца на яе заклік. Вялікай кааліцыі бракуе сілы, каб рызыкнуць выставіць ультыматум." />
     <string id="BC_Ideology_DisbandReason_LoyaltyMandate" text="фракцыя {IDEOLOGY_NAME} запатрабавала безумоўнай лаяльнасьці кароне" />
     <string id="BC_Ideology_LeftReason_LoyaltyMandate" text="іх палітычная фракцыя {IDEOLOGY_NAME} запатрабавала лаяльнасьці" />
     <string id="BC_Ideology_DisbandReason_Appeased" text="карона залагодзіла яе лідара" />
     <string id="BC_Ideology_DisbandReason_WeakSupport" text="ёй не ўдалося сабраць дастатковую падтрымку" />
     <string id="BC_Ideology_LeftReason_ColdFeet" text="яны спалохаліся" />
     <string id="BC_Ideology_LeftReason_BitterRivalry" text="праз зацятае суперніцтва зь лідарам фракцыі" />
-    <string id="BC_Ideology_KingExpelled" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) адраклася ад гаспадара {RULER_NAME}, абвясьціўшы яго здраднікам сваёй справы. {LEADER_NAME} становіцца яе новым абаронцам!" />
-    <string id="BC_Ideology_Mil_Parade" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) зладзіла вялікі вайсковы парад у гонар гаспадара {RULER_NAME}!" />
-    <string id="BC_Ideology_Mil_Reinforce" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) аб'яднала свае сродкі, каб значна ўзмацніць некалькі замкаў." />
-    <string id="BC_Ideology_Mil_Veterans" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) падарыла гаспадару {RULER_NAME} элітную ганаровую варту з 15 ветэранаў." />
-    <string id="BC_Ideology_Mil_Inspire" text="Вайсковы гонар фракцыі {FACTION_NAME} ({KINGDOM_NAME}) натхніў ваяроў. Усе дзейныя войскі атрымалі згуртаванасьць." />
-    <string id="BC_Ideology_Mil_Games" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) зладзіла вялікія вайсковыя гульні, палепшыўшы адносіны паміж каронай і адважнымі панамі." />
-    <string id="BC_Ideology_Mil_Protest" text="Пратэстуючы супраць кіраўніцтва кароны, войскі пад камандаваньнем фракцыі {FACTION_NAME} ({KINGDOM_NAME}) зазнаюць значную страту згуртаванасьці." />
+    <string id="BC_Ideology_KingExpelled" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} адраклася ад гаспадара {RULER_NAME}, абвясьціўшы яго здраднікам сваёй справы. {LEADER_NAME} становіцца яе новым абаронцам!" />
+    <string id="BC_Ideology_Mil_Parade" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} зладзіла вялікі вайсковы парад у гонар гаспадара {RULER_NAME}!" />
+    <string id="BC_Ideology_Mil_Reinforce" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} аб'яднала свае сродкі, каб значна ўзмацніць некалькі замкаў." />
+    <string id="BC_Ideology_Mil_Veterans" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} падарыла гаспадару {RULER_NAME} элітную ганаровую варту з 15 ветэранаў." />
+    <string id="BC_Ideology_Mil_Inspire" text="Вайсковы гонар фракцыі {FACTION_NAME} з {KINGDOM_NAME} натхніў ваяроў. Усе дзейныя войскі атрымалі згуртаванасьць." />
+    <string id="BC_Ideology_Mil_Games" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} зладзіла вялікія вайсковыя гульні, палепшыўшы адносіны паміж каронай і адважнымі панамі." />
+    <string id="BC_Ideology_Mil_Protest" text="Пратэстуючы супраць кіраўніцтва кароны, войскі пад камандаваньнем фракцыі {FACTION_NAME} з {KINGDOM_NAME} зазнаюць значную страту згуртаванасьці." />
     <string id="BC_Ideology_Mil_Desertion" text="Расчараваныя ўладай гаспадара {RULER_NAME} у {KINGDOM_NAME}, вартавыя ў некалькіх воласьцях пакінулі свае пасты." />
-    <string id="BC_Ideology_Mil_Skirmish" text="Запальчывы пан з {FACTION_NAME} ({KINGDOM_NAME}) справакаваў памежную сутычку, сапсаваўшы дыпламатычныя адносіны." />
-    <string id="BC_Ideology_Mil_Siphon" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) прысвоіла вайсковыя запасы. Некалькі воласьцяў зазналі недахоп харчоў." />
-    <string id="BC_Ideology_Mil_Mockery" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) адкрыта высьмеяла вайсковую доблесьць гаспадара {RULER_NAME}, пашкодзіўшы ўплыву кароны." />
-    <string id="BC_Ideology_Pop_Festival" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) прафінансавала сьвята простага люду, падвысіўшы лаяльнасьць у некалькіх гарадах." />
-    <string id="BC_Ideology_Pop_Subsidies" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) дапамагла земляробству, паскорыўшы рост у некалькіх вёсках." />
-    <string id="BC_Ideology_Pop_Debt" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) распачала праграму дараваньня пазыкаў. Росквіт рэзка ўзрос у некалькіх воласьцях." />
-    <string id="BC_Ideology_Pop_Watches" text="Натхнёныя фракцыяй {FACTION_NAME} ({KINGDOM_NAME}), прасталюдзіны масава пайшлі ў гарадзкую варту некалькіх селішчаў." />
-    <string id="BC_Ideology_Pop_Food" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) раздавала харчы ад імя караля, палепшыўшы адносіны зь зямянамі простага паходжаньня." />
-    <string id="BC_Ideology_Pop_Strikes" text="Падбухтораныя фракцыяй {FACTION_NAME} ({KINGDOM_NAME}), вясковыя забастоўкі падарвалі росквіт і лаяльнасьць у некалькіх воласьцях." />
-    <string id="BC_Ideology_Pop_Riots" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) падбухторыла ніжэйшыя саслоўі, выклікаўшы масавыя бунты ў некалькіх гарадах." />
-    <string id="BC_Ideology_Pop_Sabotage" text="Сабатаж забесьпячэньня фракцыяй {FACTION_NAME} ({KINGDOM_NAME}) шкодзіць росту некалькіх вёсак." />
-    <string id="BC_Ideology_Pop_Evasion" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) заахвочвала ўхіленьне ад рушэньня. Бясьпека ўпала ў некалькіх воласьцях." />
-    <string id="BC_Ideology_Pop_Slander" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) узьвяла паклёп на карону, сапсаваўшы рэпутацыю караля сярод купцоў простага паходжаньня." />
-    <string id="BC_Ideology_Roy_Tribute" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) ухваліла гаспадарскую даніну кароне ў памеры 15,000 дэнараў." />
-    <string id="BC_Ideology_Roy_Infra" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) зрабіла вялікія ўкладаньні ў інфраструктуру. Росквіт значна ўзрос у некалькіх воласьцях." />
-    <string id="BC_Ideology_Roy_Fealty" text="Публічнае пацьверджаньне ўлады кароны фракцыяй {FACTION_NAME} ({KINGDOM_NAME}) дало гаспадару {RULER_NAME} значны палітычны ўплыў." />
-    <string id="BC_Ideology_Roy_Diplomats" text="Дыпламаты фракцыі {FACTION_NAME} ({KINGDOM_NAME}) пасьпяхова палепшылі становішча караля сярод пазаблокавых кланаў." />
-    <string id="BC_Ideology_Roy_Bury" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) замяла палітычныя скандалы, палепшыўшы адносіны па ўсім гаспадарстве." />
-    <string id="BC_Ideology_Roy_Mandate" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) публічна аспрэчыла мандат караля, што прывяло да страты гаспадарскага ўплыву." />
-    <string id="BC_Ideology_Roy_Boycott" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) зладзіла падатковы байкот, што каштаваў кароне 15,000 дэнараў." />
-    <string id="BC_Ideology_Roy_Gossip" text="Злосныя палацавыя плёткі фракцыі {FACTION_NAME} ({KINGDOM_NAME}) сапсавалі становішча караля сярод магутных кланаў." />
-    <string id="BC_Ideology_Roy_Isolate" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) палітычна ізалявала карону, разарваўшы яе сувязі зь некалькімі панамі." />
-    <string id="BC_Ideology_Roy_Gridlock" text="Бюракратычны параліч, выкліканы фракцыяй {FACTION_NAME} ({KINGDOM_NAME}), спыніў разьвіцьцё некалькіх воласьцяў." />
-    <string id="BC_Ideology_Ari_Cavalry" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) выступіла ў поўнай моцы, падарыўшы гаспадарскай сьвіце 15 элітных коньнікаў." />
-    <string id="BC_Ideology_Ari_Monopolies" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) скарысталася сваімі цэхавымі манаполіямі, узбагаціўшы некалькі буйных гарадоў." />
-    <string id="BC_Ideology_Ari_Banquet" text="Вялікі баль, зладжаны фракцыяй {FACTION_NAME} ({KINGDOM_NAME}), умацаваў хаўрусы паміж найвышэйшай шляхтай." />
-    <string id="BC_Ideology_Ari_Stonemasons" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) забясьпечыла некалькі замкаў умелымі мулярамі і запасамі." />
-    <string id="BC_Ideology_Ari_Crush" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) прыдушыла дробных паноў пры палацы, узмацніўшы ўплыў гаспадара і найвышэйшай шляхты." />
+    <string id="BC_Ideology_Mil_Skirmish" text="Запальчывы пан з фракцыі {FACTION_NAME} з {KINGDOM_NAME} справакаваў памежную сутычку, сапсаваўшы дыпламатычныя адносіны." />
+    <string id="BC_Ideology_Mil_Siphon" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} прысвоіла вайсковыя запасы. Некалькі воласьцяў зазналі недахоп харчоў." />
+    <string id="BC_Ideology_Mil_Mockery" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} адкрыта высьмеяла вайсковую доблесьць гаспадара {RULER_NAME}, пашкодзіўшы ўплыву кароны." />
+    <string id="BC_Ideology_Pop_Festival" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} прафінансавала сьвята простага люду, падвысіўшы лаяльнасьць у некалькіх гарадах." />
+    <string id="BC_Ideology_Pop_Subsidies" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} дапамагла земляробству, паскорыўшы рост у некалькіх вёсках." />
+    <string id="BC_Ideology_Pop_Debt" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} распачала праграму дараваньня пазыкаў. Росквіт рэзка ўзрос у некалькіх воласьцях." />
+    <string id="BC_Ideology_Pop_Watches" text="Натхнёныя фракцыяй {FACTION_NAME} з {KINGDOM_NAME}, прасталюдзіны масава пайшлі ў гарадзкую варту некалькіх селішчаў." />
+    <string id="BC_Ideology_Pop_Food" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} раздавала харчы ад імя караля, палепшыўшы адносіны зь зямянамі простага паходжаньня." />
+    <string id="BC_Ideology_Pop_Strikes" text="Падбухтораныя фракцыяй {FACTION_NAME} з {KINGDOM_NAME}, вясковыя забастоўкі падарвалі росквіт і лаяльнасьць у некалькіх воласьцях." />
+    <string id="BC_Ideology_Pop_Riots" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} падбухторыла ніжэйшыя саслоўі, выклікаўшы масавыя бунты ў некалькіх гарадах." />
+    <string id="BC_Ideology_Pop_Sabotage" text="Сабатаж забесьпячэньня фракцыяй {FACTION_NAME} з {KINGDOM_NAME} шкодзіць росту некалькіх вёсак." />
+    <string id="BC_Ideology_Pop_Evasion" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} заахвочвала ўхіленьне ад рушэньня. Бясьпека ўпала ў некалькіх воласьцях." />
+    <string id="BC_Ideology_Pop_Slander" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} узьвяла паклёп на карону, сапсаваўшы рэпутацыю караля сярод купцоў простага паходжаньня." />
+    <string id="BC_Ideology_Roy_Tribute" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} ухваліла гаспадарскую даніну кароне ў памеры 15,000 дэнараў." />
+    <string id="BC_Ideology_Roy_Infra" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} зрабіла вялікія ўкладаньні ў інфраструктуру. Росквіт значна ўзрос у некалькіх воласьцях." />
+    <string id="BC_Ideology_Roy_Fealty" text="Публічнае пацьверджаньне ўлады кароны фракцыяй {FACTION_NAME} з {KINGDOM_NAME} дало гаспадару {RULER_NAME} значны палітычны ўплыў." />
+    <string id="BC_Ideology_Roy_Diplomats" text="Дыпламаты фракцыі {FACTION_NAME} з {KINGDOM_NAME} пасьпяхова палепшылі становішча караля сярод пазаблокавых кланаў." />
+    <string id="BC_Ideology_Roy_Bury" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} замяла палітычныя скандалы, палепшыўшы адносіны па ўсім гаспадарстве." />
+    <string id="BC_Ideology_Roy_Mandate" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} публічна аспрэчыла мандат караля, што прывяло да страты гаспадарскага ўплыву." />
+    <string id="BC_Ideology_Roy_Boycott" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} зладзіла падатковы байкот, што каштаваў кароне 15,000 дэнараў." />
+    <string id="BC_Ideology_Roy_Gossip" text="Злосныя палацавыя плёткі фракцыі {FACTION_NAME} з {KINGDOM_NAME} сапсавалі становішча караля сярод магутных кланаў." />
+    <string id="BC_Ideology_Roy_Isolate" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} палітычна ізалявала карону, разарваўшы яе сувязі зь некалькімі панамі." />
+    <string id="BC_Ideology_Roy_Gridlock" text="Бюракратычны параліч, выкліканы фракцыяй {FACTION_NAME} з {KINGDOM_NAME}, спыніў разьвіцьцё некалькіх воласьцяў." />
+    <string id="BC_Ideology_Ari_Cavalry" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} выступіла ў поўнай моцы, падарыўшы гаспадарскай сьвіце 15 элітных коньнікаў." />
+    <string id="BC_Ideology_Ari_Monopolies" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} скарысталася сваімі цэхавымі манаполіямі, узбагаціўшы некалькі буйных гарадоў." />
+    <string id="BC_Ideology_Ari_Banquet" text="Вялікі баль, зладжаны фракцыяй {FACTION_NAME} з {KINGDOM_NAME}, умацаваў хаўрусы паміж найвышэйшай шляхтай." />
+    <string id="BC_Ideology_Ari_Stonemasons" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} забясьпечыла некалькі замкаў умелымі мулярамі і запасамі." />
+    <string id="BC_Ideology_Ari_Crush" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} прыдушыла дробных паноў пры палацы, узмацніўшы ўплыў гаспадара і найвышэйшай шляхты." />
     <string id="BC_Ideology_Ari_Encroach" text="Баланс сілаў у {KINGDOM_NAME} зьмяняецца. Фракцыя {FACTION_NAME} пасьпяхова пасягнула на паўнамоцтвы кароны, каб узмацніць свае саслоўі." />
-    <string id="BC_Ideology_Ari_Hoard" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) назапасіла багацьце ў прыватных скарбніцах, абваліўшы эканоміку некалькіх гарадоў." />
+    <string id="BC_Ideology_Ari_Hoard" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} назапасіла багацьце ў прыватных скарбніцах, абваліўшы эканоміку некалькіх гарадоў." />
     <string id="BC_Ideology_Ari_Snub" text="Падчас узгодненага праяўленьня пагарды ў {KINGDOM_NAME} найвышэйшая шляхта дэманстратыўна адвярнулася ад трону." />
-    <string id="BC_Ideology_Ari_Bully" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) бязьлітасна запалохвала дробных паноў, выклікаўшы жорсткія ўнутраныя наезды." />
-    <string id="BC_Ideology_Ari_Labor" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) адмовілася надаць сялянскую працоўную сілу, затрымаўшы ўтрыманьне некалькіх замкаў." />
-    <string id="BC_Ideology_MovePolicy" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) афіцыйна прапанавала {ACTION} палітыку «{POLICY_NAME}»." />
+    <string id="BC_Ideology_Ari_Bully" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} бязьлітасна запалохвала дробных паноў, выклікаўшы жорсткія ўнутраныя наезды." />
+    <string id="BC_Ideology_Ari_Labor" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} адмовілася надаць сялянскую працоўную сілу, затрымаўшы ўтрыманьне некалькіх замкаў." />
+    <string id="BC_Ideology_MovePolicy" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} афіцыйна прапанавала {ACTION} палітыку «{POLICY_NAME}»." />
     <string id="BC_Ideology_Repeal" text="скасаваць" />
     <string id="BC_Ideology_Enact" text="увесьці" />
-    <string id="BC_Ideology_NeutralStance" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) сабралася пры палацы, але не знайшла пытаньняў для дзейнага парадку дня і пакуль захоўвае нейтральную пазіцыю." />
-    <string id="BC_Ideology_NoSuitablePolicy" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) абмеркавала законы гаспадарства, але сёньня не знайшла прыдатных зьменаў палітыкі для прапановы." />
-    <string id="BC_Ideology_PolicyOutmaneuvered" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) спадзявалася {ACTION} палітыку «{POLICY_NAME}», але яе лідара {LEADER_NAME} перайгралі пры палацы, і яму не хапіла ўплыву, каб прымусова ўключыць прапанову ў парадак дня." />
-    <string id="BC_Ideology_CallCoalition" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) дасягнула мяжы цярпеньня і заклікае да вялікай кааліцыі, каб зрынуць свайго тырана!" />
-    <string id="BC_Ideology_PurgeSympathizers" text="Дасягнуўшы вяршыні задаволенасьці, фракцыя {FACTION_NAME} ({KINGDOM_NAME}) цалкам ачысьціла свае шэрагі ад прыхільнікаў паўстанцаў." />
-    <string id="BC_Ideology_MandateLoyalty" text="Падчас свайго сойму фракцыя {FACTION_NAME} ({KINGDOM_NAME}) запатрабавала безумоўнай лаяльнасьці гаспадару {RULER_NAME}, прымусіўшы ўсіх чальцоў пакуль пакінуць свае інтрыгі." />
-    <string id="BC_Ideology_GrandRally" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) зладзіла вялікі сход, сьвяткуючы непарушаны мір і сваю безумоўную лаяльнасьць кароне." />
+    <string id="BC_Ideology_NeutralStance" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} сабралася пры палацы, але не знайшла пытаньняў для дзейнага парадку дня і пакуль захоўвае нейтральную пазіцыю." />
+    <string id="BC_Ideology_NoSuitablePolicy" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} абмеркавала законы гаспадарства, але сёньня не знайшла прыдатных зьменаў палітыкі для прапановы." />
+    <string id="BC_Ideology_PolicyOutmaneuvered" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} спадзявалася {ACTION} палітыку «{POLICY_NAME}», але яе лідара {LEADER_NAME} перайгралі пры палацы, і яму не хапіла ўплыву, каб прымусова ўключыць прапанову ў парадак дня." />
+    <string id="BC_Ideology_CallCoalition" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} дасягнула мяжы цярпеньня і заклікае да вялікай кааліцыі, каб зрынуць свайго тырана!" />
+    <string id="BC_Ideology_PurgeSympathizers" text="Дасягнуўшы вяршыні задаволенасьці, фракцыя {FACTION_NAME} з {KINGDOM_NAME} цалкам ачысьціла свае шэрагі ад прыхільнікаў паўстанцаў." />
+    <string id="BC_Ideology_MandateLoyalty" text="Падчас свайго сойму фракцыя {FACTION_NAME} з {KINGDOM_NAME} запатрабавала безумоўнай лаяльнасьці гаспадару {RULER_NAME}, прымусіўшы ўсіх чальцоў пакуль пакінуць свае інтрыгі." />
+    <string id="BC_Ideology_GrandRally" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} зладзіла вялікі сход, сьвяткуючы непарушаны мір і сваю безумоўную лаяльнасьць кароне." />
     <string id="BC_Ideology_NeutralityPenalty" text="Паны гаспадарства сумняваюцца, каму вы верныя. Вашыя адносіны зь лідарам {CLAN_LEADER} пагоршыліся (-1)." />
     <string id="BC_Ideology_ExpelVote" text="Гаспадарскім дэкрэтам {RULER_NAME} склікаў паноў гаспадарства, каб вынесьці прысуд аб вернасьці лідара {CLAN_LEADER} з {CLAN_NAME}." />
     <string id="BC_Ideology_RebellionInsteadOfExecution" text="Замест таго каб стаць перад катам, {LEADER_NAME} з {CLAN_NAME} падняў свае сьцягі ў адкрытым паўстаньні!" />
@@ -1837,10 +1837,10 @@
     <string id="BC_CourtDisbandedNoSupport" text="Фракцыя «{FACTION}» распалася без падтрымкі ў палацы. Яе апошні дом, {HOUSE}, далучыўся да фракцыі «{OTHER_FACTION}»." />
 
     <!-- NotificationHelper.cs Strings -->
-    <string id="BC_Notification_Joined" text="Клан {CLAN_NAME} паабяцаў падтрымку фракцыі {FACTION_NAME} ({KINGDOM_NAME})." />
-    <string id="BC_Notification_Formed" text="Клан {CLAN_NAME} згуртаваў прыхільнікаў, каб стварыць фракцыю {FACTION_NAME} ({KINGDOM_NAME})." />
-    <string id="BC_Notification_Abandoned" text="Клан {CLAN_NAME} пакінуў фракцыю {FACTION_NAME} ({KINGDOM_NAME}) ({REASON})." />
-    <string id="BC_Notification_Dissolved" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) афіцыйна распушчаная, бо {REASON}." />
+    <string id="BC_Notification_Joined" text="Клан {CLAN_NAME} паабяцаў падтрымку фракцыі {FACTION_NAME} з {KINGDOM_NAME}." />
+    <string id="BC_Notification_Formed" text="Клан {CLAN_NAME} згуртаваў прыхільнікаў, каб стварыць фракцыю {FACTION_NAME} з {KINGDOM_NAME}." />
+    <string id="BC_Notification_Abandoned" text="Клан {CLAN_NAME} пакінуў фракцыю {FACTION_NAME} з {KINGDOM_NAME} ({REASON})." />
+    <string id="BC_Notification_Dissolved" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} афіцыйна распушчаная, бо {REASON}." />
     <string id="BC_Notification_Defected" text="На хвалі посьпехаў гаспадарства {REBEL_KINGDOM} {LEADER_NAME} з клану {CLAN_NAME} перайшоў на іншы бок і абвясьціў падтрымку паўстаньню!" />
     <string id="BC_Demand_Independence" text="далі ім незалежнасьць ад гаспадарства" />
     <string id="BC_Demand_Abdication" text="адракліся ад пасаду" />
@@ -2138,7 +2138,7 @@
     <string id="BC_GenderLaw_Equal_Desc" text="Пол ня мае вагі ў чарзе спадкаемства." />
     <string id="BC_GenderLaw_MaleOnly_Desc" text="Спадкаваць могуць толькі мужчыны. Калі ў доме не застанецца ніводнага мужчыны, яго землі і тытулы вернуцца да кароны, а ацалелы дом захавае моцныя прэтэнзіі." />
     <string id="BC_GenderLaw_FemaleOnly_Desc" text="Спадкаваць могуць толькі жанчыны. Калі ў доме не застанецца ніводнай жанчыны, яго землі і тытулы вернуцца да кароны, а ацалелы дом захавае моцныя прэтэнзіі." />
-    <string id="BC_GenderLineEscheat_Notification" text="Пасьля сьмерці героя {DECEASED_HERO} не засталося законнага спадкаемцы ({GENDER}), таму землі і тытулы клану {CLAN_NAME} вярнуліся да {CROWN_CLAN}. Ацалелы дом захоўвае моцныя прэтэнзіі на свае былыя ўладаньні." />
+    <string id="BC_GenderLineEscheat_Notification" text="Пасьля сьмерці героя {DECEASED_HERO} не засталося законнага спадкаемцы {GENDER}, таму землі і тытулы клану {CLAN_NAME} вярнуліся да {CROWN_CLAN}. Ацалелы дом захоўвае моцныя прэтэнзіі на свае былыя ўладаньні." />
     <string id="BC_DynasticLineEscheat_Notification" text="Пасьля сьмерці героя {DECEASED_HERO} не засталося законнага кроўнага сваяка, таму землі і тытулы клану {CLAN_NAME} вярнуліся да {CROWN_CLAN}. Ацалелы дом захоўвае моцныя прэтэнзіі на свае былыя ўладаньні." />
     <string id="BC_Regency_Started" text="Паколькі {?WARD.GENDER}спадкаеміца{?}спадкаемца{\?} {WARD} яшчэ не {?WARD.GENDER}дасягнула{?}дасягнуў{\?} паўналецьця, рэгент {REGENT} узяў на сябе рэгенцтва клану {CLAN} да паўналецьця {?WARD.GENDER}законнай спадкаеміцы{?}законнага спадкаемцы{\?}." />
     <string id="BC_Regency_RegentReplaced" text="Пасьля сыходу рэгента {OLD_REGENT} новы рэгент {NEW_REGENT} узяў на сябе рэгенцтва клану {CLAN} пры {?WARD.GENDER}спадкаеміцы{?}спадкаемцы{\?} {WARD}." />
@@ -2211,7 +2211,7 @@
     <string id="BC_Revoke_Militarist" text="сьцьвярджаючы, што спрэчныя цьвярдыні ня мусяць заставацца ў няпэўных руках" />
     <string id="BC_Revoke_Royalist" text="сьцьвярджаючы, што парадак пад каронай патрабуе яснага і законнага валоданьня" />
     <string id="BC_Revoke_Default" text="заклікаючы сойм разьвязаць спрэчку за тытул" />
-    <string id="BC_Notification_FiefRevocation" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) прапанавала дамагацца законнай прэтэнзіі клану {CLAIMANT_CLAN} на селішча {SETTLEMENT_NAME}, {THEME_LINE}." />
+    <string id="BC_Notification_FiefRevocation" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} прапанавала дамагацца законнай прэтэнзіі клану {CLAIMANT_CLAN} на селішча {SETTLEMENT_NAME}, {THEME_LINE}." />
     <string id="BC_Proxy_Desc_0" text="фінансаваць дарожных разбойнікаў, якія нападаюць на гаспадарскія ўладаньні" />
     <string id="BC_Proxy_Desc_1" text="таемна перапраўляць зброю і падбухторваць да вясковага паўстаньня" />
     <string id="BC_Proxy_Desc_2" text="распускаць злосныя чуткі, што шкодзяць гаспадарскаму ўплыву" />
@@ -2404,9 +2404,9 @@
 
     <!-- Coalition Loyalty Choice  (NotificationHelper.ShowCoalitionChoiceToPlayer) -->
     <string id="BC_Coalition_SweptIn_Title" text="Фракцыя {TRIGGERING_FACTION} Заклікае да Вайны!" />
-    <string id="BC_Coalition_SweptIn_Desc" text="Фракцыя {TRIGGERING_FACTION} ({KINGDOM_NAME}) абвясьціла адкрытае паўстаньне супраць {RULER_NAME}, згуртаваўшы ўсіх незадаволеных паноў вакол сваёй справы. Вашая фракцыя {PLAYER_FACTION} адгукнулася на гэты заклік, і вашыя паны ўжо ў паходзе.&#xA;&#xA;Ці паедзеце вы зь імі, ці станеце на бок кароны?" />
+    <string id="BC_Coalition_SweptIn_Desc" text="Фракцыя {TRIGGERING_FACTION} з {KINGDOM_NAME} абвясьціла адкрытае паўстаньне супраць {RULER_NAME}, згуртаваўшы ўсіх незадаволеных паноў вакол сваёй справы. Вашая фракцыя {PLAYER_FACTION} адгукнулася на гэты заклік, і вашыя паны ўжо ў паходзе.&#xA;&#xA;Ці паедзеце вы зь імі, ці станеце на бок кароны?" />
     <string id="BC_Coalition_Title" text="Фракцыя {FACTION_NAME} Паўстала!" />
-    <string id="BC_Coalition_Desc" text="Вашая палітычная фракцыя {FACTION_NAME} ({KINGDOM_NAME}) абвясьціла адкрытае паўстаньне супраць {RULER_NAME}. Вашыя паплечнікі-паны ўжо ідуць на вайну.&#xA;&#xA;Ці пойдзеце вы зь імі, ці станеце на бок кароны?" />
+    <string id="BC_Coalition_Desc" text="Вашая палітычная фракцыя {FACTION_NAME} з {KINGDOM_NAME} абвясьціла адкрытае паўстаньне супраць {RULER_NAME}. Вашыя паплечнікі-паны ўжо ідуць на вайну.&#xA;&#xA;Ці пойдзеце вы зь імі, ці станеце на бок кароны?" />
     <string id="BC_Coalition_Join" text="Ісьці на Вайну" />
     <string id="BC_Coalition_Loyal" text="Стаць на Бок Кароны" />
     <string id="BC_Coalition_JoinedMsg" text="Вы выступаеце з паўстаньнем. Вашыя сьцягі далучаюцца да фракцыі {FACTION_NAME} у паходзе супраць {RULER_NAME}!" />
@@ -2435,8 +2435,8 @@
 
 
     <!-- PolicyDeliberationBehavior — deliberation window, stance dialogue, bribe -->
-    <string id="BC_PolicyDelib_Announcement" text="Фракцыя {FACTION_NAME} ({KINGDOM_NAME}) афіцыйна прапанавала {ACTION} палітыку «{POLICY_NAME}». Палац абмяркуе гэтую прапанову і скліча галасаваньне цягам {DAYS} дзён." />
-    <string id="BC_PolicyDelib_PlayerAnnouncement" text="Ініцыятар {PROPOSER_NAME} з {FACTION_NAME} ({KINGDOM_NAME}) афіцыйна прапанаваў {ACTION} палітыку «{POLICY_NAME}». Палац абмяркуе яе і скліча галасаваньне цягам {DAYS} дзён." />
+    <string id="BC_PolicyDelib_Announcement" text="Фракцыя {FACTION_NAME} з {KINGDOM_NAME} афіцыйна прапанавала {ACTION} палітыку «{POLICY_NAME}». Палац абмяркуе гэтую прапанову і скліча галасаваньне цягам {DAYS} дзён." />
+    <string id="BC_PolicyDelib_PlayerAnnouncement" text="Ініцыятар {PROPOSER_NAME} з {FACTION_NAME} з {KINGDOM_NAME} афіцыйна прапанаваў {ACTION} палітыку «{POLICY_NAME}». Палац абмяркуе яе і скліча галасаваньне цягам {DAYS} дзён." />
     <string id="BC_PolicyDelib_RulingCouncil" text="сойм гаспадарства" />
     <string id="BC_PolicyDelib_SoloRulerImmediate" text="Паколькі іншых паноў для парады няма, {RULER_NAME} неадкладна выдае гаспадарскі дэкрэт {ACTION} палітыку «{POLICY_NAME}»." />
     <string id="BC_UI_PolicyDeliberating" text="Гаспадарства ўжо абмяркоўвае зьмену палітыкі. Дачакайцеся цяперашняга галасаваньня, перш чым прапаноўваць іншую." />
@@ -2972,7 +2972,7 @@
     <string id="BC_Parley_Term_RenounceClaim" text="клан {CLAN_NAME} адмаўляецца ад прэтэнзіі на {TITLE_NAME}" />
     <string id="BC_Parley_Politics_DiscreditOption" text="Дыскрэдытаваць {RULER_NAME}" />
     <string id="BC_Parley_Politics_HumiliateOption" text="Прынізіць {RULER_NAME}" />
-    <string id="BC_Parley_Politics_RenounceClaimHint" text="Прымушае клан {CLAN_NAME} адмовіцца ад прэтэнзіі на {TITLE_NAME} (сіла: {STRENGTH}). Прэтэнзія выдаляецца пры зацьверджаньні дамовы." />
+    <string id="BC_Parley_Politics_RenounceClaimHint" text="Прымушае клан {CLAN_NAME} адмовіцца ад прэтэнзіі на {TITLE_NAME}. Гэтая прэтэнзія {STRENGTH}. Прэтэнзія выдаляецца пры зацьверджаньні дамовы." />
     <string id="BC_Parley_Politics_DiscreditHint" text="Публічна дыскрэдытуе {RULER_NAME}: 30 вядомасьці і 60 уплыву пераходзяць ад пераможанага паноўнага клану да пераможнага. Адносіны паміж гаспадарамі пагаршаюцца на 10. Замяняе любую іншую саступку ў прэстыжы ў дамове." />
     <string id="BC_Parley_Politics_HumiliateHint" text="Публічна прыніжае {RULER_NAME}: 50 вядомасьці і 100 уплыву пераходзяць ад пераможанага паноўнага клану да пераможнага. Адносіны паміж гаспадарамі пагаршаюцца на 25. Замяняе любую іншую саступку ў прэстыжы ў дамове." />
     <string id="BC_Parley_Term_DiscreditRuler" text="{TO_REALM} дыскрэдытуе гаспадара {RULER_NAME} з гаспадарства {FROM_REALM}" />
@@ -3082,7 +3082,7 @@
     <string id="BC_PolicyCrownTrust" text="Далейшая гаспадарская ўлада мусіць абапірацца на наш давер да кароны. Пры настроі {LOW} або ніжэй мы супраць; вышэй за {LOW} мы ўстрымліваемся ад супраціву; пры {HIGH} або вышэй падтрымліваем. Цяперашні настрой: {MOOD}.&#xA;&#xA;Гэтая палітычная пазіцыя не зьмяняе трывалага ўплыву закону на нашыя інтарэсы або цяжару цэнтралізацыі." />
     <string id="BC_PolicyTraditionCrownTrust" text="Мы падтрымліваем карону пры настроі {HIGH} і вышэй. Ніжэй за {HIGH} мы ўстрымліваемся ад падтрымкі, а пры {LOW} і ніжэй выступаем супраць. Цяперашні настрой: {MOOD}.&#xA;&#xA;Кожны гаспадарскі закон, які мы ўхваляем, дае +{GAIN} да настрою, да +{CAP} агулам." />
     <string id="BC_PolicyLastingInterest" text="Трывалы ўплыў гэтага закону на інтарэсы фракцыі вызначае яго ўклад у настрой. Гатоўнасьць даць больш гаспадарскай улады можа зьмяняцца з даверам да кароны; праверце картку палітыкі, каб даведацца цяперашнюю палітычную пазіцыю." />
-    <string id="BC_CourtPolicyStanceWithdrawn" text="Фракцыя {FACTION} ({REALM}) больш не падтрымлівае сваю прапанову наконт палітыкі {POLICY}. Чальцы адклікаюць прапанову без папрокаў лідару." />
+    <string id="BC_CourtPolicyStanceWithdrawn" text="Фракцыя {FACTION} з {REALM} больш не падтрымлівае сваю прапанову наконт палітыкі {POLICY}. Чальцы адклікаюць прапанову без папрокаў лідару." />
     <string id="BC_CourtPolicyStanceResolved" text="Галасаваньне аб палітыцы {POLICY} у {REALM} скончылася. Фракцыя {OWNER} ужо адклікала падтрымку і не залічвае вынік свайму лідару ні ў заслугу, ні ў віну." />
     <string id="BC_Parley_Reason_HighEnthusiasm" text="Я ўсё яшчэ прагну працягнуць барацьбу." />
     <string id="BC_Parley_Reason_UnrealizedWarAdvantage" text="Мы заслужылі больш жорсткія ўмовы." />
@@ -3605,7 +3605,7 @@
     <string id="BC_MapWarScore_RebellingAgainst" text="Паўстаньне супраць {RULER_NAME} з {REALM_NAME}" />
     <string id="BC_MapWarScore_DefendingRealmAgainst" text="Абарона гаспадарства супраць {RULER_NAME} з {REALM_NAME}" />
     <string id="BC_MapWarScore_PressingClaimAgainst" text="Дамаганьне прэтэнзіі супраць {RULER_NAME} з {REALM_NAME}" />
-    <string id="BC_MapWarScore_DefendingClaimAgainst" text="Абарона спрэчнай прэтэнзіі: супраць {RULER_NAME} ({REALM_NAME})" />
+    <string id="BC_MapWarScore_DefendingClaimAgainst" text="Абарона спрэчнай прэтэнзіі: супраць {RULER_NAME} з {REALM_NAME}" />
     <string id="BC_MapWarScore_Total" text="Ваенны лік" />
     <string id="BC_MapWarScore_TerritorialControl" text="Кантроль тэрыторыі" />
     <string id="BC_MapWarScore_BattleAdvantage" text="Перавага ў бітвах" />
@@ -3905,8 +3905,8 @@
     <string id="BC_Council_AssignmentStatusFabricateGrievances" text="Карона фабрыкуе прэтэнзіі на {PROGRESS}% хутчэй. Рызыка выкрыцьця вырастае на {DISCOVERY} адсоткавых пунктаў." />
     <string id="BC_Council_AssignmentStatusAuditVassals" text="Карона зьбірае на {SERVICE}% больш феадальных плацяжоў." />
     <string id="BC_Council_AssignmentStatusSubsidizeInfrastructure" text="Будаўнікі працуюць на {CONSTRUCTION}% хутчэй у {STRONGHOLDS} цьвярдынях, пакуль карона плаціць {COST} дэнараў штодня." />
-    <string id="BC_Council_AssignmentStatusStockpileProvisions" text="Кожная з нашых цьвярдыняў ({STRONGHOLDS}) атрымлівае да {FOOD} харчоў штодня, пакуль карона плаціць {COST} дэнараў штодня." />
-    <string id="BC_Council_AssignmentStatusStockpileProvisionsHap" text="Нашыя цьвярдыні ({STRONGHOLDS}) штодня перавозяць у сьвіраны да {PERCENT}% харчоў зь мясцовых кірмашоў за {COST} дэнараў." />
+    <string id="BC_Council_AssignmentStatusStockpileProvisions" text="Кожная з нашых {STRONGHOLDS} цьвярдыняў атрымлівае да {FOOD} харчоў штодня, пакуль карона плаціць {COST} дэнараў штодня." />
+    <string id="BC_Council_AssignmentStatusStockpileProvisionsHap" text="Нашыя {STRONGHOLDS} цьвярдыні штодня перавозяць у сьвіраны да {PERCENT}% харчоў зь мясцовых кірмашоў за {COST} дэнараў." />
     <string id="BC_Council_AssignmentStatusCounterEspionage" text="Вышукваньне шпегаў павышае імавернасьць выкрыцьця падробленых прэтэнзіяў на {DISCOVERY} адсоткавых пунктаў.{newline}Абарона ад інтрыгаў: +{DEFENSE}. Вядзеньне інтрыгаў: -{OFFENSE}." />
     <string id="BC_Council_AssignmentStatusUncoverDissent" text="Паўстанцкія змовы разьвіваюцца на {SUPPRESSION}% павольней. Імавернасьць выкрыцьця падробленых прэтэнзіяў вырастае на {DISCOVERY} адсоткавых пунктаў." />
     <string id="BC_Council_AssignmentStatusSowRumors" text="Праз адпраўку агентаў за мяжу наша абарона дома слабее.{newline}Вядзеньне інтрыгаў: +{OFFENSE}. Абарона ад інтрыгаў: -{DEFENSE}." />
@@ -4842,8 +4842,8 @@
     <string id="BC_MCM_MemoryDuration" text="Множнік Працягласьці Памяці" />
     <string id="BC_MCM_MemoryDuration_Hint" text="Колькі часу паслугі і крыўды ўплываюць на адносіны. Таксама зьмяняе час, які застаўся ў існых успамінаў. Прадвызначана: 1×." />
     <string id="BC_RelationMemory_WarOfIndependence" text="Вайна за незалежнасьць" />
-    <string id="BC_CourtPlayerCrisis" text="Фракцыя {FACTION} ({REALM}) патрабуе замяніць парадак дня выклікам уладзе гаспадара {RULER}. Сход па-ранейшаму прызначаны на {DATE}. Вы можаце пагадзіцца або выдаткаваць {COST} уплыву, каб стрымаць гэты звычайны крызіс да канца тэрміну і захаваць парадак дня. Стрыманьне каштуе {RELATION} адносінаў з дамамі-чальцамі. Крытычная незадаволенасьць пры -100 усё яшчэ можа выклікаць надзвычайную справу." />
-    <string id="BC_CourtPlayerProposal" text="Фракцыя {FACTION} ({REALM}) прапануе: {MOTION}. Абмеркаваньне прызначанае на {DATE}. Ухваліце, каб апублікаваць мэту, замяніце, каб вылучыць палітыку празь меню гаспадарства цягам {DAYS} дзён (не пазьней за дзень да сходу), або заблякуйце за {COST} уплыву і {RELATION} адносінаў з дамамі-чальцамі. Падача каштуе {FILING} уплыву пры пачатку абмеркаваньня, а не цяпер." />
+    <string id="BC_CourtPlayerCrisis" text="Фракцыя {FACTION} з {REALM} патрабуе замяніць парадак дня выклікам уладзе гаспадара {RULER}. Сход па-ранейшаму прызначаны на {DATE}. Вы можаце пагадзіцца або выдаткаваць {COST} уплыву, каб стрымаць гэты звычайны крызіс да канца тэрміну і захаваць парадак дня. Стрыманьне каштуе {RELATION} адносінаў з дамамі-чальцамі. Крытычная незадаволенасьць пры -100 усё яшчэ можа выклікаць надзвычайную справу." />
+    <string id="BC_CourtPlayerProposal" text="Фракцыя {FACTION} з {REALM} прапануе: {MOTION}. Абмеркаваньне прызначанае на {DATE}. Ухваліце, каб апублікаваць мэту, замяніце, каб вылучыць палітыку празь меню гаспадарства цягам {DAYS} дзён (не пазьней за дзень да сходу), або заблякуйце за {COST} уплыву і {RELATION} адносінаў з дамамі-чальцамі. Падача каштуе {FILING} уплыву пры пачатку абмеркаваньня, а не цяпер." />
     <string id="BC_CourtNoMotion" text="Няма прапановы" />
     <string id="BC_CourtRepealObjective" text="Скасаваць палітыку {POLICY}" />
     <string id="BC_CourtEnactObjective" text="Увесьці палітыку {POLICY}" />
@@ -4853,23 +4853,23 @@
     <string id="BC_CourtBlockAgenda" text="Заблякаваць" />
     <string id="BC_CourtSubstituteAgenda" text="Замяніць" />
     <string id="BC_CourtConfirmAgenda" text="Пацьвердзіць" />
-    <string id="BC_CourtNominationExpired" text="Фракцыя {FACTION} ({REALM}) ня будзе мець парадку дня ў гэты тэрмін: вы ня вылучылі прапанову да абяцанага часу. Дамы-чальцы абураюцца нявыкананым абяцаньнем ({RELATION} адносінаў)." />
-    <string id="BC_CourtNominationReminder" text="Фракцыя {FACTION} ({REALM}) чакае вашага вылучэньня палітыкі. Апошні тэрмін: {DATE}." />
-    <string id="BC_CourtNewsCrisisSetAside" text="Фракцыя {OWNER} ({REALM}) пакуль адклала выклік кароне." />
-    <string id="BC_CourtNewsCrisisPending" text="Фракцыя {OWNER} ({REALM}) заклікае свайго лідара выступіць супраць кароны." />
-    <string id="BC_CourtNewsCrisis" text="Фракцыя {OWNER} ({REALM}) зьбярэцца {DATE}, каб вырашыць, ці кідаць выклік кароне." />
-    <string id="BC_CourtNewsNotProposed" text="Фракцыя {OWNER} ({REALM}) не падала палацу ніводнай прапановы." />
-    <string id="BC_CourtNewsSetAside" text="Фракцыя {OWNER} ({REALM}) адклала наступную прапанову: {MOTION}." />
-    <string id="BC_CourtNewsFiled" text="Фракцыя {OWNER} ({REALM}) падала палацу прапанову: {MOTION}." />
+    <string id="BC_CourtNominationExpired" text="Фракцыя {FACTION} з {REALM} ня будзе мець парадку дня ў гэты тэрмін: вы ня вылучылі прапанову да абяцанага часу. Дамы-чальцы абураюцца нявыкананым абяцаньнем ({RELATION} адносінаў)." />
+    <string id="BC_CourtNominationReminder" text="Фракцыя {FACTION} з {REALM} чакае вашага вылучэньня палітыкі. Апошні тэрмін: {DATE}." />
+    <string id="BC_CourtNewsCrisisSetAside" text="Фракцыя {OWNER} з {REALM} пакуль адклала выклік кароне." />
+    <string id="BC_CourtNewsCrisisPending" text="Фракцыя {OWNER} з {REALM} заклікае свайго лідара выступіць супраць кароны." />
+    <string id="BC_CourtNewsCrisis" text="Фракцыя {OWNER} з {REALM} зьбярэцца {DATE}, каб вырашыць, ці кідаць выклік кароне." />
+    <string id="BC_CourtNewsNotProposed" text="Фракцыя {OWNER} з {REALM} не падала палацу ніводнай прапановы." />
+    <string id="BC_CourtNewsSetAside" text="Фракцыя {OWNER} з {REALM} адклала наступную прапанову: {MOTION}." />
+    <string id="BC_CourtNewsFiled" text="Фракцыя {OWNER} з {REALM} падала палацу прапанову: {MOTION}." />
     <string id="BC_CourtNewsProtectionSent" text="Гаспадарства {CLIENT} даслала пасла ў {PROTECTOR}, шукаючы дапамогі супраць {THREAT}." />
-    <string id="BC_CourtNewsRally" text="Паны фракцыі {OWNER} ({REALM}) заклікаюць карону цьвёрда супрацьстаяць {TARGET}. Яны дамагаюцца перамогі да {DATE}." />
-    <string id="BC_CourtNewsClaim" text="Паны фракцыі {OWNER} ({REALM}) просяць карону прызнаць прэтэнзію дому {HOUSE} на {FIEF}." />
-    <string id="BC_CourtNewsTrade" text="Паны фракцыі {OWNER} ({REALM}) заклікаюць карону шукаць гандлёвай дамовы з {TARGET}." />
-    <string id="BC_CourtNewsPeace" text="Паны фракцыі {OWNER} ({REALM}) заклікаюць карону шукаць міру з {TARGET}." />
-    <string id="BC_CourtNewsCampaign" text="Паны фракцыі {OWNER} ({REALM}) заклікаюць карону ўзяцца за зброю супраць {TARGET}." />
-    <string id="BC_CourtNewsMarriage" text="Паны фракцыі {OWNER} ({REALM}) прапануюць шлюб паміж {FIRST} і {SECOND}, спадзеючыся зблізіць абодва дамы." />
-    <string id="BC_CourtNewsClientage" text="Паны фракцыі {OWNER} ({REALM}) заклікаюць карону патрабаваць падпарадкаваньня ад {TARGET}." />
-    <string id="BC_CourtNewsProposed" text="Фракцыя {OWNER} ({REALM}) прапанавала палацу новую справу: {MOTION}." />
+    <string id="BC_CourtNewsRally" text="Паны фракцыі {OWNER} ў з {REALM} заклікаюць карону цьвёрда супрацьстаяць {TARGET}. Яны дамагаюцца перамогі да {DATE}." />
+    <string id="BC_CourtNewsClaim" text="Паны фракцыі {OWNER} ў з {REALM} просяць карону прызнаць прэтэнзію дому {HOUSE} на {FIEF}." />
+    <string id="BC_CourtNewsTrade" text="Паны фракцыі {OWNER} ў з {REALM} заклікаюць карону шукаць гандлёвай дамовы з {TARGET}." />
+    <string id="BC_CourtNewsPeace" text="Паны фракцыі {OWNER} ў з {REALM} заклікаюць карону шукаць міру з {TARGET}." />
+    <string id="BC_CourtNewsCampaign" text="Паны фракцыі {OWNER} ў з {REALM} заклікаюць карону ўзяцца за зброю супраць {TARGET}." />
+    <string id="BC_CourtNewsMarriage" text="Паны фракцыі {OWNER} ў з {REALM} прапануюць шлюб паміж {FIRST} і {SECOND}, спадзеючыся зблізіць абодва дамы." />
+    <string id="BC_CourtNewsClientage" text="Паны фракцыі {OWNER} ў з {REALM} заклікаюць карону патрабаваць падпарадкаваньня ад {TARGET}." />
+    <string id="BC_CourtNewsProposed" text="Фракцыя {OWNER} з {REALM} прапанавала палацу новую справу: {MOTION}." />
     <string id="BC_CourtNominatePolicy" text="Вылучыць" />
     <string id="BC_CourtNominationExplanation" text="Вылучыць гэтую прапанову для сходу вашай фракцыі {DATE}. Уплыў цяпер не выдаткоўваецца; падача аплочваецца пры пачатку абмеркаваньня." />
     <string id="BC_RelationMemory_UnfulfilledFactionAgenda" text="Невыкананьне абяцанага парадку дня фракцыі" />
@@ -4917,9 +4917,9 @@
     <string id="BC_CourtNominationDates" text="Вылучэньне сканчаецца {DEADLINE}. Абмеркаваньне пачнецца {DATE}." />
     <string id="BC_CourtSessionDate" text="Сход для абмеркаваньня пачнецца {DATE}." />
     <string id="BC_CourtTermOpened" text="Дамы гаспадарства {REALM} сабраліся пры палацы на новы тэрмін." />
-    <string id="BC_CourtAgendaCrisis" text="Паны фракцыі {FACTION} ({REALM}) адклалі іншыя справы. Яны зьбяруцца {DATE}, каб вырашыць, ці патрабаваць адрачэньня гаспадара {RULER}." />
-    <string id="BC_CourtAgendaPassed" text="Бок {OWNER} ({REALM}) дамогся прыняцьця прапановы наконт палітыкі {POLICY}." />
-    <string id="BC_CourtAgendaDefeated" text="Бок {OWNER} ({REALM}) не дамогся прыняцьця прапановы наконт палітыкі {POLICY}." />
+    <string id="BC_CourtAgendaCrisis" text="Паны фракцыі {FACTION} ў {REALM} адклалі іншыя справы. Яны зьбяруцца {DATE}, каб вырашыць, ці патрабаваць адрачэньня гаспадара {RULER}." />
+    <string id="BC_CourtAgendaPassed" text="Бок {OWNER} з {REALM} дамогся прыняцьця прапановы наконт палітыкі {POLICY}." />
+    <string id="BC_CourtAgendaDefeated" text="Бок {OWNER} з {REALM} не дамогся прыняцьця прапановы наконт палітыкі {POLICY}." />
     <string id="BC_CrownReignNew" text="Пануе менш за месяц" />
     <string id="BC_CrownReignYear" text="1 год" />
     <string id="BC_CrownReignYears" text="Гадоў: {COUNT}" />
@@ -5080,7 +5080,7 @@
     <string id="BC_PlayerChallenge_Line" text="Вы мусіце быць законным спадкаемцам у чарзе гэтага гаспадарства. Адной прэтэнзіі недастаткова." />
     <string id="BC_PlayerChallenge_Pause" text="Узыход на пасад, іншы выклік або час аднаўленьня перашкаджаюць гэтаму дзеяньню." />
     <string id="BC_PlayerChallenge_Conflict" text="Ваш дом зьвязаны пагадненьнем, належыць да паўстанцкай фракцыі або гаспадарства ўжо ў грамадзянскай вайне." />
-    <string id="BC_PlayerChallenge_Support" text="Іншыя дамы ({HOUSES}) адгукнуліся на ваш заклік. Ці пашлеце вы патрабаваньне кароны гаспадару {RULER}, або адступіце? Адступленьне адкладзе наступны выклік." />
+    <string id="BC_PlayerChallenge_Support" text="Яшчэ {HOUSES} дамоў адгукнуліся на ваш заклік. Ці пашлеце вы патрабаваньне кароны гаспадару {RULER}, або адступіце? Адступленьне адкладзе наступны выклік." />
     <string id="BC_PlayerChallenge_Send" text="Паслаць ультыматум" />
     <string id="BC_PlayerChallenge_Withdraw" text="Адступіць" />
     <string id="BC_Hierarchy_ActionChallenge" text="Выклік" />
@@ -5102,7 +5102,7 @@
     <string id="BC_Contest_Later" text="Вырашыць Пазьней" />
     <string id="BC_Contest_Send" text="Выставіць ультыматум" />
     <string id="BC_Contest_Withdraw" text="Адклікаць выклік" />
-    <string id="BC_Contest_BackingReport" text="Іншыя дамы ({HOUSES}) адгукнуліся на заклік і паабяцалі падтрымаць вашую заяву пра несправядлівыя выбары." />
+    <string id="BC_Contest_BackingReport" text="Яшчэ {HOUSES} дамоў адгукнуліся на заклік і паабяцалі падтрымаць вашую заяву пра несправядлівыя выбары." />
     <string id="BC_Contest_FinalChoice" text="Ці будзеце вы дамагацца кароны, або адступіце?" />
     <string id="BC_Contest_PowerUnknown" text="Выведнікі пакуль ня могуць ацаніць вашую моц супраць прыхільнікаў героя {OPPONENT}." />
     <string id="BC_Contest_PowerDominant" text="Выведнікі паведамляюць, што вашыя сілы значна пераўзыходзяць прыхільнікаў героя {OPPONENT}." />
@@ -5269,36 +5269,36 @@
     <string id="BC_CourtSessionReport" text="{REPORT}&#xA;{EFFECT}" />
     <string id="BC_CourtEvent_TargetEffects" text="{TARGET}: {CHANGES}" />
     <string id="BC_CourtEvent_Retinue" text="сьвіта гаспадара {RULER}" />
-    <string id="BC_CourtCavalry_Report" text="Паны фракцыі {FACTION} ({REALM}) паслалі шляхецкую коньніцу ў сьвіту гаспадара {RULER}, аддаўшы сваіх хатніх коньнікаў на службу кароне." />
-    <string id="BC_CourtEstateInvestment_Report" text="Паны фракцыі {FACTION} ({REALM}) ўклалі сродкі ў кірмашы і майстэрні месцаў {TARGETS}, падтрымаўшы багацьцем мясцовы гандаль." />
-    <string id="BC_CourtStonemasons_Report" text="Паны фракцыі {FACTION} ({REALM}) даслалі ўмелых муляраў і матэрыялы ў месцы {TARGETS}, рамантуючы ўмацаваньні і даглядаючы ўладаньні." />
-    <string id="BC_CourtBanquet_Report" text="Баль фракцыі {FACTION} ({REALM}) зблізіў асобаў {TARGETS} з гаспадаром {RULER}, аднавіўшы сувязі шляхецкіх дамоў і кароны." />
-    <string id="BC_CourtEndorsement_Report" text="Паны фракцыі {FACTION} ({REALM}) публічна пацьвердзілі падтрымку гаспадара {RULER}, надаўшы вагу сваіх дамоў уладзе кароны." />
-    <string id="BC_CourtExtraordinaryAid_Report" text="Паны фракцыі {FACTION} ({REALM}) надалі надзвычайную дапамогу гаспадару {RULER}, адкрыўшы куфры на падтрымку кароны." />
-    <string id="BC_CourtCensure_Report" text="Паны фракцыі {FACTION} ({REALM}) афіцыйна асудзілі гаспадара {RULER}, паставіўшы меркаваньне кароны пад сумнеў перад палацам." />
-    <string id="BC_CourtInvestmentWithdrawn_Report" text="Паны фракцыі {FACTION} ({REALM}) адклікалі падтрымку кірмашоў месцаў {TARGETS}. Манеты ляжаць у прыватных куфрах, пакуль мясцовы гандаль пакутуе." />
-    <string id="BC_CourtLaborWithheld_Report" text="Паны фракцыі {FACTION} ({REALM}) затрымалі работнікаў і матэрыялы для месцаў {TARGETS}, пакінуўшы рамонт няскончаным, а ўмацаваньні занядбанымі." />
-    <string id="BC_CourtObstruction_Report" text="Службоўцы фракцыі {FACTION} ({REALM}) перашкаджаюць кіраваньню ў месцах {TARGETS}. Прашэньні застаюцца без адказу, а дзяржаўная праца занепадае." />
-    <string id="BC_CourtSnub_Report" text="Фракцыя {FACTION} ({REALM}) заахвоціла асобаў {TARGETS} да дэманстратыўнай зьнявагі кароны, паглыбіўшы разлад з гаспадаром {RULER}." />
-    <string id="BC_CourtArmyInspiration_Report" text="Вайсковы запал фракцыі {FACTION} ({REALM}) натхніў войскі пад камандаваньнем асобаў {TARGETS}, аднавіўшы рашучасьць служыць пад сьцягамі кароны." />
-    <string id="BC_CourtArmyProtest_Report" text="Незадаволенасьць фракцыі {FACTION} ({REALM}) узрушыла войскі пад камандаваньнем асобаў {TARGETS}. Ваяры ідуць усё больш неахвотна, а дысцыпліна слабее." />
-    <string id="BC_CourtVeterans_Report" text="На заклік фракцыі {FACTION} ({REALM}) дасьведчаныя ваяры далучыліся да сьвіты гаспадара {RULER}, прапаноўваючы мячы на службу кароне." />
-    <string id="BC_CourtMartialParade_Report" text="Паны фракцыі {FACTION} ({REALM}) зладзілі вялікі вайсковы парад у гонар гаспадара {RULER}, абвясьціўшы моц кароны перад натоўпам." />
-    <string id="BC_CourtGarrisonSupport_Report" text="Паны фракцыі {FACTION} ({REALM}) сабралі падтрымку гарнізонам месцаў {TARGETS}, заахвочваючы абаронцаў захоўваць вернасьць кароне." />
-    <string id="BC_CourtMartialGames_Report" text="Вайсковыя гульні фракцыі {FACTION} ({REALM}) зблізілі асобаў {TARGETS} з гаспадаром {RULER}, умацаваўшы сувязі спаборніцтвамі ўменьня і мужнасьці." />
-    <string id="BC_CourtNeglectedWatches_Report" text="Незадаволеная сьвіта фракцыі {FACTION} ({REALM}) занядбала варту ў месцах {TARGETS}, зьменшыўшы бясьпеку жыхароў і давер да кароны." />
-    <string id="BC_CourtMartialMockery_Report" text="Паны фракцыі {FACTION} ({REALM}) адкрыта высьмеялі ўменьне гаспадара {RULER} камандаваць, аслабіўшы становішча кароны пры палацы." />
-    <string id="BC_CourtAgriculturalAid_Report" text="Паны фракцыі {FACTION} ({REALM}) дапамаглі земляробчым сем'ям месцаў {TARGETS} даглядаць палі і падтрымліваць вёскі." />
-    <string id="BC_CourtRuralNoncooperation_Report" text="Заахвочаныя фракцыяй {FACTION} ({REALM}), вясковыя сем'і месцаў {TARGETS} адмовіліся супрацоўнічаць з каронай. Парушэньні пашкодзілі вясковаму жыцьцю." />
-    <string id="BC_CourtCommunityPatronage_Report" text="Фракцыя {FACTION} ({REALM}) апекавала супольнасьці, прадстаўленыя асобамі {TARGETS}, здабыўшы прыхільнасьць мясцовых зямянаў да гаспадара {RULER}." />
-    <string id="BC_CourtNotableAgitation_Report" text="Фракцыя {FACTION} ({REALM}) распаліла крыўды асобаў {TARGETS}, настроіўшы мясцовых зямянаў супраць {RULER}." />
-    <string id="BC_CourtFestival_Report" text="Паны фракцыі {FACTION} ({REALM}) прафінансавалі сьвяты ў месцах {TARGETS}, прымаючы просты люд дзеля добрай волі і згоды." />
-    <string id="BC_CourtDebtRelief_Report" text="Пры падтрымцы фракцыі {FACTION} ({REALM}) пазыкі ў месцах {TARGETS} былі дараваныя, палегчыўшы цяжкасьці і дазволіўшы гандлю аднавіцца." />
-    <string id="BC_CourtTownWatches_Report" text="На заклік фракцыі {FACTION} ({REALM}) жыхары месцаў {TARGETS} далучыліся да мясцовай варты, пашырыўшы ўдзел у захаваньні міру." />
-    <string id="BC_CourtStrikes_Report" text="Заахвочаныя фракцыяй {FACTION} ({REALM}), работнікі месцаў {TARGETS} склалі інструмэнты. Заробкі пакутуюць, а абурэньне каронай шырыцца." />
-    <string id="BC_CourtRiots_Report" text="Падбухторваньне фракцыі {FACTION} ({REALM}) выйшла на вуліцы месцаў {TARGETS}. Бунтаўнікі кідаюць выклік уладам і парушаюць мір." />
-    <string id="BC_CourtLevyEvasion_Report" text="Фракцыя {FACTION} ({REALM}) заахвоціла жыхароў месцаў {TARGETS} ухіляцца ад рушэньня, аслабіўшы мясцовы парадак і кінуўшы выклік кароне." />
-    <string id="BC_CourtTaxBoycott_Report" text="Заахвочаныя фракцыяй {FACTION} ({REALM}), падаткаплатнікі затрымалі выплаты ў непакоры кароне, пазбавіўшы гаспадара {RULER} даходаў." />
+    <string id="BC_CourtCavalry_Report" text="Паны фракцыі {FACTION} ў {REALM} паслалі шляхецкую коньніцу ў сьвіту гаспадара {RULER}, аддаўшы сваіх хатніх коньнікаў на службу кароне." />
+    <string id="BC_CourtEstateInvestment_Report" text="Паны фракцыі {FACTION} ў {REALM} ўклалі сродкі ў кірмашы і майстэрні месцаў {TARGETS}, падтрымаўшы багацьцем мясцовы гандаль." />
+    <string id="BC_CourtStonemasons_Report" text="Паны фракцыі {FACTION} ў {REALM} даслалі ўмелых муляраў і матэрыялы ў месцы {TARGETS}, рамантуючы ўмацаваньні і даглядаючы ўладаньні." />
+    <string id="BC_CourtBanquet_Report" text="Баль фракцыі {FACTION} ў {REALM} зблізіў асобаў {TARGETS} з гаспадаром {RULER}, аднавіўшы сувязі шляхецкіх дамоў і кароны." />
+    <string id="BC_CourtEndorsement_Report" text="Паны фракцыі {FACTION} ў {REALM} публічна пацьвердзілі падтрымку гаспадара {RULER}, надаўшы вагу сваіх дамоў уладзе кароны." />
+    <string id="BC_CourtExtraordinaryAid_Report" text="Паны фракцыі {FACTION} ў {REALM} надалі надзвычайную дапамогу гаспадару {RULER}, адкрыўшы куфры на падтрымку кароны." />
+    <string id="BC_CourtCensure_Report" text="Паны фракцыі {FACTION} ў {REALM} афіцыйна асудзілі гаспадара {RULER}, паставіўшы меркаваньне кароны пад сумнеў перад палацам." />
+    <string id="BC_CourtInvestmentWithdrawn_Report" text="Паны фракцыі {FACTION} ў {REALM} адклікалі падтрымку кірмашоў месцаў {TARGETS}. Манеты ляжаць у прыватных куфрах, пакуль мясцовы гандаль пакутуе." />
+    <string id="BC_CourtLaborWithheld_Report" text="Паны фракцыі {FACTION} ў {REALM} затрымалі работнікаў і матэрыялы для месцаў {TARGETS}, пакінуўшы рамонт няскончаным, а ўмацаваньні занядбанымі." />
+    <string id="BC_CourtObstruction_Report" text="Службоўцы фракцыі {FACTION} ў {REALM} перашкаджаюць кіраваньню ў месцах {TARGETS}. Прашэньні застаюцца без адказу, а дзяржаўная праца занепадае." />
+    <string id="BC_CourtSnub_Report" text="Фракцыя {FACTION} ў {REALM} заахвоціла асобаў {TARGETS} да дэманстратыўнай зьнявагі кароны, паглыбіўшы разлад з гаспадаром {RULER}." />
+    <string id="BC_CourtArmyInspiration_Report" text="Вайсковы запал фракцыі {FACTION} ў {REALM} натхніў войскі пад камандаваньнем асобаў {TARGETS}, аднавіўшы рашучасьць служыць пад сьцягамі кароны." />
+    <string id="BC_CourtArmyProtest_Report" text="Незадаволенасьць фракцыі {FACTION} ў {REALM} узрушыла войскі пад камандаваньнем асобаў {TARGETS}. Ваяры ідуць усё больш неахвотна, а дысцыпліна слабее." />
+    <string id="BC_CourtVeterans_Report" text="На заклік фракцыі {FACTION} ў {REALM} дасьведчаныя ваяры далучыліся да сьвіты гаспадара {RULER}, прапаноўваючы мячы на службу кароне." />
+    <string id="BC_CourtMartialParade_Report" text="Паны фракцыі {FACTION} ў {REALM} зладзілі вялікі вайсковы парад у гонар гаспадара {RULER}, абвясьціўшы моц кароны перад натоўпам." />
+    <string id="BC_CourtGarrisonSupport_Report" text="Паны фракцыі {FACTION} ў {REALM} сабралі падтрымку гарнізонам месцаў {TARGETS}, заахвочваючы абаронцаў захоўваць вернасьць кароне." />
+    <string id="BC_CourtMartialGames_Report" text="Вайсковыя гульні фракцыі {FACTION} ў {REALM} зблізілі асобаў {TARGETS} з гаспадаром {RULER}, умацаваўшы сувязі спаборніцтвамі ўменьня і мужнасьці." />
+    <string id="BC_CourtNeglectedWatches_Report" text="Незадаволеная сьвіта фракцыі {FACTION} ў {REALM} занядбала варту ў месцах {TARGETS}, зьменшыўшы бясьпеку жыхароў і давер да кароны." />
+    <string id="BC_CourtMartialMockery_Report" text="Паны фракцыі {FACTION} ў {REALM} адкрыта высьмеялі ўменьне гаспадара {RULER} камандаваць, аслабіўшы становішча кароны пры палацы." />
+    <string id="BC_CourtAgriculturalAid_Report" text="Паны фракцыі {FACTION} ў {REALM} дапамаглі земляробчым сем'ям месцаў {TARGETS} даглядаць палі і падтрымліваць вёскі." />
+    <string id="BC_CourtRuralNoncooperation_Report" text="Заахвочаныя фракцыяй {FACTION} ў {REALM}, вясковыя сем'і месцаў {TARGETS} адмовіліся супрацоўнічаць з каронай. Парушэньні пашкодзілі вясковаму жыцьцю." />
+    <string id="BC_CourtCommunityPatronage_Report" text="Фракцыя {FACTION} ў {REALM} апекавала супольнасьці, прадстаўленыя асобамі {TARGETS}, здабыўшы прыхільнасьць мясцовых зямянаў да гаспадара {RULER}." />
+    <string id="BC_CourtNotableAgitation_Report" text="Фракцыя {FACTION} ў {REALM} распаліла крыўды асобаў {TARGETS}, настроіўшы мясцовых зямянаў супраць {RULER}." />
+    <string id="BC_CourtFestival_Report" text="Паны фракцыі {FACTION} ў {REALM} прафінансавалі сьвяты ў месцах {TARGETS}, прымаючы просты люд дзеля добрай волі і згоды." />
+    <string id="BC_CourtDebtRelief_Report" text="Пры падтрымцы фракцыі {FACTION} ў {REALM} пазыкі ў месцах {TARGETS} былі дараваныя, палегчыўшы цяжкасьці і дазволіўшы гандлю аднавіцца." />
+    <string id="BC_CourtTownWatches_Report" text="На заклік фракцыі {FACTION} ў {REALM} жыхары месцаў {TARGETS} далучыліся да мясцовай варты, пашырыўшы ўдзел у захаваньні міру." />
+    <string id="BC_CourtStrikes_Report" text="Заахвочаныя фракцыяй {FACTION} ў {REALM}, работнікі месцаў {TARGETS} склалі інструмэнты. Заробкі пакутуюць, а абурэньне каронай шырыцца." />
+    <string id="BC_CourtRiots_Report" text="Падбухторваньне фракцыі {FACTION} ў {REALM} выйшла на вуліцы месцаў {TARGETS}. Бунтаўнікі кідаюць выклік уладам і парушаюць мір." />
+    <string id="BC_CourtLevyEvasion_Report" text="Фракцыя {FACTION} ў {REALM} заахвоціла жыхароў месцаў {TARGETS} ухіляцца ад рушэньня, аслабіўшы мясцовы парадак і кінуўшы выклік кароне." />
+    <string id="BC_CourtTaxBoycott_Report" text="Заахвочаныя фракцыяй {FACTION} ў {REALM}, падаткаплатнікі затрымалі выплаты ў непакоры кароне, пазбавіўшы гаспадара {RULER} даходаў." />
     <string id="BC_CurrentAgendaCompactDated" text="{AGENDA}&#xA;{DEADLINE}" />
     <string id="BC_AgendaDeadlineNomination" text="Вылучэньне сканчаецца {DATE}" />
     <string id="BC_AgendaDeadlineCrisis" text="Выклік разглядаецца {DATE}" />
@@ -5335,7 +5335,7 @@
     <string id="BC_CourtRiots_Agenda" text="Падбухторваць супраць гарадзкіх уладаў" />
     <string id="BC_CourtLevyEvasion_Agenda" text="Заахвочваць ухіленьне ад рушэньня" />
     <string id="BC_CourtTaxBoycott_Agenda" text="Ладзіць падатковы байкот" />
-    <string id="BC_CourtActivityInterrupted" text="Справа фракцыі {FACTION} ({REALM}) перарваная. Яе вынікі не ўдалося цалкам пацьвердзіць." />
+    <string id="BC_CourtActivityInterrupted" text="Справа фракцыі {FACTION} ў {REALM} перарваная. Яе вынікі не ўдалося цалкам пацьвердзіць." />
     <string id="BC_CourtActivityPartial" text="Частка справы перарваная; непацьверджаныя вынікі ня будуць паўтарацца." />
     <string id="BC_CourtActivityUnknown" text="Справа фракцыі" />
     <string id="BC_CourtActivityAt" text="{ACTIVITY}: {TARGET}" />
@@ -5345,7 +5345,7 @@
     <string id="BC_CourtActivityPositiveHint" text="Прыхільнасьць да кароны падштурхнула да гэтай справы.&#xA;Меркаваныя атрымальнікі: {TARGETS}&#xA;Прызначана на {DATE}." />
     <string id="BC_CourtActivityNegativeHint" text="Незадаволенасьць каронай падштурхнула да гэтай справы.&#xA;Меркаваныя атрымальнікі: {TARGETS}&#xA;Прызначана на {DATE}." />
     <string id="BC_AgendaShortCompleted" text="завершана" />
-    <string id="BC_CourtPlayerActivity" text="Фракцыя {FACTION} ({REALM}) прапануе: {MOTION}. Справа прызначаная на {DATE}; яна не патрабуе галасаваньня сойму або аплаты падачы. Ухваліце для абвяшчэньня, замяніце для вылучэньня палітыкі цягам {DAYS} дзён (да сходу) або заблякуйце за {COST} уплыву і {RELATION} адносінаў з дамамі-чальцамі." />
+    <string id="BC_CourtPlayerActivity" text="Фракцыя {FACTION} з {REALM} прапануе: {MOTION}. Справа прызначаная на {DATE}; яна не патрабуе галасаваньня сойму або аплаты падачы. Ухваліце для абвяшчэньня, замяніце для вылучэньня палітыкі цягам {DAYS} дзён (да сходу) або заблякуйце за {COST} уплыву і {RELATION} адносінаў з дамамі-чальцамі." />
     <string id="BC_CourtDebateDescription" text="абмеркаваць меркаваную тыранію гаспадара" />
     <string id="BC_CourtNoBusiness" text="завяршыць тэрмін без прапановы" />
     <string id="BC_CrownTermInvitation" text="У гаспадарстве {REALM} пачаўся новы палацавы тэрмін. Якую справу вы вынесяце перад палацам ад імя кароны? Прызначаны сход: {DATE}." />
@@ -5377,7 +5377,7 @@
     <string id="BC_CrownAccommodationUntil" text="Пагадненьне кароны дзейнічае да {DATE} або замены гаспадара. Асноўны настрой працягвае зрушвацца да базавага роўню; часовая надбаўка дадаецца асобна." />
     <string id="BC_CourtSeekPeace" text="Шукаць міру з {REALM}" />
     <string id="BC_CourtPeaceHint" text="{STATUS} Посьпех дае +10 настрою фракцыі; нявыкананьне ў тэрмін дае -10." />
-    <string id="BC_CourtPeaceBegun" text="Паны фракцыі {FACTION} ({REALM}) пагадзіліся дамагацца міру з {TARGET}. Яны спадзяюцца на падпісаньне дамовы да {DATE}." />
+    <string id="BC_CourtPeaceBegun" text="Паны фракцыі {FACTION} ў {REALM} пагадзіліся дамагацца міру з {TARGET}. Яны спадзяюцца на падпісаньне дамовы да {DATE}." />
     <string id="BC_CourtPeaceSucceeded" text="Гаспадарствы {REALM} і {TARGET} заключылі мір. Паны фракцыі {FACTION} вітаюць пагадненьне і хваляць карону за спыненьне баёў." />
     <string id="BC_CourtPeaceFailed" text="Палацавы тэрмін сканчаецца, а гаспадарствы {REALM} і {TARGET} усё яшчэ ваююць. Паны фракцыі {FACTION} папракаюць карону за няздольнасьць здабыць чаканы мір." />
     <string id="BC_CourtPeaceCancelled" text="Зьмена абставінаў перашкодзіла мірнай ініцыятыве фракцыі {FACTION} з {TARGET}. Справа адкладзеная без абвінавачаньняў." />
@@ -5394,7 +5394,7 @@
     <string id="BC_Parley_Reason_CourtPeaceInitiative" text="Нашая фракцыя заклікала спыніць гэтую вайну." />
     <string id="BC_Parley_Reason_CrownPeaceInitiative" text="Я падтрымаў тых, хто заклікае спыніць гэтую вайну." />
     <string id="BC_CourtSeekClientage" text="Дамагацца падпарадкаваньня гаспадарства {REALM}" />
-    <string id="BC_CourtClientageBegun" text="Паны фракцыі {FACTION} ({REALM}) падтрымалі патрабаваньне, каб {TARGET} прызнала карону сваім сюзэрэнам. Яны спадзяюцца на падпарадкаваньне гаспадара да {DATE}." />
+    <string id="BC_CourtClientageBegun" text="Паны фракцыі {FACTION} ў {REALM} падтрымалі патрабаваньне, каб {TARGET} прызнала карону сваім сюзэрэнам. Яны спадзяюцца на падпарадкаваньне гаспадара да {DATE}." />
     <string id="BC_CourtClientageSucceeded" text="Гаспадарства {TARGET} прызнала вярхоўную ўладу гаспадарства {REALM}. Паны фракцыі {FACTION} хваляць карону за выкананьне амбіцыі; іх давер да кіраўніцтва аднавіўся." />
     <string id="BC_CourtClientageFailed" text="Палацавы тэрмін сканчаецца, але гаспадарства {TARGET} не падпарадкавалася гаспадарству {REALM}. Паны фракцыі {FACTION} выказваюць незадаволенасьць і папракаюць карону за нявыкананую амбіцыю." />
     <string id="BC_CourtClientageCancelled" text="Зьмена абставінаў перашкодзіла амбіцыі фракцыі {FACTION} прывесьці гаспадарства {TARGET} пад абарону кароны. Справа адкладзеная без абвінавачаньняў." />
@@ -5409,9 +5409,9 @@
     <string id="BC_Parley_Reason_CrownClientageInitiative" text="Гэтыя ўмовы выканаюць амбіцыю, якой я надаў падтрымку кароны." />
     <string id="BC_WarClientageReason" text="{REASON} Палацавая ініцыятыва васалітэту: +{BONUS} падтрымкі вайны для гэтага дому." />
     <string id="BC_CourtSupportCampaign" text="Падтрымаць кампанію супраць {REALM}" />
-    <string id="BC_CourtCampaignBegun" text="Паны фракцыі {FACTION} ({REALM}) абяцалі падтрымаць выправу супраць {TARGET}. Яны чакаюць, што карона возьмецца за зброю да {DATE}." />
+    <string id="BC_CourtCampaignBegun" text="Паны фракцыі {FACTION} ў {REALM} абяцалі падтрымаць выправу супраць {TARGET}. Яны чакаюць, што карона возьмецца за зброю да {DATE}." />
     <string id="BC_CourtCampaignSucceeded" text="Сьцягі гаспадарства {REALM} паднятыя супраць {TARGET}. Паны фракцыі {FACTION} вітаюць рашэньне кароны ўзяцца за справу і ўхваляюць пачынаньне." />
-    <string id="BC_CourtCampaignFailed" text="Чарговы палацавы тэрмін мінуў без кампаніі супраць {TARGET}. Паны фракцыі {FACTION} ({REALM}) асуджаюць бязьдзейнасьць кароны; энтузіязм саступае крыўдзе." />
+    <string id="BC_CourtCampaignFailed" text="Чарговы палацавы тэрмін мінуў без кампаніі супраць {TARGET}. Паны фракцыі {FACTION} ў {REALM} асуджаюць бязьдзейнасьць кароны; энтузіязм саступае крыўдзе." />
     <string id="BC_CourtCampaignAttacked" text="Гаспадарства {TARGET} ударыла першым. Цяпер гаспадарства {REALM} мусіць абараняцца, таму наступ фракцыі {FACTION} страціў сэнс і адкладзены без абвінавачаньняў." />
     <string id="BC_CourtCampaignCancelled" text="Зьмена абставінаў перашкодзіла кампаніі фракцыі {FACTION} супраць {TARGET}. Справа адкладзеная без абвінавачаньняў." />
     <string id="BC_CourtCampaignHint" text="{STATUS} Законная наступальная абвестка дае +10 настрою фракцыі; нявыкананы тэрмін дае -10. Калі мэта нападзе першай, справа скончыцца бяз штрафу." />
@@ -5425,7 +5425,7 @@
     <string id="BC_WarCampaignReason" text="{REASON} Палацавая ініцыятыва кампаніі: +{BONUS} падтрымкі вайны для гэтага дому." />
     <string id="BC_CourtRestoreClaim" text="Падтрымаць прэтэнзію дому {HOUSE} на {FIEF}" />
     <string id="BC_CourtClaimGrace" text="Цяпер, калі воласьць {FIEF} у руках гаспадарства, фракцыя {FACTION} чакае прысуду палацу. Абяцаньне дому {HOUSE} застанецца да {DATE}, пакуль новыя справы пачнуцца ў наступным тэрміне." />
-    <string id="BC_CourtClaimBegun" text="Фракцыя {FACTION} ({REALM}) падтрымлівае прэтэнзію дому {HOUSE} на {FIEF}. Паны абяцаюць галасы ў сойме і на мірных перамовах, чакаючы законнага ўладаньня дому да {DATE}." />
+    <string id="BC_CourtClaimBegun" text="Фракцыя {FACTION} з {REALM} падтрымлівае прэтэнзію дому {HOUSE} на {FIEF}. Паны абяцаюць галасы ў сойме і на мірных перамовах, чакаючы законнага ўладаньня дому да {DATE}." />
     <string id="BC_CourtClaimSucceeded" text="Дом {HOUSE} атрымаў воласьць {FIEF}. Паны фракцыі {FACTION} хваляць карону за прызнаньне прэтэнзіі; давер да абароны шляхецкіх правоў аднавіўся." />
     <string id="BC_CourtClaimFailed" text="Прызначаны час мінуў, але дом {HOUSE} не атрымаў воласьць {FIEF}. Паны фракцыі {FACTION} папракаюць карону за нявыкананую прэтэнзію." />
     <string id="BC_CourtClaimCancelled" text="Зьмена абставінаў перашкодзіла справе фракцыі {FACTION} на карысьць дому {HOUSE} наконт воласьці {FIEF}. Паны адкладаюць яе без абвінавачаньняў." />
@@ -5441,7 +5441,7 @@
     <string id="BC_CourtClaimDetail" text="Да {UNTIL} дамы-ўдзельнікі і карона-НГП, прыхільная Шляхце, атрымліваюць +15 падтрымкі вайны, дамовы пра гэтую воласьць і яе разьмеркаваньня пазначанаму прэтэнзенту. Прыхільны гаспадар таксама аддае перавагу законнай дамове з гэтай воласьцю (+80 перавагі комплексу). Толькі канчатковае валоданьне прэтэнзента выконвае абяцаньне (+10 настрою); няўдача дае -10. Воласьць, здабытая ў тэрмін, але яшчэ не разьмеркаваная, атрымлівае ня больш за адно дадатковае абмеркаваньне з падтрымкай толькі разьмеркаваньня. Ваш выбар, абяцаныя галасы, дапушчальнасьць і кошты дамоваў нязьменныя." />
     <string id="BC_CourtDynasticLabel" text="Умацаваць сувязі з {REALM} праз шлюб" />
     <string id="BC_CourtDynasticRefused" text="Гаспадар {RULER} адхіліў прапанаваную пару {FIRST} і {SECOND}. Чаканы шлюб не ўзгоднены." />
-    <string id="BC_CourtDynasticBegun" text="Фракцыя {FACTION} ({REALM}) заклікае да шлюбу герояў {FIRST} і {SECOND}, каб зблізіць суверэнныя дамы. Паны падтрымліваюць хаўрус з {TARGET} у гэты палацавы тэрмін." />
+    <string id="BC_CourtDynasticBegun" text="Фракцыя {FACTION} гаспадарства {REALM} заклікае да шлюбу герояў {FIRST} і {SECOND}, каб зблізіць суверэнныя дамы. Паны падтрымліваюць хаўрус з {TARGET} у гэты палацавы тэрмін." />
     <string id="BC_CourtDynasticSucceeded" text="Героі {FIRST} і {SECOND} пабраліся шлюбам, зблізіўшы суверэнныя дамы гаспадарстваў {REALM} і {TARGET}. Фракцыя {FACTION} хваліць шлюб і падтрымлівае хаўрус да {DATE}." />
     <string id="BC_CourtDynasticFailed" text="Палацавы тэрмін скончыўся без чаканага шлюбу герояў {FIRST} і {SECOND}. Фракцыя {FACTION} расчараваная страчанай магчымасьцю ўмацаваць гаспадарскі дом." />
     <string id="BC_CourtDynasticCancelled" text="Зьмена абставінаў перашкодзіла шлюбу герояў {FIRST} і {SECOND}. Фракцыя {FACTION} адкладае справу без абвінавачаньняў." />
@@ -5486,7 +5486,7 @@
     <string id="BC_ProtectionReplyDate" text="Адказ чакаецца да {DATE}" />
     <string id="BC_ProtectionShortStatus" text="шукае абароны" />
     <string id="BC_ProtectionOtherFronts" text="{BODY}&#xA;&#xA;Гаспадарства {PROTECTOR} і яго васалы таксама супрацьстаяць ворагам {ENEMIES}. Іх сілы мусяць выканаць і гэтыя абавязкі." />
-    <string id="BC_CourtTradeBegun" text="Фракцыя {FACTION} ({REALM}) заклікае да цясьнейшага гандлю з {TARGET}. Паны абяцаюць падтрымку дамове, якая адкрые купцам абодвух гаспадарстваў кірмашы адзін аднаго. Яны просяць заключыць яе да канца палацавага тэрміну {DATE}." />
+    <string id="BC_CourtTradeBegun" text="Фракцыя {FACTION} з {REALM} заклікае да цясьнейшага гандлю з {TARGET}. Паны абяцаюць падтрымку дамове, якая адкрые купцам абодвух гаспадарстваў кірмашы адзін аднаго. Яны просяць заключыць яе да канца палацавага тэрміну {DATE}." />
     <string id="BC_CourtTradeCancelled" text="Зьмена абставінаў зрабіла гандлёвую дамову з {TARGET} недасяжнай. Фракцыя {FACTION} адкладае просьбу без папрокаў." />
     <string id="BC_CourtTradeClosed" text="Гэтая гандлёвая ініцыятыва скончылася." />
     <string id="BC_CourtTradeDetail" text="Шукаць гандлёвай дамовы да {UNTIL}. Дамы-ўдзельнікі і карона-НГП, прыхільная Волі, атрымліваюць +15 падтрымкі гандлю і аддаюць перавагу гэтаму партнэру пры звычайных прапановах. Ухваленьне парадку дня не падае галасаваньня. Базавыя кошты прапановаў, замежная згода і ваш выбар нязьменныя. Падпісаньне дае +10 ухваленьня дадаткова да сталых выгод гандлю; заканчэньне тэрміну або наш наўмысны наступ даюць -10. Непазьбежная страта дапушчальнасьці скасоўвае справу без абвінавачаньняў." />
@@ -5531,7 +5531,7 @@
     <string id="BC_TitleGrantReview" text="Разгледзець прашэньне пра тытул" />
     <string id="BC_TitleGrantShortStatus" text="чакаецца гаспадарскае наданьне" />
     <string id="BC_TitleGrantStatus" text="Пазначанае наданьне: тытул {TITLE} герою {RECIPIENT}. Апошні тэрмін: {DATE}. Патрэбныя гаспадарскі дазвол і 100 уплыву. Атрымальнік застаецца васалам; падначаленыя селішчы не надаюцца. Нявыкананае прашэньне Шляхты дае -10 ухваленьня напрыканцы тэрміну." />
-    <string id="BC_RallyBegun" text="Паны фракцыі {FACTION} ({REALM}) паабяцалі давесьці вайну супраць {TARGET} да канца. Яны чакаюць ад кароны перамогі да {DATE}." />
+    <string id="BC_RallyBegun" text="Паны фракцыі {FACTION} ў {REALM} паабяцалі давесьці вайну супраць {TARGET} да канца. Яны чакаюць ад кароны перамогі да {DATE}." />
     <string id="BC_RallyCancelled" text="Падзеі перашкодзілі кампаніі супраць {TARGET}. Фракцыя {FACTION} адкладае зварот без папрокаў." />
     <string id="BC_RallyDefeat" text="Параза ў вайне з {TARGET} горка расчаравала фракцыю {FACTION}. Паны папракаюць карону за правал кампаніі, якую абяцалі падтрымліваць." />
     <string id="BC_RallyDetail" text="На паседжаньні дамы-ўдзельнікі, якія шануюць Славу, атрымаюць да +15 Імкненьня да Вайны на адзін сэзон, але ня даўжэй за тэрмін сойму. Гаспадар, прыхільны да Славы, атрымлівае такі самы бонус, калі карона належыць ня вам. Перамога да {UNTIL} дадае +10 да настрою фракцыі, параза ці нявызначаны мір даюць -10, няскончаная кампанія — -5. Каб пачаць гуртаваньне, дадатковы ўплыў і галасаваньне не патрэбныя." />
@@ -5946,8 +5946,8 @@
     <string id="BC_CouncilMandateFile" text="Выкарыстаць мандат сойму для гэтага прызначэньня. Каштуе {COST} уплыву і пачынае абмеркаваньне на {DAYS} дзён. Мандат сканчаецца {DATE}." />
     <string id="BC_CourtAwaitingCouncilNomination" text="Чакаецца вашая прапанова прызначэньня ў сойм" />
     <string id="BC_CourtMandateDates" text="Мандат сканчаецца {DEADLINE}. Абмеркаваньне пачынаецца пры падачы прапановы." />
-    <string id="BC_CourtMandateExpired" text="Паны фракцыі {FACTION} ({REALM}) дарэмна чакалі абяцанай вамі прапановы. Іхнае цярпеньне скончылася, і яны запомняць парушанае абяцаньне." />
-    <string id="BC_CourtMandateReminder" text="Фракцыя {FACTION} ({REALM}) нагадвае пра давераную справу. Вынесьце прапанову перад палацам да {DATE}, каб іх давер да вас ня быў марны." />
+    <string id="BC_CourtMandateExpired" text="Паны фракцыі {FACTION} ў {REALM} дарэмна чакалі абяцанай вамі прапановы. Іхнае цярпеньне скончылася, і яны запомняць парушанае абяцаньне." />
+    <string id="BC_CourtMandateReminder" text="Фракцыя {FACTION} з {REALM} нагадвае пра давераную справу. Вынесьце прапанову перад палацам да {DATE}, каб іх давер да вас ня быў марны." />
     <string id="BC_NominationNotFiled" text="Палац ня мог разгледзець гэтую прапанову. Калі ваш мандат яшчэ дзейнічае, да яго сканчэньня можна падаць іншую." />
     <string id="BC_CourtPickerBack" text="Назад" />
     <string id="BC_CourtPickerContinue" text="Працягнуць" />
@@ -7885,7 +7885,7 @@
     <string id="BC_CourtCrisisSetAside" text="Адкласьці Крызіс" />
     <string id="BC_RoyalPeaceRestriction" text="Дзейнічае Каралеўскі Мір. Карона забараніла прыватныя наезды, прыватныя войны і адкліканьне тытулаў паводле прэтэнзіі ва ўсім гаспадарстве {REALM}. Засталося: {DAYS} дзён. Вашая прэтэнзія захоўваецца." />
     <string id="BC_RoyalPeaceSettling" text="Ранейшы дэкрэт Каралеўскага Міру яшчэ выконваецца." />
-    <string id="BC_RealmPeacePreview_ParticipantRelations" text="Скончыць усе прыватныя наезды ({FEUDS}) і прыватныя войны ({WARS}) у {REALM}. Кошт: {COST} уплыву ({PRICING}). Каралеўскі Мір забараняе новыя прыватныя канфлікты на 84 дні. Адносіны з каронай: {ARMED} для дамоў у прыватных войнах, {UNARMED} для дамоў толькі ў няўзброеных наездах. Дамы па-за спрэчкамі не губляюць адносінаў. Пазыка Тырана напалову зьмяншае дадатны штодзённы прырост уплыву на 84 дні." />
+    <string id="BC_RealmPeacePreview_ParticipantRelations" text="Скончыць усе прыватныя наезды і войны ў {REALM}. Наездаў: {FEUDS}, войнаў: {WARS}. Кошт: {COST} уплыву ({PRICING}). Каралеўскі Мір забараняе новыя прыватныя канфлікты на 84 дні. Адносіны з каронай: {ARMED} для дамоў у прыватных войнах, {UNARMED} для дамоў толькі ў няўзброеных наездах. Дамы па-за спрэчкамі не губляюць адносінаў. Пазыка Тырана напалову зьмяншае дадатны штодзённы прырост уплыву на 84 дні." />
     <string id="BC_RoyalPeaceWartime" text="час вайны" />
     <string id="BC_RoyalPeacePeacetime" text="мірны час, патройны кошт" />
     <string id="BC_RoyalPeaceAlreadyAnnounced" text="Дэкрэт Каралеўскага Міру ўжо абвешчаны." />

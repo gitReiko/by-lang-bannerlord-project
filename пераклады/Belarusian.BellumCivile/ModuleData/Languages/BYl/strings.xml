@@ -504,7 +504,7 @@
     <string id="BC_Treaty_SummaryListPair" text="{FIRST} i {SECOND}" />
     <string id="BC_Treaty_SummaryListAppend" text="{ITEM}, {REST}" />
     <string id="BC_Treaty_SummaryReleaseOnePrisoner" text="{FROM_REALM} vyzvalaje adnaho pałonnaha šlachciča dla haspadarstva {TO_REALM}" />
-    <string id="BC_Treaty_SummaryReleasePrisoners" text="{FROM_REALM} vyzvalaje pałonnuju šlachtu ({COUNT}) dla haspadarstva {TO_REALM}" />
+    <string id="BC_Treaty_SummaryReleasePrisoners" text="{FROM_REALM} vyzvalaje {COUNT} pałonnych sa šlachty dla {TO_REALM}" />
     <string id="BC_Treaty_SummaryReparations" text="{FROM_REALM} vypłačvaje haspadarstvu {TO_REALM} reparacyi ŭ pamiery {GOLD} denaraŭ" />
     <string id="BC_Treaty_SummaryTribute" text="{FROM_REALM} vypłačvaje haspadarstvu {TO_REALM} štodzionnuju daninu ŭ pamiery {GOLD} denaraŭ ciaham {DAYS} dzion" />
     <string id="BC_Treaty_SummaryRenounceClaim" text="kłan {CLAN_NAME} admaŭlajecca ad pretenzii na {TITLE_NAME}" />
@@ -1326,7 +1326,7 @@
     <string id="BC_UI_Hint_FactionType_Militarists" text="Vystupaje za niaspynnuju vajnu, vajskovy prestyž i panavańnie siłaj zamiest kampramisaŭ." />
     <string id="BC_UI_Hint_FactionType_Aristocrats" text="Abaraniaje šlachieckija pryvilei, spadkajemstva i palityčnyja pravy mahutnych kłanaŭ." />
     <string id="BC_UI_Hint_FactionType_Populists" text="Vystupaje za šyrejšyja mahčymaści, palohku dla drobnych panoŭ i palityki na karyść prostaha ludu." />
-    <string id="BC_UI_Hint_StartClaimFeud" text="Damahacca tytułu {TITLE_NAME} na padstavie pretenzii ({CLAIM_STRENGTH}).&#xA;&#xA;Ciapierašni trymalnik: {HOLDER_CLAN}&#xA;&#xA;Hety najezd pačnie pryvatnuju sprečku pamiž vašym domam i trymalnikam tytułu. Kali napružańnie ŭzraście, spravu možna budzie pieradać haspadaru." />
+    <string id="BC_UI_Hint_StartClaimFeud" text="Damahacca tytułu {TITLE_NAME} na padstavie pretenzii z siłaj {CLAIM_STRENGTH}.&#xA;&#xA;Ciapierašni trymalnik: {HOLDER_CLAN}&#xA;&#xA;Hety najezd pačnie pryvatnuju sprečku pamiž vašym domam i trymalnikam tytułu. Kali napružańnie ŭzraście, spravu možna budzie pieradać haspadaru." />
     <string id="BC_UI_Hint_StartClaimFeudGeneric" text="Pačać pryvatnuju sprečku za tytuł. Kali napružańnie ŭzraście, spravu možna budzie pieradać haspadaru." />
     <string id="BC_UI_Err_ClaimFeudNoTarget" text="Patrebnaja dziejnaja słabaja ci mocnaja pretenzija na tytuł inšaha vasalnaha domu ŭ vašym haspadarstvie. Možna taksama damahacca tytułu, jakim vy vałodajecie jurydyčna, a toj dom — faktyčna." />
     <string id="BC_UI_Err_ClaimFeudCivilWar" text="Padčas hramadzianskaj vajny ŭ haspadarstvie nielha pačynać novyja pryvatnyja najezdy." />
@@ -1768,65 +1768,65 @@
 
     <!-- IdeologyBehavior.cs Strings -->
     <string id="BC_Ideology_LeaderChange" text="Paśla schodu sojmu ŭ {KINGDOM_NAME} kłan {CLAN_NAME} aficyjna ŭznačaliŭ frakcyju {FACTION_NAME}." />
-    <string id="BC_Ideology_TensionsBoiled" text="Napružańnie vybuchnuła padčas schodu frakcyi {FACTION_NAME} ({KINGDOM_NAME})!" />
-    <string id="BC_Ideology_CoalitionTooWeak" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) padbuchtorvaje da adkrytaha paŭstańnia, ale zamała ściahoŭ adhukajecca na jaje zaklik. Vialikaj kaalicyi brakuje siły, kab ryzyknuć vystavić ultymatum." />
+    <string id="BC_Ideology_TensionsBoiled" text="Napružańnie vybuchnuła padčas schodu frakcyi {FACTION_NAME} z {KINGDOM_NAME}!" />
+    <string id="BC_Ideology_CoalitionTooWeak" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} padbuchtorvaje da adkrytaha paŭstańnia, ale zamała ściahoŭ adhukajecca na jaje zaklik. Vialikaj kaalicyi brakuje siły, kab ryzyknuć vystavić ultymatum." />
     <string id="BC_Ideology_DisbandReason_LoyaltyMandate" text="frakcyja {IDEOLOGY_NAME} zapatrabavała biezumoŭnaj łajalnaści karonie" />
     <string id="BC_Ideology_LeftReason_LoyaltyMandate" text="ich palityčnaja frakcyja {IDEOLOGY_NAME} zapatrabavała łajalnaści" />
     <string id="BC_Ideology_DisbandReason_Appeased" text="karona załahodziła jaje lidara" />
     <string id="BC_Ideology_DisbandReason_WeakSupport" text="joj nie ŭdałosia sabrać dastatkovuju padtrymku" />
     <string id="BC_Ideology_LeftReason_ColdFeet" text="jany spałochalisia" />
     <string id="BC_Ideology_LeftReason_BitterRivalry" text="praz zaciataje supiernictva ź lidaram frakcyi" />
-    <string id="BC_Ideology_KingExpelled" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) adrakłasia ad haspadara {RULER_NAME}, abviaściŭšy jaho zdradnikam svajoj spravy. {LEADER_NAME} stanovicca jaje novym abaroncam!" />
-    <string id="BC_Ideology_Mil_Parade" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zładziła vialiki vajskovy parad u honar haspadara {RULER_NAME}!" />
-    <string id="BC_Ideology_Mil_Reinforce" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) abjadnała svaje srodki, kab značna ŭzmacnić niekalki zamkaŭ." />
-    <string id="BC_Ideology_Mil_Veterans" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) padaryła haspadaru {RULER_NAME} elitnuju hanarovuju vartu z 15 vieteranaŭ." />
-    <string id="BC_Ideology_Mil_Inspire" text="Vajskovy honar frakcyi {FACTION_NAME} ({KINGDOM_NAME}) natchniŭ vajaroŭ. Usie dziejnyja vojski atrymali zhurtavanaść." />
-    <string id="BC_Ideology_Mil_Games" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zładziła vialikija vajskovyja hulni, palepšyŭšy adnosiny pamiž karonaj i advažnymi panami." />
-    <string id="BC_Ideology_Mil_Protest" text="Pratestujučy suprać kiraŭnictva karony, vojski pad kamandavańniem frakcyi {FACTION_NAME} ({KINGDOM_NAME}) zaznajuć značnuju stratu zhurtavanaści." />
+    <string id="BC_Ideology_KingExpelled" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} adrakłasia ad haspadara {RULER_NAME}, abviaściŭšy jaho zdradnikam svajoj spravy. {LEADER_NAME} stanovicca jaje novym abaroncam!" />
+    <string id="BC_Ideology_Mil_Parade" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zładziła vialiki vajskovy parad u honar haspadara {RULER_NAME}!" />
+    <string id="BC_Ideology_Mil_Reinforce" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} abjadnała svaje srodki, kab značna ŭzmacnić niekalki zamkaŭ." />
+    <string id="BC_Ideology_Mil_Veterans" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} padaryła haspadaru {RULER_NAME} elitnuju hanarovuju vartu z 15 vieteranaŭ." />
+    <string id="BC_Ideology_Mil_Inspire" text="Vajskovy honar frakcyi {FACTION_NAME} z {KINGDOM_NAME} natchniŭ vajaroŭ. Usie dziejnyja vojski atrymali zhurtavanaść." />
+    <string id="BC_Ideology_Mil_Games" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zładziła vialikija vajskovyja hulni, palepšyŭšy adnosiny pamiž karonaj i advažnymi panami." />
+    <string id="BC_Ideology_Mil_Protest" text="Pratestujučy suprać kiraŭnictva karony, vojski pad kamandavańniem frakcyi {FACTION_NAME} z {KINGDOM_NAME} zaznajuć značnuju stratu zhurtavanaści." />
     <string id="BC_Ideology_Mil_Desertion" text="Rasčaravanyja ŭładaj haspadara {RULER_NAME} u {KINGDOM_NAME}, vartavyja ŭ niekalkich vołaściach pakinuli svaje pasty." />
-    <string id="BC_Ideology_Mil_Skirmish" text="Zapalčyvy pan z {FACTION_NAME} ({KINGDOM_NAME}) spravakavaŭ pamiežnuju sutyčku, sapsavaŭšy dypłamatyčnyja adnosiny." />
-    <string id="BC_Ideology_Mil_Siphon" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) prysvoiła vajskovyja zapasy. Niekalki vołaściaŭ zaznali niedachop charčoŭ." />
-    <string id="BC_Ideology_Mil_Mockery" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) adkryta vyśmiejała vajskovuju dobleść haspadara {RULER_NAME}, paškodziŭšy ŭpłyvu karony." />
-    <string id="BC_Ideology_Pop_Festival" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) prafinansavała śviata prostaha ludu, padvysiŭšy łajalnaść u niekalkich haradach." />
-    <string id="BC_Ideology_Pop_Subsidies" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) dapamahła ziemlarobstvu, paskoryŭšy rost u niekalkich vioskach." />
-    <string id="BC_Ideology_Pop_Debt" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) raspačała prahramu daravańnia pazykaŭ. Roskvit rezka ŭzros u niekalkich vołaściach." />
-    <string id="BC_Ideology_Pop_Watches" text="Natchnionyja frakcyjaj {FACTION_NAME} ({KINGDOM_NAME}), prastaludziny masava pajšli ŭ haradzkuju vartu niekalkich sieliščaŭ." />
-    <string id="BC_Ideology_Pop_Food" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) razdavała charčy ad imia karala, palepšyŭšy adnosiny ź ziamianami prostaha pachodžańnia." />
-    <string id="BC_Ideology_Pop_Strikes" text="Padbuchtoranyja frakcyjaj {FACTION_NAME} ({KINGDOM_NAME}), viaskovyja zabastoŭki padarvali roskvit i łajalnaść u niekalkich vołaściach." />
-    <string id="BC_Ideology_Pop_Riots" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) padbuchtoryła nižejšyja sasłoŭji, vyklikaŭšy masavyja bunty ŭ niekalkich haradach." />
-    <string id="BC_Ideology_Pop_Sabotage" text="Sabataž zabieśpiačeńnia frakcyjaj {FACTION_NAME} ({KINGDOM_NAME}) škodzić rostu niekalkich viosak." />
-    <string id="BC_Ideology_Pop_Evasion" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zaachvočvała ŭchileńnie ad rušeńnia. Biaśpieka ŭpała ŭ niekalkich vołaściach." />
-    <string id="BC_Ideology_Pop_Slander" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) uźviała paklop na karonu, sapsavaŭšy reputacyju karala siarod kupcoŭ prostaha pachodžańnia." />
-    <string id="BC_Ideology_Roy_Tribute" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) uchvaliła haspadarskuju daninu karonie ŭ pamiery 15,000 denaraŭ." />
-    <string id="BC_Ideology_Roy_Infra" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zrabiła vialikija ŭkładańni ŭ infrastrukturu. Roskvit značna ŭzros u niekalkich vołaściach." />
-    <string id="BC_Ideology_Roy_Fealty" text="Publičnaje paćvierdžańnie ŭłady karony frakcyjaj {FACTION_NAME} ({KINGDOM_NAME}) dało haspadaru {RULER_NAME} značny palityčny ŭpłyŭ." />
-    <string id="BC_Ideology_Roy_Diplomats" text="Dypłamaty frakcyi {FACTION_NAME} ({KINGDOM_NAME}) paśpiachova palepšyli stanovišča karala siarod pazabłokavych kłanaŭ." />
-    <string id="BC_Ideology_Roy_Bury" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zamiała palityčnyja skandały, palepšyŭšy adnosiny pa ŭsim haspadarstvie." />
-    <string id="BC_Ideology_Roy_Mandate" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) publična asprečyła mandat karala, što pryviało da straty haspadarskaha ŭpłyvu." />
-    <string id="BC_Ideology_Roy_Boycott" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zładziła padatkovy bajkot, što kaštavaŭ karonie 15,000 denaraŭ." />
-    <string id="BC_Ideology_Roy_Gossip" text="Złosnyja pałacavyja plotki frakcyi {FACTION_NAME} ({KINGDOM_NAME}) sapsavali stanovišča karala siarod mahutnych kłanaŭ." />
-    <string id="BC_Ideology_Roy_Isolate" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) palityčna izalavała karonu, razarvaŭšy jaje suviazi ź niekalkimi panami." />
-    <string id="BC_Ideology_Roy_Gridlock" text="Biurakratyčny paralič, vyklikany frakcyjaj {FACTION_NAME} ({KINGDOM_NAME}), spyniŭ raźvićcio niekalkich vołaściaŭ." />
-    <string id="BC_Ideology_Ari_Cavalry" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) vystupiła ŭ poŭnaj mocy, padaryŭšy haspadarskaj śvicie 15 elitnych końnikaŭ." />
-    <string id="BC_Ideology_Ari_Monopolies" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) skarystałasia svaimi cechavymi manapolijami, uzbahaciŭšy niekalki bujnych haradoŭ." />
-    <string id="BC_Ideology_Ari_Banquet" text="Vialiki bal, zładžany frakcyjaj {FACTION_NAME} ({KINGDOM_NAME}), umacavaŭ chaŭrusy pamiž najvyšejšaj šlachtaj." />
-    <string id="BC_Ideology_Ari_Stonemasons" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zabiaśpiečyła niekalki zamkaŭ umiełymi mularami i zapasami." />
-    <string id="BC_Ideology_Ari_Crush" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) prydušyła drobnych panoŭ pry pałacy, uzmacniŭšy ŭpłyŭ haspadara i najvyšejšaj šlachty." />
+    <string id="BC_Ideology_Mil_Skirmish" text="Zapalčyvy pan z frakcyi {FACTION_NAME} z {KINGDOM_NAME} spravakavaŭ pamiežnuju sutyčku, sapsavaŭšy dypłamatyčnyja adnosiny." />
+    <string id="BC_Ideology_Mil_Siphon" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} prysvoiła vajskovyja zapasy. Niekalki vołaściaŭ zaznali niedachop charčoŭ." />
+    <string id="BC_Ideology_Mil_Mockery" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} adkryta vyśmiejała vajskovuju dobleść haspadara {RULER_NAME}, paškodziŭšy ŭpłyvu karony." />
+    <string id="BC_Ideology_Pop_Festival" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} prafinansavała śviata prostaha ludu, padvysiŭšy łajalnaść u niekalkich haradach." />
+    <string id="BC_Ideology_Pop_Subsidies" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} dapamahła ziemlarobstvu, paskoryŭšy rost u niekalkich vioskach." />
+    <string id="BC_Ideology_Pop_Debt" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} raspačała prahramu daravańnia pazykaŭ. Roskvit rezka ŭzros u niekalkich vołaściach." />
+    <string id="BC_Ideology_Pop_Watches" text="Natchnionyja frakcyjaj {FACTION_NAME} z {KINGDOM_NAME}, prastaludziny masava pajšli ŭ haradzkuju vartu niekalkich sieliščaŭ." />
+    <string id="BC_Ideology_Pop_Food" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} razdavała charčy ad imia karala, palepšyŭšy adnosiny ź ziamianami prostaha pachodžańnia." />
+    <string id="BC_Ideology_Pop_Strikes" text="Padbuchtoranyja frakcyjaj {FACTION_NAME} z {KINGDOM_NAME}, viaskovyja zabastoŭki padarvali roskvit i łajalnaść u niekalkich vołaściach." />
+    <string id="BC_Ideology_Pop_Riots" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} padbuchtoryła nižejšyja sasłoŭji, vyklikaŭšy masavyja bunty ŭ niekalkich haradach." />
+    <string id="BC_Ideology_Pop_Sabotage" text="Sabataž zabieśpiačeńnia frakcyjaj {FACTION_NAME} z {KINGDOM_NAME} škodzić rostu niekalkich viosak." />
+    <string id="BC_Ideology_Pop_Evasion" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zaachvočvała ŭchileńnie ad rušeńnia. Biaśpieka ŭpała ŭ niekalkich vołaściach." />
+    <string id="BC_Ideology_Pop_Slander" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} uźviała paklop na karonu, sapsavaŭšy reputacyju karala siarod kupcoŭ prostaha pachodžańnia." />
+    <string id="BC_Ideology_Roy_Tribute" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} uchvaliła haspadarskuju daninu karonie ŭ pamiery 15,000 denaraŭ." />
+    <string id="BC_Ideology_Roy_Infra" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zrabiła vialikija ŭkładańni ŭ infrastrukturu. Roskvit značna ŭzros u niekalkich vołaściach." />
+    <string id="BC_Ideology_Roy_Fealty" text="Publičnaje paćvierdžańnie ŭłady karony frakcyjaj {FACTION_NAME} z {KINGDOM_NAME} dało haspadaru {RULER_NAME} značny palityčny ŭpłyŭ." />
+    <string id="BC_Ideology_Roy_Diplomats" text="Dypłamaty frakcyi {FACTION_NAME} z {KINGDOM_NAME} paśpiachova palepšyli stanovišča karala siarod pazabłokavych kłanaŭ." />
+    <string id="BC_Ideology_Roy_Bury" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zamiała palityčnyja skandały, palepšyŭšy adnosiny pa ŭsim haspadarstvie." />
+    <string id="BC_Ideology_Roy_Mandate" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} publična asprečyła mandat karala, što pryviało da straty haspadarskaha ŭpłyvu." />
+    <string id="BC_Ideology_Roy_Boycott" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zładziła padatkovy bajkot, što kaštavaŭ karonie 15,000 denaraŭ." />
+    <string id="BC_Ideology_Roy_Gossip" text="Złosnyja pałacavyja plotki frakcyi {FACTION_NAME} z {KINGDOM_NAME} sapsavali stanovišča karala siarod mahutnych kłanaŭ." />
+    <string id="BC_Ideology_Roy_Isolate" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} palityčna izalavała karonu, razarvaŭšy jaje suviazi ź niekalkimi panami." />
+    <string id="BC_Ideology_Roy_Gridlock" text="Biurakratyčny paralič, vyklikany frakcyjaj {FACTION_NAME} z {KINGDOM_NAME}, spyniŭ raźvićcio niekalkich vołaściaŭ." />
+    <string id="BC_Ideology_Ari_Cavalry" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} vystupiła ŭ poŭnaj mocy, padaryŭšy haspadarskaj śvicie 15 elitnych końnikaŭ." />
+    <string id="BC_Ideology_Ari_Monopolies" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} skarystałasia svaimi cechavymi manapolijami, uzbahaciŭšy niekalki bujnych haradoŭ." />
+    <string id="BC_Ideology_Ari_Banquet" text="Vialiki bal, zładžany frakcyjaj {FACTION_NAME} z {KINGDOM_NAME}, umacavaŭ chaŭrusy pamiž najvyšejšaj šlachtaj." />
+    <string id="BC_Ideology_Ari_Stonemasons" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zabiaśpiečyła niekalki zamkaŭ umiełymi mularami i zapasami." />
+    <string id="BC_Ideology_Ari_Crush" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} prydušyła drobnych panoŭ pry pałacy, uzmacniŭšy ŭpłyŭ haspadara i najvyšejšaj šlachty." />
     <string id="BC_Ideology_Ari_Encroach" text="Bałans siłaŭ u {KINGDOM_NAME} źmianiajecca. Frakcyja {FACTION_NAME} paśpiachova pasiahnuła na paŭnamoctvy karony, kab uzmacnić svaje sasłoŭji." />
-    <string id="BC_Ideology_Ari_Hoard" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) nazapasiła bahaćcie ŭ pryvatnych skarbnicach, abvaliŭšy ekanomiku niekalkich haradoŭ." />
+    <string id="BC_Ideology_Ari_Hoard" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} nazapasiła bahaćcie ŭ pryvatnych skarbnicach, abvaliŭšy ekanomiku niekalkich haradoŭ." />
     <string id="BC_Ideology_Ari_Snub" text="Padčas uzhodnienaha prajaŭleńnia pahardy ŭ {KINGDOM_NAME} najvyšejšaja šlachta demanstratyŭna adviarnułasia ad tronu." />
-    <string id="BC_Ideology_Ari_Bully" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) biaźlitasna zapałochvała drobnych panoŭ, vyklikaŭšy žorstkija ŭnutranyja najezdy." />
-    <string id="BC_Ideology_Ari_Labor" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) admoviłasia nadać sialanskuju pracoŭnuju siłu, zatrymaŭšy ŭtrymańnie niekalkich zamkaŭ." />
-    <string id="BC_Ideology_MovePolicy" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) aficyjna prapanavała {ACTION} palityku «{POLICY_NAME}»." />
+    <string id="BC_Ideology_Ari_Bully" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} biaźlitasna zapałochvała drobnych panoŭ, vyklikaŭšy žorstkija ŭnutranyja najezdy." />
+    <string id="BC_Ideology_Ari_Labor" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} admoviłasia nadać sialanskuju pracoŭnuju siłu, zatrymaŭšy ŭtrymańnie niekalkich zamkaŭ." />
+    <string id="BC_Ideology_MovePolicy" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} aficyjna prapanavała {ACTION} palityku «{POLICY_NAME}»." />
     <string id="BC_Ideology_Repeal" text="skasavać" />
     <string id="BC_Ideology_Enact" text="uvieści" />
-    <string id="BC_Ideology_NeutralStance" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) sabrałasia pry pałacy, ale nie znajšła pytańniaŭ dla dziejnaha paradku dnia i pakul zachoŭvaje niejtralnuju pazicyju." />
-    <string id="BC_Ideology_NoSuitablePolicy" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) abmierkavała zakony haspadarstva, ale siońnia nie znajšła prydatnych źmienaŭ palityki dla prapanovy." />
-    <string id="BC_Ideology_PolicyOutmaneuvered" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) spadziavałasia {ACTION} palityku «{POLICY_NAME}», ale jaje lidara {LEADER_NAME} pierajhrali pry pałacy, i jamu nie chapiła ŭpłyvu, kab prymusova ŭklučyć prapanovu ŭ paradak dnia." />
-    <string id="BC_Ideology_CallCoalition" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) dasiahnuła miažy ciarpieńnia i zaklikaje da vialikaj kaalicyi, kab zrynuć svajho tyrana!" />
-    <string id="BC_Ideology_PurgeSympathizers" text="Dasiahnuŭšy viaršyni zadavolenaści, frakcyja {FACTION_NAME} ({KINGDOM_NAME}) całkam ačyściła svaje šerahi ad prychilnikaŭ paŭstancaŭ." />
-    <string id="BC_Ideology_MandateLoyalty" text="Padčas svajho sojmu frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zapatrabavała biezumoŭnaj łajalnaści haspadaru {RULER_NAME}, prymusiŭšy ŭsich čalcoŭ pakul pakinuć svaje intryhi." />
-    <string id="BC_Ideology_GrandRally" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) zładziła vialiki schod, śviatkujučy nieparušany mir i svaju biezumoŭnuju łajalnaść karonie." />
+    <string id="BC_Ideology_NeutralStance" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} sabrałasia pry pałacy, ale nie znajšła pytańniaŭ dla dziejnaha paradku dnia i pakul zachoŭvaje niejtralnuju pazicyju." />
+    <string id="BC_Ideology_NoSuitablePolicy" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} abmierkavała zakony haspadarstva, ale siońnia nie znajšła prydatnych źmienaŭ palityki dla prapanovy." />
+    <string id="BC_Ideology_PolicyOutmaneuvered" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} spadziavałasia {ACTION} palityku «{POLICY_NAME}», ale jaje lidara {LEADER_NAME} pierajhrali pry pałacy, i jamu nie chapiła ŭpłyvu, kab prymusova ŭklučyć prapanovu ŭ paradak dnia." />
+    <string id="BC_Ideology_CallCoalition" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} dasiahnuła miažy ciarpieńnia i zaklikaje da vialikaj kaalicyi, kab zrynuć svajho tyrana!" />
+    <string id="BC_Ideology_PurgeSympathizers" text="Dasiahnuŭšy viaršyni zadavolenaści, frakcyja {FACTION_NAME} z {KINGDOM_NAME} całkam ačyściła svaje šerahi ad prychilnikaŭ paŭstancaŭ." />
+    <string id="BC_Ideology_MandateLoyalty" text="Padčas svajho sojmu frakcyja {FACTION_NAME} z {KINGDOM_NAME} zapatrabavała biezumoŭnaj łajalnaści haspadaru {RULER_NAME}, prymusiŭšy ŭsich čalcoŭ pakul pakinuć svaje intryhi." />
+    <string id="BC_Ideology_GrandRally" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} zładziła vialiki schod, śviatkujučy nieparušany mir i svaju biezumoŭnuju łajalnaść karonie." />
     <string id="BC_Ideology_NeutralityPenalty" text="Pany haspadarstva sumniavajucca, kamu vy viernyja. Vašyja adnosiny ź lidaram {CLAN_LEADER} pahoršylisia (-1)." />
     <string id="BC_Ideology_ExpelVote" text="Haspadarskim dekretam {RULER_NAME} sklikaŭ panoŭ haspadarstva, kab vynieści prysud ab viernaści lidara {CLAN_LEADER} z {CLAN_NAME}." />
     <string id="BC_Ideology_RebellionInsteadOfExecution" text="Zamiest taho kab stać pierad katam, {LEADER_NAME} z {CLAN_NAME} padniaŭ svaje ściahi ŭ adkrytym paŭstańni!" />
@@ -1837,10 +1837,10 @@
     <string id="BC_CourtDisbandedNoSupport" text="Frakcyja «{FACTION}» raspałasia biez padtrymki ŭ pałacy. Jaje apošni dom, {HOUSE}, dałučyŭsia da frakcyi «{OTHER_FACTION}»." />
 
     <!-- NotificationHelper.cs Strings -->
-    <string id="BC_Notification_Joined" text="Kłan {CLAN_NAME} paabiacaŭ padtrymku frakcyi {FACTION_NAME} ({KINGDOM_NAME})." />
-    <string id="BC_Notification_Formed" text="Kłan {CLAN_NAME} zhurtavaŭ prychilnikaŭ, kab stvaryć frakcyju {FACTION_NAME} ({KINGDOM_NAME})." />
-    <string id="BC_Notification_Abandoned" text="Kłan {CLAN_NAME} pakinuŭ frakcyju {FACTION_NAME} ({KINGDOM_NAME}) ({REASON})." />
-    <string id="BC_Notification_Dissolved" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) aficyjna raspuščanaja, bo {REASON}." />
+    <string id="BC_Notification_Joined" text="Kłan {CLAN_NAME} paabiacaŭ padtrymku frakcyi {FACTION_NAME} z {KINGDOM_NAME}." />
+    <string id="BC_Notification_Formed" text="Kłan {CLAN_NAME} zhurtavaŭ prychilnikaŭ, kab stvaryć frakcyju {FACTION_NAME} z {KINGDOM_NAME}." />
+    <string id="BC_Notification_Abandoned" text="Kłan {CLAN_NAME} pakinuŭ frakcyju {FACTION_NAME} z {KINGDOM_NAME} ({REASON})." />
+    <string id="BC_Notification_Dissolved" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} aficyjna raspuščanaja, bo {REASON}." />
     <string id="BC_Notification_Defected" text="Na chvali pośpiechaŭ haspadarstva {REBEL_KINGDOM} {LEADER_NAME} z kłanu {CLAN_NAME} pierajšoŭ na inšy bok i abviaściŭ padtrymku paŭstańniu!" />
     <string id="BC_Demand_Independence" text="dali im niezaležnaść ad haspadarstva" />
     <string id="BC_Demand_Abdication" text="adraklisia ad pasadu" />
@@ -2138,7 +2138,7 @@
     <string id="BC_GenderLaw_Equal_Desc" text="Poł nia maje vahi ŭ čarzie spadkajemstva." />
     <string id="BC_GenderLaw_MaleOnly_Desc" text="Spadkavać mohuć tolki mužčyny. Kali ŭ domie nie zastaniecca nivodnaha mužčyny, jaho ziemli i tytuły viernucca da karony, a acaleły dom zachavaje mocnyja pretenzii." />
     <string id="BC_GenderLaw_FemaleOnly_Desc" text="Spadkavać mohuć tolki žančyny. Kali ŭ domie nie zastaniecca nivodnaj žančyny, jaho ziemli i tytuły viernucca da karony, a acaleły dom zachavaje mocnyja pretenzii." />
-    <string id="BC_GenderLineEscheat_Notification" text="Paśla śmierci hieroja {DECEASED_HERO} nie zastałosia zakonnaha spadkajemcy ({GENDER}), tamu ziemli i tytuły kłanu {CLAN_NAME} viarnulisia da {CROWN_CLAN}. Acaleły dom zachoŭvaje mocnyja pretenzii na svaje byłyja ŭładańni." />
+    <string id="BC_GenderLineEscheat_Notification" text="Paśla śmierci hieroja {DECEASED_HERO} nie zastałosia zakonnaha spadkajemcy {GENDER}, tamu ziemli i tytuły kłanu {CLAN_NAME} viarnulisia da {CROWN_CLAN}. Acaleły dom zachoŭvaje mocnyja pretenzii na svaje byłyja ŭładańni." />
     <string id="BC_DynasticLineEscheat_Notification" text="Paśla śmierci hieroja {DECEASED_HERO} nie zastałosia zakonnaha kroŭnaha svajaka, tamu ziemli i tytuły kłanu {CLAN_NAME} viarnulisia da {CROWN_CLAN}. Acaleły dom zachoŭvaje mocnyja pretenzii na svaje byłyja ŭładańni." />
     <string id="BC_Regency_Started" text="Pakolki {?WARD.GENDER}spadkajemica{?}spadkajemca{\?} {WARD} jašče nie {?WARD.GENDER}dasiahnuła{?}dasiahnuŭ{\?} paŭnalećcia, rehient {REGENT} uziaŭ na siabie rehienctva kłanu {CLAN} da paŭnalećcia {?WARD.GENDER}zakonnaj spadkajemicy{?}zakonnaha spadkajemcy{\?}." />
     <string id="BC_Regency_RegentReplaced" text="Paśla sychodu rehienta {OLD_REGENT} novy rehient {NEW_REGENT} uziaŭ na siabie rehienctva kłanu {CLAN} pry {?WARD.GENDER}spadkajemicy{?}spadkajemcy{\?} {WARD}." />
@@ -2211,7 +2211,7 @@
     <string id="BC_Revoke_Militarist" text="śćviardžajučy, što sprečnyja ćviardyni nia musiać zastavacca ŭ niapeŭnych rukach" />
     <string id="BC_Revoke_Royalist" text="śćviardžajučy, što paradak pad karonaj patrabuje jasnaha i zakonnaha vałodańnia" />
     <string id="BC_Revoke_Default" text="zaklikajučy sojm raźviazać sprečku za tytuł" />
-    <string id="BC_Notification_FiefRevocation" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) prapanavała damahacca zakonnaj pretenzii kłanu {CLAIMANT_CLAN} na sielišča {SETTLEMENT_NAME}, {THEME_LINE}." />
+    <string id="BC_Notification_FiefRevocation" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} prapanavała damahacca zakonnaj pretenzii kłanu {CLAIMANT_CLAN} na sielišča {SETTLEMENT_NAME}, {THEME_LINE}." />
     <string id="BC_Proxy_Desc_0" text="finansavać darožnych razbojnikaŭ, jakija napadajuć na haspadarskija ŭładańni" />
     <string id="BC_Proxy_Desc_1" text="tajemna pierapraŭlać zbroju i padbuchtorvać da viaskovaha paŭstańnia" />
     <string id="BC_Proxy_Desc_2" text="raspuskać złosnyja čutki, što škodziać haspadarskamu ŭpłyvu" />
@@ -2404,9 +2404,9 @@
 
     <!-- Coalition Loyalty Choice  (NotificationHelper.ShowCoalitionChoiceToPlayer) -->
     <string id="BC_Coalition_SweptIn_Title" text="Frakcyja {TRIGGERING_FACTION} Zaklikaje da Vajny!" />
-    <string id="BC_Coalition_SweptIn_Desc" text="Frakcyja {TRIGGERING_FACTION} ({KINGDOM_NAME}) abviaściła adkrytaje paŭstańnie suprać {RULER_NAME}, zhurtavaŭšy ŭsich niezadavolenych panoŭ vakoł svajoj spravy. Vašaja frakcyja {PLAYER_FACTION} adhuknułasia na hety zaklik, i vašyja pany ŭžo ŭ pachodzie.&#xA;&#xA;Ci pajedziecie vy ź imi, ci staniecie na bok karony?" />
+    <string id="BC_Coalition_SweptIn_Desc" text="Frakcyja {TRIGGERING_FACTION} z {KINGDOM_NAME} abviaściła adkrytaje paŭstańnie suprać {RULER_NAME}, zhurtavaŭšy ŭsich niezadavolenych panoŭ vakoł svajoj spravy. Vašaja frakcyja {PLAYER_FACTION} adhuknułasia na hety zaklik, i vašyja pany ŭžo ŭ pachodzie.&#xA;&#xA;Ci pajedziecie vy ź imi, ci staniecie na bok karony?" />
     <string id="BC_Coalition_Title" text="Frakcyja {FACTION_NAME} Paŭstała!" />
-    <string id="BC_Coalition_Desc" text="Vašaja palityčnaja frakcyja {FACTION_NAME} ({KINGDOM_NAME}) abviaściła adkrytaje paŭstańnie suprać {RULER_NAME}. Vašyja paplečniki-pany ŭžo iduć na vajnu.&#xA;&#xA;Ci pojdziecie vy ź imi, ci staniecie na bok karony?" />
+    <string id="BC_Coalition_Desc" text="Vašaja palityčnaja frakcyja {FACTION_NAME} z {KINGDOM_NAME} abviaściła adkrytaje paŭstańnie suprać {RULER_NAME}. Vašyja paplečniki-pany ŭžo iduć na vajnu.&#xA;&#xA;Ci pojdziecie vy ź imi, ci staniecie na bok karony?" />
     <string id="BC_Coalition_Join" text="Iści na Vajnu" />
     <string id="BC_Coalition_Loyal" text="Stać na Bok Karony" />
     <string id="BC_Coalition_JoinedMsg" text="Vy vystupajecie z paŭstańniem. Vašyja ściahi dałučajucca da frakcyi {FACTION_NAME} u pachodzie suprać {RULER_NAME}!" />
@@ -2435,8 +2435,8 @@
 
 
     <!-- PolicyDeliberationBehavior — deliberation window, stance dialogue, bribe -->
-    <string id="BC_PolicyDelib_Announcement" text="Frakcyja {FACTION_NAME} ({KINGDOM_NAME}) aficyjna prapanavała {ACTION} palityku «{POLICY_NAME}». Pałac abmiarkuje hetuju prapanovu i skliča hałasavańnie ciaham {DAYS} dzion." />
-    <string id="BC_PolicyDelib_PlayerAnnouncement" text="Inicyjatar {PROPOSER_NAME} z {FACTION_NAME} ({KINGDOM_NAME}) aficyjna prapanavaŭ {ACTION} palityku «{POLICY_NAME}». Pałac abmiarkuje jaje i skliča hałasavańnie ciaham {DAYS} dzion." />
+    <string id="BC_PolicyDelib_Announcement" text="Frakcyja {FACTION_NAME} z {KINGDOM_NAME} aficyjna prapanavała {ACTION} palityku «{POLICY_NAME}». Pałac abmiarkuje hetuju prapanovu i skliča hałasavańnie ciaham {DAYS} dzion." />
+    <string id="BC_PolicyDelib_PlayerAnnouncement" text="Inicyjatar {PROPOSER_NAME} z {FACTION_NAME} z {KINGDOM_NAME} aficyjna prapanavaŭ {ACTION} palityku «{POLICY_NAME}». Pałac abmiarkuje jaje i skliča hałasavańnie ciaham {DAYS} dzion." />
     <string id="BC_PolicyDelib_RulingCouncil" text="sojm haspadarstva" />
     <string id="BC_PolicyDelib_SoloRulerImmediate" text="Pakolki inšych panoŭ dla parady niama, {RULER_NAME} nieadkładna vydaje haspadarski dekret {ACTION} palityku «{POLICY_NAME}»." />
     <string id="BC_UI_PolicyDeliberating" text="Haspadarstva ŭžo abmiarkoŭvaje źmienu palityki. Dačakajciesia ciapierašniaha hałasavańnia, pierš čym prapanoŭvać inšuju." />
@@ -2972,7 +2972,7 @@
     <string id="BC_Parley_Term_RenounceClaim" text="kłan {CLAN_NAME} admaŭlajecca ad pretenzii na {TITLE_NAME}" />
     <string id="BC_Parley_Politics_DiscreditOption" text="Dyskredytavać {RULER_NAME}" />
     <string id="BC_Parley_Politics_HumiliateOption" text="Prynizić {RULER_NAME}" />
-    <string id="BC_Parley_Politics_RenounceClaimHint" text="Prymušaje kłan {CLAN_NAME} admovicca ad pretenzii na {TITLE_NAME} (siła: {STRENGTH}). Pretenzija vydalajecca pry zaćvierdžańni damovy." />
+    <string id="BC_Parley_Politics_RenounceClaimHint" text="Prymušaje kłan {CLAN_NAME} admovicca ad pretenzii na {TITLE_NAME}. Hetaja pretenzija {STRENGTH}. Pretenzija vydalajecca pry zaćvierdžańni damovy." />
     <string id="BC_Parley_Politics_DiscreditHint" text="Publična dyskredytuje {RULER_NAME}: 30 viadomaści i 60 upłyvu pierachodziać ad pieramožanaha panoŭnaha kłanu da pieramožnaha. Adnosiny pamiž haspadarami paharšajucca na 10. Zamianiaje lubuju inšuju sastupku ŭ prestyžy ŭ damovie." />
     <string id="BC_Parley_Politics_HumiliateHint" text="Publična prynižaje {RULER_NAME}: 50 viadomaści i 100 upłyvu pierachodziać ad pieramožanaha panoŭnaha kłanu da pieramožnaha. Adnosiny pamiž haspadarami paharšajucca na 25. Zamianiaje lubuju inšuju sastupku ŭ prestyžy ŭ damovie." />
     <string id="BC_Parley_Term_DiscreditRuler" text="{TO_REALM} dyskredytuje haspadara {RULER_NAME} z haspadarstva {FROM_REALM}" />
@@ -3082,7 +3082,7 @@
     <string id="BC_PolicyCrownTrust" text="Dalejšaja haspadarskaja ŭłada musić abapiracca na naš davier da karony. Pry nastroi {LOW} abo nižej my suprać; vyšej za {LOW} my ŭstrymlivajemsia ad supracivu; pry {HIGH} abo vyšej padtrymlivajem. Ciapierašni nastroj: {MOOD}.&#xA;&#xA;Hetaja palityčnaja pazicyja nie źmianiaje tryvałaha ŭpłyvu zakonu na našyja intaresy abo ciažaru centralizacyi." />
     <string id="BC_PolicyTraditionCrownTrust" text="My padtrymlivajem karonu pry nastroi {HIGH} i vyšej. Nižej za {HIGH} my ŭstrymlivajemsia ad padtrymki, a pry {LOW} i nižej vystupajem suprać. Ciapierašni nastroj: {MOOD}.&#xA;&#xA;Kožny haspadarski zakon, jaki my ŭchvalajem, daje +{GAIN} da nastroju, da +{CAP} ahułam." />
     <string id="BC_PolicyLastingInterest" text="Tryvały ŭpłyŭ hetaha zakonu na intaresy frakcyi vyznačaje jaho ŭkład u nastroj. Hatoŭnaść dać bolš haspadarskaj ułady moža źmianiacca z davieram da karony; praviercie kartku palityki, kab daviedacca ciapierašniuju palityčnuju pazicyju." />
-    <string id="BC_CourtPolicyStanceWithdrawn" text="Frakcyja {FACTION} ({REALM}) bolš nie padtrymlivaje svaju prapanovu nakont palityki {POLICY}. Čalcy adklikajuć prapanovu biez paprokaŭ lidaru." />
+    <string id="BC_CourtPolicyStanceWithdrawn" text="Frakcyja {FACTION} z {REALM} bolš nie padtrymlivaje svaju prapanovu nakont palityki {POLICY}. Čalcy adklikajuć prapanovu biez paprokaŭ lidaru." />
     <string id="BC_CourtPolicyStanceResolved" text="Hałasavańnie ab palitycy {POLICY} u {REALM} skončyłasia. Frakcyja {OWNER} užo adklikała padtrymku i nie zaličvaje vynik svajmu lidaru ni ŭ zasłuhu, ni ŭ vinu." />
     <string id="BC_Parley_Reason_HighEnthusiasm" text="Ja ŭsio jašče prahnu praciahnuć baraćbu." />
     <string id="BC_Parley_Reason_UnrealizedWarAdvantage" text="My zasłužyli bolš žorstkija ŭmovy." />
@@ -3605,7 +3605,7 @@
     <string id="BC_MapWarScore_RebellingAgainst" text="Paŭstańnie suprać {RULER_NAME} z {REALM_NAME}" />
     <string id="BC_MapWarScore_DefendingRealmAgainst" text="Abarona haspadarstva suprać {RULER_NAME} z {REALM_NAME}" />
     <string id="BC_MapWarScore_PressingClaimAgainst" text="Damahańnie pretenzii suprać {RULER_NAME} z {REALM_NAME}" />
-    <string id="BC_MapWarScore_DefendingClaimAgainst" text="Abarona sprečnaj pretenzii: suprać {RULER_NAME} ({REALM_NAME})" />
+    <string id="BC_MapWarScore_DefendingClaimAgainst" text="Abarona sprečnaj pretenzii: suprać {RULER_NAME} z {REALM_NAME}" />
     <string id="BC_MapWarScore_Total" text="Vajenny lik" />
     <string id="BC_MapWarScore_TerritorialControl" text="Kantrol terytoryi" />
     <string id="BC_MapWarScore_BattleAdvantage" text="Pieravaha ŭ bitvach" />
@@ -3905,8 +3905,8 @@
     <string id="BC_Council_AssignmentStatusFabricateGrievances" text="Karona fabrykuje pretenzii na {PROGRESS}% chutčej. Ryzyka vykryćcia vyrastaje na {DISCOVERY} adsotkavych punktaŭ." />
     <string id="BC_Council_AssignmentStatusAuditVassals" text="Karona źbiraje na {SERVICE}% bolš fieadalnych płaciažoŭ." />
     <string id="BC_Council_AssignmentStatusSubsidizeInfrastructure" text="Budaŭniki pracujuć na {CONSTRUCTION}% chutčej u {STRONGHOLDS} ćviardyniach, pakul karona płacić {COST} denaraŭ štodnia." />
-    <string id="BC_Council_AssignmentStatusStockpileProvisions" text="Kožnaja z našych ćviardyniaŭ ({STRONGHOLDS}) atrymlivaje da {FOOD} charčoŭ štodnia, pakul karona płacić {COST} denaraŭ štodnia." />
-    <string id="BC_Council_AssignmentStatusStockpileProvisionsHap" text="Našyja ćviardyni ({STRONGHOLDS}) štodnia pieravoziać u śvirany da {PERCENT}% charčoŭ ź miascovych kirmašoŭ za {COST} denaraŭ." />
+    <string id="BC_Council_AssignmentStatusStockpileProvisions" text="Kožnaja z našych {STRONGHOLDS} ćviardyniaŭ atrymlivaje da {FOOD} charčoŭ štodnia, pakul karona płacić {COST} denaraŭ štodnia." />
+    <string id="BC_Council_AssignmentStatusStockpileProvisionsHap" text="Našyja {STRONGHOLDS} ćviardyni štodnia pieravoziać u śvirany da {PERCENT}% charčoŭ ź miascovych kirmašoŭ za {COST} denaraŭ." />
     <string id="BC_Council_AssignmentStatusCounterEspionage" text="Vyšukvańnie špiehaŭ pavyšaje imaviernaść vykryćcia padroblenych pretenzijaŭ na {DISCOVERY} adsotkavych punktaŭ.{newline}Abarona ad intryhaŭ: +{DEFENSE}. Viadzieńnie intryhaŭ: -{OFFENSE}." />
     <string id="BC_Council_AssignmentStatusUncoverDissent" text="Paŭstanckija zmovy raźvivajucca na {SUPPRESSION}% pavolniej. Imaviernaść vykryćcia padroblenych pretenzijaŭ vyrastaje na {DISCOVERY} adsotkavych punktaŭ." />
     <string id="BC_Council_AssignmentStatusSowRumors" text="Praz adpraŭku ahientaŭ za miažu naša abarona doma słabieje.{newline}Viadzieńnie intryhaŭ: +{OFFENSE}. Abarona ad intryhaŭ: -{DEFENSE}." />
@@ -4842,8 +4842,8 @@
     <string id="BC_MCM_MemoryDuration" text="Množnik Praciahłaści Pamiaci" />
     <string id="BC_MCM_MemoryDuration_Hint" text="Kolki času pasłuhi i kryŭdy ŭpłyvajuć na adnosiny. Taksama źmianiaje čas, jaki zastaŭsia ŭ isnych uspaminaŭ. Pradvyznačana: 1×." />
     <string id="BC_RelationMemory_WarOfIndependence" text="Vajna za niezaležnaść" />
-    <string id="BC_CourtPlayerCrisis" text="Frakcyja {FACTION} ({REALM}) patrabuje zamianić paradak dnia vyklikam uładzie haspadara {RULER}. Schod pa-raniejšamu pryznačany na {DATE}. Vy možacie pahadzicca abo vydatkavać {COST} upłyvu, kab strymać hety zvyčajny kryzis da kanca terminu i zachavać paradak dnia. Strymańnie kaštuje {RELATION} adnosinaŭ z damami-čalcami. Krytyčnaja niezadavolenaść pry -100 usio jašče moža vyklikać nadzvyčajnuju spravu." />
-    <string id="BC_CourtPlayerProposal" text="Frakcyja {FACTION} ({REALM}) prapanuje: {MOTION}. Abmierkavańnie pryznačanaje na {DATE}. Uchvalicie, kab apublikavać metu, zamianicie, kab vyłučyć palityku praź mieniu haspadarstva ciaham {DAYS} dzion (nie paźniej za dzień da schodu), abo zablakujcie za {COST} upłyvu i {RELATION} adnosinaŭ z damami-čalcami. Padača kaštuje {FILING} upłyvu pry pačatku abmierkavańnia, a nie ciapier." />
+    <string id="BC_CourtPlayerCrisis" text="Frakcyja {FACTION} z {REALM} patrabuje zamianić paradak dnia vyklikam uładzie haspadara {RULER}. Schod pa-raniejšamu pryznačany na {DATE}. Vy možacie pahadzicca abo vydatkavać {COST} upłyvu, kab strymać hety zvyčajny kryzis da kanca terminu i zachavać paradak dnia. Strymańnie kaštuje {RELATION} adnosinaŭ z damami-čalcami. Krytyčnaja niezadavolenaść pry -100 usio jašče moža vyklikać nadzvyčajnuju spravu." />
+    <string id="BC_CourtPlayerProposal" text="Frakcyja {FACTION} z {REALM} prapanuje: {MOTION}. Abmierkavańnie pryznačanaje na {DATE}. Uchvalicie, kab apublikavać metu, zamianicie, kab vyłučyć palityku praź mieniu haspadarstva ciaham {DAYS} dzion (nie paźniej za dzień da schodu), abo zablakujcie za {COST} upłyvu i {RELATION} adnosinaŭ z damami-čalcami. Padača kaštuje {FILING} upłyvu pry pačatku abmierkavańnia, a nie ciapier." />
     <string id="BC_CourtNoMotion" text="Niama prapanovy" />
     <string id="BC_CourtRepealObjective" text="Skasavać palityku {POLICY}" />
     <string id="BC_CourtEnactObjective" text="Uvieści palityku {POLICY}" />
@@ -4853,23 +4853,23 @@
     <string id="BC_CourtBlockAgenda" text="Zablakavać" />
     <string id="BC_CourtSubstituteAgenda" text="Zamianić" />
     <string id="BC_CourtConfirmAgenda" text="Paćvierdzić" />
-    <string id="BC_CourtNominationExpired" text="Frakcyja {FACTION} ({REALM}) nia budzie mieć paradku dnia ŭ hety termin: vy nia vyłučyli prapanovu da abiacanaha času. Damy-čalcy aburajucca niavykananym abiacańniem ({RELATION} adnosinaŭ)." />
-    <string id="BC_CourtNominationReminder" text="Frakcyja {FACTION} ({REALM}) čakaje vašaha vyłučeńnia palityki. Apošni termin: {DATE}." />
-    <string id="BC_CourtNewsCrisisSetAside" text="Frakcyja {OWNER} ({REALM}) pakul adkłała vyklik karonie." />
-    <string id="BC_CourtNewsCrisisPending" text="Frakcyja {OWNER} ({REALM}) zaklikaje svajho lidara vystupić suprać karony." />
-    <string id="BC_CourtNewsCrisis" text="Frakcyja {OWNER} ({REALM}) źbiarecca {DATE}, kab vyrašyć, ci kidać vyklik karonie." />
-    <string id="BC_CourtNewsNotProposed" text="Frakcyja {OWNER} ({REALM}) nie padała pałacu nivodnaj prapanovy." />
-    <string id="BC_CourtNewsSetAside" text="Frakcyja {OWNER} ({REALM}) adkłała nastupnuju prapanovu: {MOTION}." />
-    <string id="BC_CourtNewsFiled" text="Frakcyja {OWNER} ({REALM}) padała pałacu prapanovu: {MOTION}." />
+    <string id="BC_CourtNominationExpired" text="Frakcyja {FACTION} z {REALM} nia budzie mieć paradku dnia ŭ hety termin: vy nia vyłučyli prapanovu da abiacanaha času. Damy-čalcy aburajucca niavykananym abiacańniem ({RELATION} adnosinaŭ)." />
+    <string id="BC_CourtNominationReminder" text="Frakcyja {FACTION} z {REALM} čakaje vašaha vyłučeńnia palityki. Apošni termin: {DATE}." />
+    <string id="BC_CourtNewsCrisisSetAside" text="Frakcyja {OWNER} z {REALM} pakul adkłała vyklik karonie." />
+    <string id="BC_CourtNewsCrisisPending" text="Frakcyja {OWNER} z {REALM} zaklikaje svajho lidara vystupić suprać karony." />
+    <string id="BC_CourtNewsCrisis" text="Frakcyja {OWNER} z {REALM} źbiarecca {DATE}, kab vyrašyć, ci kidać vyklik karonie." />
+    <string id="BC_CourtNewsNotProposed" text="Frakcyja {OWNER} z {REALM} nie padała pałacu nivodnaj prapanovy." />
+    <string id="BC_CourtNewsSetAside" text="Frakcyja {OWNER} z {REALM} adkłała nastupnuju prapanovu: {MOTION}." />
+    <string id="BC_CourtNewsFiled" text="Frakcyja {OWNER} z {REALM} padała pałacu prapanovu: {MOTION}." />
     <string id="BC_CourtNewsProtectionSent" text="Haspadarstva {CLIENT} dasłała pasła ŭ {PROTECTOR}, šukajučy dapamohi suprać {THREAT}." />
-    <string id="BC_CourtNewsRally" text="Pany frakcyi {OWNER} ({REALM}) zaklikajuć karonu ćviorda supraćstajać {TARGET}. Jany damahajucca pieramohi da {DATE}." />
-    <string id="BC_CourtNewsClaim" text="Pany frakcyi {OWNER} ({REALM}) prosiać karonu pryznać pretenziju domu {HOUSE} na {FIEF}." />
-    <string id="BC_CourtNewsTrade" text="Pany frakcyi {OWNER} ({REALM}) zaklikajuć karonu šukać handlovaj damovy z {TARGET}." />
-    <string id="BC_CourtNewsPeace" text="Pany frakcyi {OWNER} ({REALM}) zaklikajuć karonu šukać miru z {TARGET}." />
-    <string id="BC_CourtNewsCampaign" text="Pany frakcyi {OWNER} ({REALM}) zaklikajuć karonu ŭziacca za zbroju suprać {TARGET}." />
-    <string id="BC_CourtNewsMarriage" text="Pany frakcyi {OWNER} ({REALM}) prapanujuć šlub pamiž {FIRST} i {SECOND}, spadziejučysia zblizić abodva damy." />
-    <string id="BC_CourtNewsClientage" text="Pany frakcyi {OWNER} ({REALM}) zaklikajuć karonu patrabavać padparadkavańnia ad {TARGET}." />
-    <string id="BC_CourtNewsProposed" text="Frakcyja {OWNER} ({REALM}) prapanavała pałacu novuju spravu: {MOTION}." />
+    <string id="BC_CourtNewsRally" text="Pany frakcyi {OWNER} ŭ z {REALM} zaklikajuć karonu ćviorda supraćstajać {TARGET}. Jany damahajucca pieramohi da {DATE}." />
+    <string id="BC_CourtNewsClaim" text="Pany frakcyi {OWNER} ŭ z {REALM} prosiać karonu pryznać pretenziju domu {HOUSE} na {FIEF}." />
+    <string id="BC_CourtNewsTrade" text="Pany frakcyi {OWNER} ŭ z {REALM} zaklikajuć karonu šukać handlovaj damovy z {TARGET}." />
+    <string id="BC_CourtNewsPeace" text="Pany frakcyi {OWNER} ŭ z {REALM} zaklikajuć karonu šukać miru z {TARGET}." />
+    <string id="BC_CourtNewsCampaign" text="Pany frakcyi {OWNER} ŭ z {REALM} zaklikajuć karonu ŭziacca za zbroju suprać {TARGET}." />
+    <string id="BC_CourtNewsMarriage" text="Pany frakcyi {OWNER} ŭ z {REALM} prapanujuć šlub pamiž {FIRST} i {SECOND}, spadziejučysia zblizić abodva damy." />
+    <string id="BC_CourtNewsClientage" text="Pany frakcyi {OWNER} ŭ z {REALM} zaklikajuć karonu patrabavać padparadkavańnia ad {TARGET}." />
+    <string id="BC_CourtNewsProposed" text="Frakcyja {OWNER} z {REALM} prapanavała pałacu novuju spravu: {MOTION}." />
     <string id="BC_CourtNominatePolicy" text="Vyłučyć" />
     <string id="BC_CourtNominationExplanation" text="Vyłučyć hetuju prapanovu dla schodu vašaj frakcyi {DATE}. Upłyŭ ciapier nie vydatkoŭvajecca; padača apłočvajecca pry pačatku abmierkavańnia." />
     <string id="BC_RelationMemory_UnfulfilledFactionAgenda" text="Nievykanańnie abiacanaha paradku dnia frakcyi" />
@@ -4917,9 +4917,9 @@
     <string id="BC_CourtNominationDates" text="Vyłučeńnie skančajecca {DEADLINE}. Abmierkavańnie pačniecca {DATE}." />
     <string id="BC_CourtSessionDate" text="Schod dla abmierkavańnia pačniecca {DATE}." />
     <string id="BC_CourtTermOpened" text="Damy haspadarstva {REALM} sabralisia pry pałacy na novy termin." />
-    <string id="BC_CourtAgendaCrisis" text="Pany frakcyi {FACTION} ({REALM}) adkłali inšyja spravy. Jany źbiarucca {DATE}, kab vyrašyć, ci patrabavać adračeńnia haspadara {RULER}." />
-    <string id="BC_CourtAgendaPassed" text="Bok {OWNER} ({REALM}) damohsia pryniaćcia prapanovy nakont palityki {POLICY}." />
-    <string id="BC_CourtAgendaDefeated" text="Bok {OWNER} ({REALM}) nie damohsia pryniaćcia prapanovy nakont palityki {POLICY}." />
+    <string id="BC_CourtAgendaCrisis" text="Pany frakcyi {FACTION} ŭ {REALM} adkłali inšyja spravy. Jany źbiarucca {DATE}, kab vyrašyć, ci patrabavać adračeńnia haspadara {RULER}." />
+    <string id="BC_CourtAgendaPassed" text="Bok {OWNER} z {REALM} damohsia pryniaćcia prapanovy nakont palityki {POLICY}." />
+    <string id="BC_CourtAgendaDefeated" text="Bok {OWNER} z {REALM} nie damohsia pryniaćcia prapanovy nakont palityki {POLICY}." />
     <string id="BC_CrownReignNew" text="Panuje mienš za miesiac" />
     <string id="BC_CrownReignYear" text="1 hod" />
     <string id="BC_CrownReignYears" text="Hadoŭ: {COUNT}" />
@@ -5080,7 +5080,7 @@
     <string id="BC_PlayerChallenge_Line" text="Vy musicie być zakonnym spadkajemcam u čarzie hetaha haspadarstva. Adnoj pretenzii niedastatkova." />
     <string id="BC_PlayerChallenge_Pause" text="Uzychod na pasad, inšy vyklik abo čas adnaŭleńnia pieraškadžajuć hetamu dziejańniu." />
     <string id="BC_PlayerChallenge_Conflict" text="Vaš dom źviazany pahadnieńniem, naležyć da paŭstanckaj frakcyi abo haspadarstva ŭžo ŭ hramadzianskaj vajnie." />
-    <string id="BC_PlayerChallenge_Support" text="Inšyja damy ({HOUSES}) adhuknulisia na vaš zaklik. Ci pašlecie vy patrabavańnie karony haspadaru {RULER}, abo adstupicie? Adstupleńnie adkładzie nastupny vyklik." />
+    <string id="BC_PlayerChallenge_Support" text="Jašče {HOUSES} damoŭ adhuknulisia na vaš zaklik. Ci pašlecie vy patrabavańnie karony haspadaru {RULER}, abo adstupicie? Adstupleńnie adkładzie nastupny vyklik." />
     <string id="BC_PlayerChallenge_Send" text="Pasłać ultymatum" />
     <string id="BC_PlayerChallenge_Withdraw" text="Adstupić" />
     <string id="BC_Hierarchy_ActionChallenge" text="Vyklik" />
@@ -5102,7 +5102,7 @@
     <string id="BC_Contest_Later" text="Vyrašyć Paźniej" />
     <string id="BC_Contest_Send" text="Vystavić ultymatum" />
     <string id="BC_Contest_Withdraw" text="Adklikać vyklik" />
-    <string id="BC_Contest_BackingReport" text="Inšyja damy ({HOUSES}) adhuknulisia na zaklik i paabiacali padtrymać vašuju zajavu pra niespraviadlivyja vybary." />
+    <string id="BC_Contest_BackingReport" text="Jašče {HOUSES} damoŭ adhuknulisia na zaklik i paabiacali padtrymać vašuju zajavu pra niespraviadlivyja vybary." />
     <string id="BC_Contest_FinalChoice" text="Ci budziecie vy damahacca karony, abo adstupicie?" />
     <string id="BC_Contest_PowerUnknown" text="Vyviedniki pakul nia mohuć acanić vašuju moc suprać prychilnikaŭ hieroja {OPPONENT}." />
     <string id="BC_Contest_PowerDominant" text="Vyviedniki paviedamlajuć, što vašyja siły značna pieraŭzychodziać prychilnikaŭ hieroja {OPPONENT}." />
@@ -5269,36 +5269,36 @@
     <string id="BC_CourtSessionReport" text="{REPORT}&#xA;{EFFECT}" />
     <string id="BC_CourtEvent_TargetEffects" text="{TARGET}: {CHANGES}" />
     <string id="BC_CourtEvent_Retinue" text="śvita haspadara {RULER}" />
-    <string id="BC_CourtCavalry_Report" text="Pany frakcyi {FACTION} ({REALM}) pasłali šlachieckuju końnicu ŭ śvitu haspadara {RULER}, addaŭšy svaich chatnich końnikaŭ na słužbu karonie." />
-    <string id="BC_CourtEstateInvestment_Report" text="Pany frakcyi {FACTION} ({REALM}) ŭkłali srodki ŭ kirmašy i majsterni miescaŭ {TARGETS}, padtrymaŭšy bahaćciem miascovy handal." />
-    <string id="BC_CourtStonemasons_Report" text="Pany frakcyi {FACTION} ({REALM}) dasłali ŭmiełych mularaŭ i materyjały ŭ miescy {TARGETS}, ramantujučy ŭmacavańni i dahladajučy ŭładańni." />
-    <string id="BC_CourtBanquet_Report" text="Bal frakcyi {FACTION} ({REALM}) zbliziŭ asobaŭ {TARGETS} z haspadarom {RULER}, adnaviŭšy suviazi šlachieckich damoŭ i karony." />
-    <string id="BC_CourtEndorsement_Report" text="Pany frakcyi {FACTION} ({REALM}) publična paćvierdzili padtrymku haspadara {RULER}, nadaŭšy vahu svaich damoŭ uładzie karony." />
-    <string id="BC_CourtExtraordinaryAid_Report" text="Pany frakcyi {FACTION} ({REALM}) nadali nadzvyčajnuju dapamohu haspadaru {RULER}, adkryŭšy kufry na padtrymku karony." />
-    <string id="BC_CourtCensure_Report" text="Pany frakcyi {FACTION} ({REALM}) aficyjna asudzili haspadara {RULER}, pastaviŭšy mierkavańnie karony pad sumnieŭ pierad pałacam." />
-    <string id="BC_CourtInvestmentWithdrawn_Report" text="Pany frakcyi {FACTION} ({REALM}) adklikali padtrymku kirmašoŭ miescaŭ {TARGETS}. Maniety lažać u pryvatnych kufrach, pakul miascovy handal pakutuje." />
-    <string id="BC_CourtLaborWithheld_Report" text="Pany frakcyi {FACTION} ({REALM}) zatrymali rabotnikaŭ i materyjały dla miescaŭ {TARGETS}, pakinuŭšy ramont niaskončanym, a ŭmacavańni zaniadbanymi." />
-    <string id="BC_CourtObstruction_Report" text="Słužboŭcy frakcyi {FACTION} ({REALM}) pieraškadžajuć kiravańniu ŭ miescach {TARGETS}. Prašeńni zastajucca biez adkazu, a dziaržaŭnaja praca zaniepadaje." />
-    <string id="BC_CourtSnub_Report" text="Frakcyja {FACTION} ({REALM}) zaachvociła asobaŭ {TARGETS} da demanstratyŭnaj źniavahi karony, pahłybiŭšy razład z haspadarom {RULER}." />
-    <string id="BC_CourtArmyInspiration_Report" text="Vajskovy zapał frakcyi {FACTION} ({REALM}) natchniŭ vojski pad kamandavańniem asobaŭ {TARGETS}, adnaviŭšy rašučaść słužyć pad ściahami karony." />
-    <string id="BC_CourtArmyProtest_Report" text="Niezadavolenaść frakcyi {FACTION} ({REALM}) uzrušyła vojski pad kamandavańniem asobaŭ {TARGETS}. Vajary iduć usio bolš nieachvotna, a dyscyplina słabieje." />
-    <string id="BC_CourtVeterans_Report" text="Na zaklik frakcyi {FACTION} ({REALM}) daśviedčanyja vajary dałučylisia da śvity haspadara {RULER}, prapanoŭvajučy miačy na słužbu karonie." />
-    <string id="BC_CourtMartialParade_Report" text="Pany frakcyi {FACTION} ({REALM}) zładzili vialiki vajskovy parad u honar haspadara {RULER}, abviaściŭšy moc karony pierad natoŭpam." />
-    <string id="BC_CourtGarrisonSupport_Report" text="Pany frakcyi {FACTION} ({REALM}) sabrali padtrymku harnizonam miescaŭ {TARGETS}, zaachvočvajučy abaroncaŭ zachoŭvać viernaść karonie." />
-    <string id="BC_CourtMartialGames_Report" text="Vajskovyja hulni frakcyi {FACTION} ({REALM}) zblizili asobaŭ {TARGETS} z haspadarom {RULER}, umacavaŭšy suviazi spabornictvami ŭmieńnia i mužnaści." />
-    <string id="BC_CourtNeglectedWatches_Report" text="Niezadavolenaja śvita frakcyi {FACTION} ({REALM}) zaniadbała vartu ŭ miescach {TARGETS}, źmienšyŭšy biaśpieku žycharoŭ i davier da karony." />
-    <string id="BC_CourtMartialMockery_Report" text="Pany frakcyi {FACTION} ({REALM}) adkryta vyśmiejali ŭmieńnie haspadara {RULER} kamandavać, asłabiŭšy stanovišča karony pry pałacy." />
-    <string id="BC_CourtAgriculturalAid_Report" text="Pany frakcyi {FACTION} ({REALM}) dapamahli ziemlarobčym siemjam miescaŭ {TARGETS} dahladać pali i padtrymlivać vioski." />
-    <string id="BC_CourtRuralNoncooperation_Report" text="Zaachvočanyja frakcyjaj {FACTION} ({REALM}), viaskovyja siemji miescaŭ {TARGETS} admovilisia supracoŭničać z karonaj. Parušeńni paškodzili viaskovamu žyćciu." />
-    <string id="BC_CourtCommunityPatronage_Report" text="Frakcyja {FACTION} ({REALM}) apiekavała supolnaści, pradstaŭlenyja asobami {TARGETS}, zdabyŭšy prychilnaść miascovych ziamianaŭ da haspadara {RULER}." />
-    <string id="BC_CourtNotableAgitation_Report" text="Frakcyja {FACTION} ({REALM}) raspaliła kryŭdy asobaŭ {TARGETS}, nastroiŭšy miascovych ziamianaŭ suprać {RULER}." />
-    <string id="BC_CourtFestival_Report" text="Pany frakcyi {FACTION} ({REALM}) prafinansavali śviaty ŭ miescach {TARGETS}, prymajučy prosty lud dziela dobraj voli i zhody." />
-    <string id="BC_CourtDebtRelief_Report" text="Pry padtrymcy frakcyi {FACTION} ({REALM}) pazyki ŭ miescach {TARGETS} byli daravanyja, palehčyŭšy ciažkaści i dazvoliŭšy handlu adnavicca." />
-    <string id="BC_CourtTownWatches_Report" text="Na zaklik frakcyi {FACTION} ({REALM}) žychary miescaŭ {TARGETS} dałučylisia da miascovaj varty, pašyryŭšy ŭdzieł u zachavańni miru." />
-    <string id="BC_CourtStrikes_Report" text="Zaachvočanyja frakcyjaj {FACTION} ({REALM}), rabotniki miescaŭ {TARGETS} skłali instrumenty. Zarobki pakutujuć, a abureńnie karonaj šyrycca." />
-    <string id="BC_CourtRiots_Report" text="Padbuchtorvańnie frakcyi {FACTION} ({REALM}) vyjšła na vulicy miescaŭ {TARGETS}. Buntaŭniki kidajuć vyklik uładam i parušajuć mir." />
-    <string id="BC_CourtLevyEvasion_Report" text="Frakcyja {FACTION} ({REALM}) zaachvociła žycharoŭ miescaŭ {TARGETS} uchilacca ad rušeńnia, asłabiŭšy miascovy paradak i kinuŭšy vyklik karonie." />
-    <string id="BC_CourtTaxBoycott_Report" text="Zaachvočanyja frakcyjaj {FACTION} ({REALM}), padatkapłatniki zatrymali vypłaty ŭ niepakory karonie, pazbaviŭšy haspadara {RULER} dachodaŭ." />
+    <string id="BC_CourtCavalry_Report" text="Pany frakcyi {FACTION} ŭ {REALM} pasłali šlachieckuju końnicu ŭ śvitu haspadara {RULER}, addaŭšy svaich chatnich końnikaŭ na słužbu karonie." />
+    <string id="BC_CourtEstateInvestment_Report" text="Pany frakcyi {FACTION} ŭ {REALM} ŭkłali srodki ŭ kirmašy i majsterni miescaŭ {TARGETS}, padtrymaŭšy bahaćciem miascovy handal." />
+    <string id="BC_CourtStonemasons_Report" text="Pany frakcyi {FACTION} ŭ {REALM} dasłali ŭmiełych mularaŭ i materyjały ŭ miescy {TARGETS}, ramantujučy ŭmacavańni i dahladajučy ŭładańni." />
+    <string id="BC_CourtBanquet_Report" text="Bal frakcyi {FACTION} ŭ {REALM} zbliziŭ asobaŭ {TARGETS} z haspadarom {RULER}, adnaviŭšy suviazi šlachieckich damoŭ i karony." />
+    <string id="BC_CourtEndorsement_Report" text="Pany frakcyi {FACTION} ŭ {REALM} publična paćvierdzili padtrymku haspadara {RULER}, nadaŭšy vahu svaich damoŭ uładzie karony." />
+    <string id="BC_CourtExtraordinaryAid_Report" text="Pany frakcyi {FACTION} ŭ {REALM} nadali nadzvyčajnuju dapamohu haspadaru {RULER}, adkryŭšy kufry na padtrymku karony." />
+    <string id="BC_CourtCensure_Report" text="Pany frakcyi {FACTION} ŭ {REALM} aficyjna asudzili haspadara {RULER}, pastaviŭšy mierkavańnie karony pad sumnieŭ pierad pałacam." />
+    <string id="BC_CourtInvestmentWithdrawn_Report" text="Pany frakcyi {FACTION} ŭ {REALM} adklikali padtrymku kirmašoŭ miescaŭ {TARGETS}. Maniety lažać u pryvatnych kufrach, pakul miascovy handal pakutuje." />
+    <string id="BC_CourtLaborWithheld_Report" text="Pany frakcyi {FACTION} ŭ {REALM} zatrymali rabotnikaŭ i materyjały dla miescaŭ {TARGETS}, pakinuŭšy ramont niaskončanym, a ŭmacavańni zaniadbanymi." />
+    <string id="BC_CourtObstruction_Report" text="Słužboŭcy frakcyi {FACTION} ŭ {REALM} pieraškadžajuć kiravańniu ŭ miescach {TARGETS}. Prašeńni zastajucca biez adkazu, a dziaržaŭnaja praca zaniepadaje." />
+    <string id="BC_CourtSnub_Report" text="Frakcyja {FACTION} ŭ {REALM} zaachvociła asobaŭ {TARGETS} da demanstratyŭnaj źniavahi karony, pahłybiŭšy razład z haspadarom {RULER}." />
+    <string id="BC_CourtArmyInspiration_Report" text="Vajskovy zapał frakcyi {FACTION} ŭ {REALM} natchniŭ vojski pad kamandavańniem asobaŭ {TARGETS}, adnaviŭšy rašučaść słužyć pad ściahami karony." />
+    <string id="BC_CourtArmyProtest_Report" text="Niezadavolenaść frakcyi {FACTION} ŭ {REALM} uzrušyła vojski pad kamandavańniem asobaŭ {TARGETS}. Vajary iduć usio bolš nieachvotna, a dyscyplina słabieje." />
+    <string id="BC_CourtVeterans_Report" text="Na zaklik frakcyi {FACTION} ŭ {REALM} daśviedčanyja vajary dałučylisia da śvity haspadara {RULER}, prapanoŭvajučy miačy na słužbu karonie." />
+    <string id="BC_CourtMartialParade_Report" text="Pany frakcyi {FACTION} ŭ {REALM} zładzili vialiki vajskovy parad u honar haspadara {RULER}, abviaściŭšy moc karony pierad natoŭpam." />
+    <string id="BC_CourtGarrisonSupport_Report" text="Pany frakcyi {FACTION} ŭ {REALM} sabrali padtrymku harnizonam miescaŭ {TARGETS}, zaachvočvajučy abaroncaŭ zachoŭvać viernaść karonie." />
+    <string id="BC_CourtMartialGames_Report" text="Vajskovyja hulni frakcyi {FACTION} ŭ {REALM} zblizili asobaŭ {TARGETS} z haspadarom {RULER}, umacavaŭšy suviazi spabornictvami ŭmieńnia i mužnaści." />
+    <string id="BC_CourtNeglectedWatches_Report" text="Niezadavolenaja śvita frakcyi {FACTION} ŭ {REALM} zaniadbała vartu ŭ miescach {TARGETS}, źmienšyŭšy biaśpieku žycharoŭ i davier da karony." />
+    <string id="BC_CourtMartialMockery_Report" text="Pany frakcyi {FACTION} ŭ {REALM} adkryta vyśmiejali ŭmieńnie haspadara {RULER} kamandavać, asłabiŭšy stanovišča karony pry pałacy." />
+    <string id="BC_CourtAgriculturalAid_Report" text="Pany frakcyi {FACTION} ŭ {REALM} dapamahli ziemlarobčym siemjam miescaŭ {TARGETS} dahladać pali i padtrymlivać vioski." />
+    <string id="BC_CourtRuralNoncooperation_Report" text="Zaachvočanyja frakcyjaj {FACTION} ŭ {REALM}, viaskovyja siemji miescaŭ {TARGETS} admovilisia supracoŭničać z karonaj. Parušeńni paškodzili viaskovamu žyćciu." />
+    <string id="BC_CourtCommunityPatronage_Report" text="Frakcyja {FACTION} ŭ {REALM} apiekavała supolnaści, pradstaŭlenyja asobami {TARGETS}, zdabyŭšy prychilnaść miascovych ziamianaŭ da haspadara {RULER}." />
+    <string id="BC_CourtNotableAgitation_Report" text="Frakcyja {FACTION} ŭ {REALM} raspaliła kryŭdy asobaŭ {TARGETS}, nastroiŭšy miascovych ziamianaŭ suprać {RULER}." />
+    <string id="BC_CourtFestival_Report" text="Pany frakcyi {FACTION} ŭ {REALM} prafinansavali śviaty ŭ miescach {TARGETS}, prymajučy prosty lud dziela dobraj voli i zhody." />
+    <string id="BC_CourtDebtRelief_Report" text="Pry padtrymcy frakcyi {FACTION} ŭ {REALM} pazyki ŭ miescach {TARGETS} byli daravanyja, palehčyŭšy ciažkaści i dazvoliŭšy handlu adnavicca." />
+    <string id="BC_CourtTownWatches_Report" text="Na zaklik frakcyi {FACTION} ŭ {REALM} žychary miescaŭ {TARGETS} dałučylisia da miascovaj varty, pašyryŭšy ŭdzieł u zachavańni miru." />
+    <string id="BC_CourtStrikes_Report" text="Zaachvočanyja frakcyjaj {FACTION} ŭ {REALM}, rabotniki miescaŭ {TARGETS} skłali instrumenty. Zarobki pakutujuć, a abureńnie karonaj šyrycca." />
+    <string id="BC_CourtRiots_Report" text="Padbuchtorvańnie frakcyi {FACTION} ŭ {REALM} vyjšła na vulicy miescaŭ {TARGETS}. Buntaŭniki kidajuć vyklik uładam i parušajuć mir." />
+    <string id="BC_CourtLevyEvasion_Report" text="Frakcyja {FACTION} ŭ {REALM} zaachvociła žycharoŭ miescaŭ {TARGETS} uchilacca ad rušeńnia, asłabiŭšy miascovy paradak i kinuŭšy vyklik karonie." />
+    <string id="BC_CourtTaxBoycott_Report" text="Zaachvočanyja frakcyjaj {FACTION} ŭ {REALM}, padatkapłatniki zatrymali vypłaty ŭ niepakory karonie, pazbaviŭšy haspadara {RULER} dachodaŭ." />
     <string id="BC_CurrentAgendaCompactDated" text="{AGENDA}&#xA;{DEADLINE}" />
     <string id="BC_AgendaDeadlineNomination" text="Vyłučeńnie skančajecca {DATE}" />
     <string id="BC_AgendaDeadlineCrisis" text="Vyklik razhladajecca {DATE}" />
@@ -5335,7 +5335,7 @@
     <string id="BC_CourtRiots_Agenda" text="Padbuchtorvać suprać haradzkich uładaŭ" />
     <string id="BC_CourtLevyEvasion_Agenda" text="Zaachvočvać uchileńnie ad rušeńnia" />
     <string id="BC_CourtTaxBoycott_Agenda" text="Ładzić padatkovy bajkot" />
-    <string id="BC_CourtActivityInterrupted" text="Sprava frakcyi {FACTION} ({REALM}) pierarvanaja. Jaje vyniki nie ŭdałosia całkam paćvierdzić." />
+    <string id="BC_CourtActivityInterrupted" text="Sprava frakcyi {FACTION} ŭ {REALM} pierarvanaja. Jaje vyniki nie ŭdałosia całkam paćvierdzić." />
     <string id="BC_CourtActivityPartial" text="Častka spravy pierarvanaja; niepaćvierdžanyja vyniki nia buduć paŭtaracca." />
     <string id="BC_CourtActivityUnknown" text="Sprava frakcyi" />
     <string id="BC_CourtActivityAt" text="{ACTIVITY}: {TARGET}" />
@@ -5345,7 +5345,7 @@
     <string id="BC_CourtActivityPositiveHint" text="Prychilnaść da karony padšturchnuła da hetaj spravy.&#xA;Mierkavanyja atrymalniki: {TARGETS}&#xA;Pryznačana na {DATE}." />
     <string id="BC_CourtActivityNegativeHint" text="Niezadavolenaść karonaj padšturchnuła da hetaj spravy.&#xA;Mierkavanyja atrymalniki: {TARGETS}&#xA;Pryznačana na {DATE}." />
     <string id="BC_AgendaShortCompleted" text="zavieršana" />
-    <string id="BC_CourtPlayerActivity" text="Frakcyja {FACTION} ({REALM}) prapanuje: {MOTION}. Sprava pryznačanaja na {DATE}; jana nie patrabuje hałasavańnia sojmu abo apłaty padačy. Uchvalicie dla abviaščeńnia, zamianicie dla vyłučeńnia palityki ciaham {DAYS} dzion (da schodu) abo zablakujcie za {COST} upłyvu i {RELATION} adnosinaŭ z damami-čalcami." />
+    <string id="BC_CourtPlayerActivity" text="Frakcyja {FACTION} z {REALM} prapanuje: {MOTION}. Sprava pryznačanaja na {DATE}; jana nie patrabuje hałasavańnia sojmu abo apłaty padačy. Uchvalicie dla abviaščeńnia, zamianicie dla vyłučeńnia palityki ciaham {DAYS} dzion (da schodu) abo zablakujcie za {COST} upłyvu i {RELATION} adnosinaŭ z damami-čalcami." />
     <string id="BC_CourtDebateDescription" text="abmierkavać mierkavanuju tyraniju haspadara" />
     <string id="BC_CourtNoBusiness" text="zaviaršyć termin biez prapanovy" />
     <string id="BC_CrownTermInvitation" text="U haspadarstvie {REALM} pačaŭsia novy pałacavy termin. Jakuju spravu vy vyniesiacie pierad pałacam ad imia karony? Pryznačany schod: {DATE}." />
@@ -5377,7 +5377,7 @@
     <string id="BC_CrownAccommodationUntil" text="Pahadnieńnie karony dziejničaje da {DATE} abo zamieny haspadara. Asnoŭny nastroj praciahvaje zrušvacca da bazavaha roŭniu; časovaja nadbaŭka dadajecca asobna." />
     <string id="BC_CourtSeekPeace" text="Šukać miru z {REALM}" />
     <string id="BC_CourtPeaceHint" text="{STATUS} Pośpiech daje +10 nastroju frakcyi; niavykanańnie ŭ termin daje -10." />
-    <string id="BC_CourtPeaceBegun" text="Pany frakcyi {FACTION} ({REALM}) pahadzilisia damahacca miru z {TARGET}. Jany spadziajucca na padpisańnie damovy da {DATE}." />
+    <string id="BC_CourtPeaceBegun" text="Pany frakcyi {FACTION} ŭ {REALM} pahadzilisia damahacca miru z {TARGET}. Jany spadziajucca na padpisańnie damovy da {DATE}." />
     <string id="BC_CourtPeaceSucceeded" text="Haspadarstvy {REALM} i {TARGET} zaklučyli mir. Pany frakcyi {FACTION} vitajuć pahadnieńnie i chvalać karonu za spynieńnie bajoŭ." />
     <string id="BC_CourtPeaceFailed" text="Pałacavy termin skančajecca, a haspadarstvy {REALM} i {TARGET} usio jašče vajujuć. Pany frakcyi {FACTION} paprakajuć karonu za niazdolnaść zdabyć čakany mir." />
     <string id="BC_CourtPeaceCancelled" text="Źmiena abstavinaŭ pieraškodziła mirnaj inicyjatyvie frakcyi {FACTION} z {TARGET}. Sprava adkładzienaja biez abvinavačańniaŭ." />
@@ -5394,7 +5394,7 @@
     <string id="BC_Parley_Reason_CourtPeaceInitiative" text="Našaja frakcyja zaklikała spynić hetuju vajnu." />
     <string id="BC_Parley_Reason_CrownPeaceInitiative" text="Ja padtrymaŭ tych, chto zaklikaje spynić hetuju vajnu." />
     <string id="BC_CourtSeekClientage" text="Damahacca padparadkavańnia haspadarstva {REALM}" />
-    <string id="BC_CourtClientageBegun" text="Pany frakcyi {FACTION} ({REALM}) padtrymali patrabavańnie, kab {TARGET} pryznała karonu svaim siuzerenam. Jany spadziajucca na padparadkavańnie haspadara da {DATE}." />
+    <string id="BC_CourtClientageBegun" text="Pany frakcyi {FACTION} ŭ {REALM} padtrymali patrabavańnie, kab {TARGET} pryznała karonu svaim siuzerenam. Jany spadziajucca na padparadkavańnie haspadara da {DATE}." />
     <string id="BC_CourtClientageSucceeded" text="Haspadarstva {TARGET} pryznała viarchoŭnuju ŭładu haspadarstva {REALM}. Pany frakcyi {FACTION} chvalać karonu za vykanańnie ambicyi; ich davier da kiraŭnictva adnaviŭsia." />
     <string id="BC_CourtClientageFailed" text="Pałacavy termin skančajecca, ale haspadarstva {TARGET} nie padparadkavałasia haspadarstvu {REALM}. Pany frakcyi {FACTION} vykazvajuć niezadavolenaść i paprakajuć karonu za niavykananuju ambicyju." />
     <string id="BC_CourtClientageCancelled" text="Źmiena abstavinaŭ pieraškodziła ambicyi frakcyi {FACTION} pryvieści haspadarstva {TARGET} pad abaronu karony. Sprava adkładzienaja biez abvinavačańniaŭ." />
@@ -5409,9 +5409,9 @@
     <string id="BC_Parley_Reason_CrownClientageInitiative" text="Hetyja ŭmovy vykanajuć ambicyju, jakoj ja nadaŭ padtrymku karony." />
     <string id="BC_WarClientageReason" text="{REASON} Pałacavaja inicyjatyva vasalitetu: +{BONUS} padtrymki vajny dla hetaha domu." />
     <string id="BC_CourtSupportCampaign" text="Padtrymać kampaniju suprać {REALM}" />
-    <string id="BC_CourtCampaignBegun" text="Pany frakcyi {FACTION} ({REALM}) abiacali padtrymać vypravu suprać {TARGET}. Jany čakajuć, što karona voźmiecca za zbroju da {DATE}." />
+    <string id="BC_CourtCampaignBegun" text="Pany frakcyi {FACTION} ŭ {REALM} abiacali padtrymać vypravu suprać {TARGET}. Jany čakajuć, što karona voźmiecca za zbroju da {DATE}." />
     <string id="BC_CourtCampaignSucceeded" text="Ściahi haspadarstva {REALM} padniatyja suprać {TARGET}. Pany frakcyi {FACTION} vitajuć rašeńnie karony ŭziacca za spravu i ŭchvalajuć pačynańnie." />
-    <string id="BC_CourtCampaignFailed" text="Čarhovy pałacavy termin minuŭ biez kampanii suprać {TARGET}. Pany frakcyi {FACTION} ({REALM}) asudžajuć biaździejnaść karony; entuzijazm sastupaje kryŭdzie." />
+    <string id="BC_CourtCampaignFailed" text="Čarhovy pałacavy termin minuŭ biez kampanii suprać {TARGET}. Pany frakcyi {FACTION} ŭ {REALM} asudžajuć biaździejnaść karony; entuzijazm sastupaje kryŭdzie." />
     <string id="BC_CourtCampaignAttacked" text="Haspadarstva {TARGET} udaryła pieršym. Ciapier haspadarstva {REALM} musić abaraniacca, tamu nastup frakcyi {FACTION} straciŭ sens i adkładzieny biez abvinavačańniaŭ." />
     <string id="BC_CourtCampaignCancelled" text="Źmiena abstavinaŭ pieraškodziła kampanii frakcyi {FACTION} suprać {TARGET}. Sprava adkładzienaja biez abvinavačańniaŭ." />
     <string id="BC_CourtCampaignHint" text="{STATUS} Zakonnaja nastupalnaja abviestka daje +10 nastroju frakcyi; niavykanany termin daje -10. Kali meta napadzie pieršaj, sprava skončycca biaz štrafu." />
@@ -5425,7 +5425,7 @@
     <string id="BC_WarCampaignReason" text="{REASON} Pałacavaja inicyjatyva kampanii: +{BONUS} padtrymki vajny dla hetaha domu." />
     <string id="BC_CourtRestoreClaim" text="Padtrymać pretenziju domu {HOUSE} na {FIEF}" />
     <string id="BC_CourtClaimGrace" text="Ciapier, kali vołaść {FIEF} u rukach haspadarstva, frakcyja {FACTION} čakaje prysudu pałacu. Abiacańnie domu {HOUSE} zastaniecca da {DATE}, pakul novyja spravy pačnucca ŭ nastupnym terminie." />
-    <string id="BC_CourtClaimBegun" text="Frakcyja {FACTION} ({REALM}) padtrymlivaje pretenziju domu {HOUSE} na {FIEF}. Pany abiacajuć hałasy ŭ sojmie i na mirnych pieramovach, čakajučy zakonnaha ŭładańnia domu da {DATE}." />
+    <string id="BC_CourtClaimBegun" text="Frakcyja {FACTION} z {REALM} padtrymlivaje pretenziju domu {HOUSE} na {FIEF}. Pany abiacajuć hałasy ŭ sojmie i na mirnych pieramovach, čakajučy zakonnaha ŭładańnia domu da {DATE}." />
     <string id="BC_CourtClaimSucceeded" text="Dom {HOUSE} atrymaŭ vołaść {FIEF}. Pany frakcyi {FACTION} chvalać karonu za pryznańnie pretenzii; davier da abarony šlachieckich pravoŭ adnaviŭsia." />
     <string id="BC_CourtClaimFailed" text="Pryznačany čas minuŭ, ale dom {HOUSE} nie atrymaŭ vołaść {FIEF}. Pany frakcyi {FACTION} paprakajuć karonu za niavykananuju pretenziju." />
     <string id="BC_CourtClaimCancelled" text="Źmiena abstavinaŭ pieraškodziła spravie frakcyi {FACTION} na karyść domu {HOUSE} nakont vołaści {FIEF}. Pany adkładajuć jaje biez abvinavačańniaŭ." />
@@ -5441,7 +5441,7 @@
     <string id="BC_CourtClaimDetail" text="Da {UNTIL} damy-ŭdzielniki i karona-NHP, prychilnaja Šlachcie, atrymlivajuć +15 padtrymki vajny, damovy pra hetuju vołaść i jaje raźmierkavańnia paznačanamu pretenzientu. Prychilny haspadar taksama addaje pieravahu zakonnaj damovie z hetaj vołaściu (+80 pieravahi kompleksu). Tolki kančatkovaje vałodańnie pretenzienta vykonvaje abiacańnie (+10 nastroju); niaŭdača daje -10. Vołaść, zdabytaja ŭ termin, ale jašče nie raźmierkavanaja, atrymlivaje nia bolš za adno dadatkovaje abmierkavańnie z padtrymkaj tolki raźmierkavańnia. Vaš vybar, abiacanyja hałasy, dapuščalnaść i košty damovaŭ niaźmiennyja." />
     <string id="BC_CourtDynasticLabel" text="Umacavać suviazi z {REALM} praz šlub" />
     <string id="BC_CourtDynasticRefused" text="Haspadar {RULER} adchiliŭ prapanavanuju paru {FIRST} i {SECOND}. Čakany šlub nie ŭzhodnieny." />
-    <string id="BC_CourtDynasticBegun" text="Frakcyja {FACTION} ({REALM}) zaklikaje da šlubu hierojaŭ {FIRST} i {SECOND}, kab zblizić suvierennyja damy. Pany padtrymlivajuć chaŭrus z {TARGET} u hety pałacavy termin." />
+    <string id="BC_CourtDynasticBegun" text="Frakcyja {FACTION} haspadarstva {REALM} zaklikaje da šlubu hierojaŭ {FIRST} i {SECOND}, kab zblizić suvierennyja damy. Pany padtrymlivajuć chaŭrus z {TARGET} u hety pałacavy termin." />
     <string id="BC_CourtDynasticSucceeded" text="Hieroi {FIRST} i {SECOND} pabralisia šlubam, zbliziŭšy suvierennyja damy haspadarstvaŭ {REALM} i {TARGET}. Frakcyja {FACTION} chvalić šlub i padtrymlivaje chaŭrus da {DATE}." />
     <string id="BC_CourtDynasticFailed" text="Pałacavy termin skončyŭsia biez čakanaha šlubu hierojaŭ {FIRST} i {SECOND}. Frakcyja {FACTION} rasčaravanaja stračanaj mahčymaściu ŭmacavać haspadarski dom." />
     <string id="BC_CourtDynasticCancelled" text="Źmiena abstavinaŭ pieraškodziła šlubu hierojaŭ {FIRST} i {SECOND}. Frakcyja {FACTION} adkładaje spravu biez abvinavačańniaŭ." />
@@ -5486,7 +5486,7 @@
     <string id="BC_ProtectionReplyDate" text="Adkaz čakajecca da {DATE}" />
     <string id="BC_ProtectionShortStatus" text="šukaje abarony" />
     <string id="BC_ProtectionOtherFronts" text="{BODY}&#xA;&#xA;Haspadarstva {PROTECTOR} i jaho vasały taksama supraćstajać voraham {ENEMIES}. Ich siły musiać vykanać i hetyja abaviazki." />
-    <string id="BC_CourtTradeBegun" text="Frakcyja {FACTION} ({REALM}) zaklikaje da ciaśniejšaha handlu z {TARGET}. Pany abiacajuć padtrymku damovie, jakaja adkryje kupcam abodvuch haspadarstvaŭ kirmašy adzin adnaho. Jany prosiać zaklučyć jaje da kanca pałacavaha terminu {DATE}." />
+    <string id="BC_CourtTradeBegun" text="Frakcyja {FACTION} z {REALM} zaklikaje da ciaśniejšaha handlu z {TARGET}. Pany abiacajuć padtrymku damovie, jakaja adkryje kupcam abodvuch haspadarstvaŭ kirmašy adzin adnaho. Jany prosiać zaklučyć jaje da kanca pałacavaha terminu {DATE}." />
     <string id="BC_CourtTradeCancelled" text="Źmiena abstavinaŭ zrabiła handlovuju damovu z {TARGET} niedasiažnaj. Frakcyja {FACTION} adkładaje prośbu biez paprokaŭ." />
     <string id="BC_CourtTradeClosed" text="Hetaja handlovaja inicyjatyva skončyłasia." />
     <string id="BC_CourtTradeDetail" text="Šukać handlovaj damovy da {UNTIL}. Damy-ŭdzielniki i karona-NHP, prychilnaja Voli, atrymlivajuć +15 padtrymki handlu i addajuć pieravahu hetamu partneru pry zvyčajnych prapanovach. Uchvaleńnie paradku dnia nie padaje hałasavańnia. Bazavyja košty prapanovaŭ, zamiežnaja zhoda i vaš vybar niaźmiennyja. Padpisańnie daje +10 uchvaleńnia dadatkova da stałych vyhod handlu; zakančeńnie terminu abo naš naŭmysny nastup dajuć -10. Niepaźbiežnaja strata dapuščalnaści skasoŭvaje spravu biez abvinavačańniaŭ." />
@@ -5531,7 +5531,7 @@
     <string id="BC_TitleGrantReview" text="Razhledzieć prašeńnie pra tytuł" />
     <string id="BC_TitleGrantShortStatus" text="čakajecca haspadarskaje nadańnie" />
     <string id="BC_TitleGrantStatus" text="Paznačanaje nadańnie: tytuł {TITLE} hieroju {RECIPIENT}. Apošni termin: {DATE}. Patrebnyja haspadarski dazvoł i 100 upłyvu. Atrymalnik zastajecca vasałam; padnačalenyja sieliščy nie nadajucca. Niavykananaje prašeńnie Šlachty daje -10 uchvaleńnia naprykancy terminu." />
-    <string id="BC_RallyBegun" text="Pany frakcyi {FACTION} ({REALM}) paabiacali davieści vajnu suprać {TARGET} da kanca. Jany čakajuć ad karony pieramohi da {DATE}." />
+    <string id="BC_RallyBegun" text="Pany frakcyi {FACTION} ŭ {REALM} paabiacali davieści vajnu suprać {TARGET} da kanca. Jany čakajuć ad karony pieramohi da {DATE}." />
     <string id="BC_RallyCancelled" text="Padziei pieraškodzili kampanii suprać {TARGET}. Frakcyja {FACTION} adkładaje zvarot biez paprokaŭ." />
     <string id="BC_RallyDefeat" text="Paraza ŭ vajnie z {TARGET} horka rasčaravała frakcyju {FACTION}. Pany paprakajuć karonu za pravał kampanii, jakuju abiacali padtrymlivać." />
     <string id="BC_RallyDetail" text="Na pasiedžańni damy-ŭdzielniki, jakija šanujuć Słavu, atrymajuć da +15 Imknieńnia da Vajny na adzin sezon, ale nia daŭžej za termin sojmu. Haspadar, prychilny da Słavy, atrymlivaje taki samy bonus, kali karona naležyć nia vam. Pieramoha da {UNTIL} dadaje +10 da nastroju frakcyi, paraza ci niavyznačany mir dajuć -10, niaskončanaja kampanija — -5. Kab pačać hurtavańnie, dadatkovy ŭpłyŭ i hałasavańnie nie patrebnyja." />
@@ -5946,8 +5946,8 @@
     <string id="BC_CouncilMandateFile" text="Vykarystać mandat sojmu dla hetaha pryznačeńnia. Kaštuje {COST} upłyvu i pačynaje abmierkavańnie na {DAYS} dzion. Mandat skančajecca {DATE}." />
     <string id="BC_CourtAwaitingCouncilNomination" text="Čakajecca vašaja prapanova pryznačeńnia ŭ sojm" />
     <string id="BC_CourtMandateDates" text="Mandat skančajecca {DEADLINE}. Abmierkavańnie pačynajecca pry padačy prapanovy." />
-    <string id="BC_CourtMandateExpired" text="Pany frakcyi {FACTION} ({REALM}) daremna čakali abiacanaj vami prapanovy. Ichnaje ciarpieńnie skončyłasia, i jany zapomniać parušanaje abiacańnie." />
-    <string id="BC_CourtMandateReminder" text="Frakcyja {FACTION} ({REALM}) nahadvaje pra davieranuju spravu. Vynieście prapanovu pierad pałacam da {DATE}, kab ich davier da vas nia byŭ marny." />
+    <string id="BC_CourtMandateExpired" text="Pany frakcyi {FACTION} ŭ {REALM} daremna čakali abiacanaj vami prapanovy. Ichnaje ciarpieńnie skončyłasia, i jany zapomniać parušanaje abiacańnie." />
+    <string id="BC_CourtMandateReminder" text="Frakcyja {FACTION} z {REALM} nahadvaje pra davieranuju spravu. Vynieście prapanovu pierad pałacam da {DATE}, kab ich davier da vas nia byŭ marny." />
     <string id="BC_NominationNotFiled" text="Pałac nia moh razhledzieć hetuju prapanovu. Kali vaš mandat jašče dziejničaje, da jaho skančeńnia možna padać inšuju." />
     <string id="BC_CourtPickerBack" text="Nazad" />
     <string id="BC_CourtPickerContinue" text="Praciahnuć" />
@@ -7885,7 +7885,7 @@
     <string id="BC_CourtCrisisSetAside" text="Adkłaści Kryzis" />
     <string id="BC_RoyalPeaceRestriction" text="Dziejničaje Karaleŭski Mir. Karona zabaraniła pryvatnyja najezdy, pryvatnyja vojny i adklikańnie tytułaŭ pavodle pretenzii va ŭsim haspadarstvie {REALM}. Zastałosia: {DAYS} dzion. Vašaja pretenzija zachoŭvajecca." />
     <string id="BC_RoyalPeaceSettling" text="Raniejšy dekret Karaleŭskaha Miru jašče vykonvajecca." />
-    <string id="BC_RealmPeacePreview_ParticipantRelations" text="Skončyć usie pryvatnyja najezdy ({FEUDS}) i pryvatnyja vojny ({WARS}) u {REALM}. Košt: {COST} upłyvu ({PRICING}). Karaleŭski Mir zabaraniaje novyja pryvatnyja kanflikty na 84 dni. Adnosiny z karonaj: {ARMED} dla damoŭ u pryvatnych vojnach, {UNARMED} dla damoŭ tolki ŭ niaŭzbrojenych najezdach. Damy pa-za sprečkami nie hublajuć adnosinaŭ. Pazyka Tyrana napałovu źmianšaje dadatny štodzionny pryrost upłyvu na 84 dni." />
+    <string id="BC_RealmPeacePreview_ParticipantRelations" text="Skončyć usie pryvatnyja najezdy i vojny ŭ {REALM}. Najezdaŭ: {FEUDS}, vojnaŭ: {WARS}. Košt: {COST} upłyvu ({PRICING}). Karaleŭski Mir zabaraniaje novyja pryvatnyja kanflikty na 84 dni. Adnosiny z karonaj: {ARMED} dla damoŭ u pryvatnych vojnach, {UNARMED} dla damoŭ tolki ŭ niaŭzbrojenych najezdach. Damy pa-za sprečkami nie hublajuć adnosinaŭ. Pazyka Tyrana napałovu źmianšaje dadatny štodzionny pryrost upłyvu na 84 dni." />
     <string id="BC_RoyalPeaceWartime" text="čas vajny" />
     <string id="BC_RoyalPeacePeacetime" text="mirny čas, patrojny košt" />
     <string id="BC_RoyalPeaceAlreadyAnnounced" text="Dekret Karaleŭskaha Miru ŭžo abvieščany." />
