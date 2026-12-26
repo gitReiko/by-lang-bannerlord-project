@@ -20,6 +20,8 @@ Read `пераклады/Belarusian.Core/пераклад/тэрміны.txt` fo
 
 Always read [the preferred word forms](<../../../слоўнікі/пераважныя словаформы.txt>) for every project. Each `first = second` entry requires the second (right-hand) form instead of the first (left-hand) form: suggest `з'яднаны` for `зьяднаны`. These explicit user preferences take precedence over general classical-orthography rules, glossary spellings, and existing translations. Report applicable left-hand forms in visible text as defects, accounting for context, inflection, and capitalization; apply corrections only when requested.
 
+When reviewing troop names, ranks, or military units, use [Bannerlord troop names](../bannerlord-troop-names/SKILL.md) to compare complete labels and component terms. Use [Bannerlord people names](../bannerlord-people-names/SKILL.md) for peoples, cultures, states, and their derived forms. For item names, equipment, or item grammar, use [Bannerlord inventory terms](../bannerlord-inventory-terms/SKILL.md).
+
 When relevant, inspect other project-specific naming resources such as `уласныя імёны.txt`, `імёны.txt`, `пераклад назваў.txt`, and `запазычанні.txt`. Interpret glossary lists as possible inflections or contextual variants, not automatic byte-for-byte replacements.
 
 For occasional clarification of troop orders, consult [the troop-order translation notes](<../../../пераклады/Belarusian.Core/пераклад/шаі/тэрміны загадаў.txt>). They explain land and naval contexts and record alternatives and user-selected translations (`Абраны варыянт`). Do not load or use these notes during routine daily checks; consult them only when a specific order needs clarification. Distinguish the selected wording from earlier proposals and historical `BYc цяпер` values.
@@ -29,6 +31,8 @@ Translate `troop` as `ваяр` (plural `troops` as `ваяры`, inflected as n
 ## Review capitalization of displayed names
 
 Apply [the shared displayed-name capitalization rule](../bannerlord-translate/SKILL.md#capitalization-of-displayed-names). Compare source and target by stable ID: every significant word in standalone names of skills, perks, abilities, troop types, NPCs, items, factions, places, careers, ranks, and similar game entities takes a capital. Report lowercase significant words as defects even when the first word is capitalized or glossary lemmas and nearby target labels use lowercase.
+
+When reviewing a glossary, check that every Belarusian equivalent, related word form, listed inflection, and full-name example for an English Title Case entry follows Title Case. Verify every significant word and apply the shared rule for internal function words.
 
 Check all significant visible words after grammatical or UI markup and in each visible conditional branch; do not suggest altering tags, variables, or control syntax. Include full and short names, clan labels, and names with opaque IDs. Expected examples include `Пляценьне Зорнага Сьвятла`, `Карсарскія Клінкі`, and `Саляная Даліна`; an initial-letter-only check is insufficient. Internal function words remain lowercase, as in `Вёска ля Заходняга Моста`; established hyphenated suffixes such as `-хай` are not automatically capitalized. Check repeated and inflected named-entity references in descriptions against their labels, while leaving generic mentions lowercase. Explicit user and project conventions take priority.
 

@@ -17,11 +17,13 @@ Translate the requested game or mod text into natural Belarusian in classical or
 
 ## Load terminology before translating
 
-Always read `пераклады/Belarusian.Core/пераклад/тэрміны.txt` as the shared glossary.
+Always read the [shared Core glossary](<../../../пераклады/Belarusian.Core/пераклад/тэрміны.txt>) before translating or reviewing terminology in any Bannerlord project, including mods. Check the relevant English terms against it even when you are editing an existing translation. In battle and interface text, translate `formation` as `фармаваньне` and `formations` as `фармаваньні`, inflected as needed. The Core entry also gives `шыхт` for literary contexts.
 
 Always read [the preferred word forms](<../../../слоўнікі/пераважныя словаформы.txt>) before translating or correcting text in any project. Each `first = second` entry means use the second (right-hand) form instead of the first (left-hand) form: `зьяднаны = з'яднаны` requires `з'яднаны`. These explicit user preferences take precedence over general classical-orthography rules, glossary spellings, and existing translations. Preserve the intended meaning and use the grammatically appropriate inflection and capitalization; apply replacements only to visible text within the requested scope.
 
-For weapons, armor, protective clothing, shields, ammunition, equipment parts, and horse equipment, also read the repository-root [equipment dictionary](<../../../слоўнік зброі.txt>). This is an inventory of attested translations, not a standardized glossary: preserve its alternatives and use the selected project's glossary and context to choose the translation. Do not treat the first listed variant as approved.
+When translating troop names, ranks, or military units, use [Bannerlord troop names](../bannerlord-troop-names/SKILL.md) to check complete labels against shared examples and their components against the military glossary. For names of peoples, cultures, states, and their derived forms, use [Bannerlord people names](../bannerlord-people-names/SKILL.md).
+
+For item names, equipment, and inventory terms, use [Bannerlord inventory terms](../bannerlord-inventory-terms/SKILL.md) to check the shared glossary, context, and grammatical gender or number. The repository-root [equipment dictionary](<../../../слоўнік зброі.txt>) records attested BYc variants. Use the selected project's glossary and context when choosing among them.
 
 When adding or correcting such terminology in a translation, update `слоўнік зброі.txt` with any new English term or Belarusian variant actually used in the edited `BYc` output. Keep all existing variants until the user requests standardization; record the project, BYc-relative file, and localization ID for each added variant. Search for duplicates before appending. Retain attested spelling; distinguish inflected source forms and questionable correspondences from alternative lemmas.
 
@@ -48,6 +50,8 @@ Follow the original string's naming and capitalization style, comparing source a
 Apply this rule to all significant visible words after grammatical or UI markup, including `{.Muzcynski}`, `{.Zanocy}`, `{.Nijaki}`, and `{.Mnozny}`; preserve the markup itself exactly. Check visible conditional branches separately without altering control syntax. Identify labels by their role and source text, not only by an ID suffix: names may use `_name`, `_short`, `.name.`, clan IDs, or opaque IDs.
 
 Examples: `Пляценьне Зорнага Сьвятла`, `Карсарскія Клінкі`, `Шэрая Дружына`, `Саляная Даліна`, `Лягер Гондарскіх Салдатаў`. Keep internal conjunctions, prepositions, and other function words lowercase unless they belong to an explicitly established spelling: `Вёска ля Заходняга Моста`, `Культ Вока бяз Павекаў`. Do not mechanically capitalize every segment after a hyphen; preserve established name spelling and suffixes such as `-хай`.
+
+When preparing or updating a glossary from English source text, carry over English Title Case to every Belarusian equivalent, related word form, listed inflection, and full-name example for that entry. Capitalize every significant word and keep internal function words lowercase. Follow `Celtiberians = Кельтыберы; Кельтыберскі` and `Horse Tail Crest = Кляйнот з Конскім Хвастом`. Use ordinary capitalization for grammatical labels and explanatory notes.
 
 Use the same capitalization when a named entity recurs in a description, including inflected forms. Distinguish these references from generic mentions: the faction is `Шэрая Дружына`, but an ordinary `дружына` remains lowercase. Apply explicit user or project conventions first; this rule concerns names, not all common nouns or adjectives in prose.
 
