@@ -332,329 +332,329 @@
   <xsl:template match="NPCCharacter[@id='lord_B8_c']/@name[not(starts-with(., '{='))]">
     <xsl:attribute name="name">{=iipw.lord_B8_c.name}Guaran</xsl:attribute>
   </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_1.name}Decebalus</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_2.name}Philenora</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_3.name}Aldric</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_3_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_3_1.name}Megenhelda</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_4']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_4.name}Elthild</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_5']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_5.name}Unthery</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_6']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_6.name}Calatild</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_6_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_6_1.name}Odofled</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_7']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_7.name}Alary</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_8']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_8.name}Furnhard</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_9']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_9.name}Thomund</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_10']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_10.name}Elys</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_11']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_11.name}Liena</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_12']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_12.name}Silvind</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_121']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_121.name}Lasand</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_13']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_13.name}Romund</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_14']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_14.name}Morcon</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_141']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_141.name}Amorcon</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_15']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_15.name}Erdurand</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_16']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_16.name}Ingalther</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_16_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_16_1.name}Mitela</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_17']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_17.name}Elbet</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_18']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_18.name}Amalgun</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_181']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_181.name}Arthamund</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_19']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_19.name}Asela</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_20']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_20.name}Varmund</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_20_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_20_1.name}Ingeltrud</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_21']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_21.name}Scorilo</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_22']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_22.name}Servic</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_22_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_22_1.name}Alwith</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_23']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_23.name}Belgir</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_23_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_23_1.name}Richelda</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_23_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_23_2.name}Anstruda</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_23_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_23_3.name}Eleduran</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_24']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_24.name}Hecard</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_24_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_24_1.name}Adaltrud</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_24_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_24_2.name}Gudonhelda</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_24_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_24_3.name}Ingunde</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_24_4']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_24_4.name}Irmgard</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_25']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_25.name}Lucand</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_25_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_25_1.name}Bertliana</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_26']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_26.name}Peric</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_27']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_27.name}Vartin</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_27_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_27_1.name}Lietgardis</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_V9_u']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_V9_u.name}Urundulf</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_28']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_28.name}Ecarand</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_28_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_28_1.name}Adalindis</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_28_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_28_2.name}Mauriana</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_V11_l']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_V11_l.name}Berican</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_V11_u']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_V11_u.name}Voleric</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_V11_c1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_V11_c1.name}Elendara</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_V11_c2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_V11_c2.name}Dagunic</xsl:attribute>
-  </xsl:template>
-  <xsl:template match="NPCCharacter[@id='lord_4_26_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_4_26_1.name}Reingarda</xsl:attribute>
-  </xsl:template>
   <xsl:template match="NPCCharacter[@id='dead_lord_2_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.dead_lord_2_1.name}Gunthiwulfaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.dead_lord_2_1.name}Amadocus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='dead_lord_2_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.dead_lord_2_2.name}Varra</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.dead_lord_2_2.name}Tilezypta</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_1.name}Uzdagaizaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_1.name}Seuthes</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_2.name}Mahtihildiz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_2.name}Stratonice</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_3.name}Raginaharduz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_3.name}Rhascus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_4']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_4.name}Idiz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_4.name}Phila</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_4_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_4_1.name}Birgina</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_4_1.name}Eurydice</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_5']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_5.name}Waldaharjaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_5.name}Rhascuporis</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_6']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_6.name}Nithijo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_6.name}Arsinoe</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_7']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_7.name}Theudariks</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_7.name}Cotys</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_7_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_7_1.name}Bernuharduz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_7_1.name}Teres</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_8']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_8.name}Hrothiriks</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_8.name}Bithys</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_9']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_9.name}Frithugaizaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_9.name}Abrupolis</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_10']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_10.name}Sinthawagjandinjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_10.name}Berenice</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_11']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_11.name}Aibo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_11.name}Zia</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_111']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_111.name}Albigaizaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_111.name}Dizas</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_12']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_12.name}Frohila</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_12.name}Nicaea</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_121']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_121.name}Stainawarjaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_121.name}Mostis</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_13']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_13.name}Agithewaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_13.name}Sadalas</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_13_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_13_1.name}Brunjohildiz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_13_1.name}Cleodice</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_13_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_13_2.name}Ermunahildiz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_13_2.name}Philotera</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_13_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_13_3.name}Gudagebo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_13_3.name}Theodote</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_13_4']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_13_4.name}Aizogunthjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_13_4.name}Aristonice</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_14']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_14.name}Harjawaldaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_14.name}Medocus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_14_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_14_1.name}Gisalahildjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_14_1.name}Callirhoe</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_14_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_14_2.name}Alagunthjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_14_2.name}Lysandra</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_14_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_14_3.name}Godahildjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_14_3.name}Damarete</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_15']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_15.name}Balthawiniz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_15.name}Sparadocus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_15_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_15_1.name}Aluruno</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_15_1.name}Antigone</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_15_2']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_15_2.name}Nithjaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_15_2.name}Demetria</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_15_3']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_15_3.name}Gisalahildjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_15_3.name}Timandra</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_15_4']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_15_4.name}Wiljahelmaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_15_4.name}Ziles</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_16']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_16.name}Rikaharduz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_16.name}Metocus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_16_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_16_1.name}Berginjo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_16_1.name}Cleopatra</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_17']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_17.name}Haimariks</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_17.name}Tarsas</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_17_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_17_1.name}Alagunth</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_17_1.name}Melitta</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_18']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_18.name}Redawulfaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_18.name}Mucapor</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_18_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_18_1.name}Wilagaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_18_1.name}Agathoclea</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_19']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_19.name}Theudoberhtaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_19.name}Scostocus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_19_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_19_1.name}Ailrun</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_19_1.name}Polycrateia</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_20']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_20.name}Gaizariks</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_20.name}Ebryzelmis</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_20_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_20_1.name}Aigilathruthiz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_20_1.name}Myrrhine</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_S8_u']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_S8_u.name}Harjamodaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_S8_u.name}Cetriporis</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_21']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_21.name}Kunjamunduz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_21.name}Spartocus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_21_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_21_1.name}Mawaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_21_1.name}Eirene</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_22']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_22.name}Hrothigaizaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_22.name}Eptacenthus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_22_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_22_1.name}Mawo</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_22_1.name}Crateia</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_23']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_23.name}Athalawulfaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_23.name}Berisades</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_23_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_23_1.name}Fraujilan</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_23_1.name}Hegeso</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_24']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_24.name}Albiharjaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_24.name}Bithicenthus</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_2_24_1']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_2_24_1.name}Godahild</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_2_24_1.name}Harpalyce</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_S9_l']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_S9_l.name}Ansulaibaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_S9_l.name}Rhoemetalces</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_S9_m']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_S9_m.name}Bidawarijaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_S9_m.name}Archedice</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_S9_c']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_S9_c.name}Hrothiberhtaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_S9_c.name}Mucatralis</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_S9_u']/@name[not(starts-with(., '{='))]">
-    <xsl:attribute name="name">{=iipw.lord_S9_u.name}Ansuwaldaz</xsl:attribute>
+    <xsl:attribute name="name">{=iipw.lord_S9_u.name}Diuzenus</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_1.name}Indibilis</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_2']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_2.name}Imilce</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_3']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_3.name}Mandonius</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_3_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_3_1.name}Tannegadinia</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_4']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_4.name}Bilosoton</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_5']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_5.name}Istolatios</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_6']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_6.name}Bileseton</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_6_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_6_1.name}Bastogaunini</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_7']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_7.name}Indortes</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_8']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_8.name}Orissus</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_9']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_9.name}Allucius</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_10']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_10.name}Galduriaunin</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_11']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_11.name}Socedeiaunin</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_12']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_12.name}Sirasteiun</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_121']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_121.name}Edeco</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_13']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_13.name}Attenes</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_14']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_14.name}Corbis</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_141']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_141.name}Orsua</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_15']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_15.name}Bilistages</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_16']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_16.name}Culchas</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_16_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_16_1.name}Asterdumar</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_17']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_17.name}Belesiar</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_18']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_18.name}Luxinius</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_181']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_181.name}Moericus</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_19']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_19.name}Geseladin</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_20']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_20.name}Abilux</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_20_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_20_1.name}Sillibor</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_21']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_21.name}Turibas</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_22']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_22.name}Tirtanos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_22_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_22_1.name}Tannegaldunis</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_23']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_23.name}Karbelos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_23_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_23_1.name}Adine</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_23_2']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_23_2.name}Iltu</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_23_3']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_23_3.name}Likinos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_24']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_24.name}Bilinos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_24_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_24_1.name}Irika</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_24_2']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_24_2.name}Iride</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_24_3']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_24_3.name}Lakene</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_24_4']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_24_4.name}Bilose</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_25']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_25.name}Retukenos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_25_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_25_1.name}Surse</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_26']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_26.name}Sekontios</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_27']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_27.name}Melmanios</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_27_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_27_1.name}Siluna</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_V9_u']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_V9_u.name}Letontu</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_28']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_28.name}Abulos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_28_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_28_1.name}Etene</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_28_2']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_28_2.name}Kebelese</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_V11_l']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_V11_l.name}Useizu</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_V11_u']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_V11_u.name}Belikios</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_V11_c1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_V11_c1.name}Taneike</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_V11_c2']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_V11_c2.name}Kounesikos</xsl:attribute>
+  </xsl:template>
+  <xsl:template match="NPCCharacter[@id='lord_4_26_1']/@name[not(starts-with(., '{='))]">
+    <xsl:attribute name="name">{=iipw.lord_4_26_1.name}Belsadin</xsl:attribute>
   </xsl:template>
   <xsl:template match="NPCCharacter[@id='lord_1_7']/@name[not(starts-with(., '{='))]">
     <xsl:attribute name="name">{=iipw.lord_1_7.name}Garios</xsl:attribute>

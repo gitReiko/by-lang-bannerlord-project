@@ -1,25 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Module>
-	<Name value = "Belarusian CA - Eagle Rising"/>
-	<Id value = "Belarusian CA - Eagle Rising"/>
-	<Version value = "v4.0.0.1"/>
+	<Name value = "Belarusian Eagle Rising - II Punic War"/>
+	<Id value = "Belarusian EagleRisingIIPunicWar"/>
+	<Version value = "v1.2.0.0"/>
 	<DefaultModule value="true"/>
 	<SingleplayerModule value="true"/>
 	<MultiplayerModule value="false"/>
 	<Author value="Denis Makouski (Reiko17)" />
   	<Official value="false" />
 	<DependedModules>
-		<DependedModule Id="Native" DependentVersion="v1.4.8"/>
-		<DependedModule Id="SandBoxCore" DependentVersion="v1.4.8"/>
-		<DependedModule Id="Sandbox" DependentVersion="v1.4.8"/>
-		<DependedModule Id="StoryMode" DependentVersion="v1.4.8"/>
-		<DependedModule Id="Belarusian Core" DependentVersion="v1.4.8"/>
-		<DependedModule Id="EagleRising_IIPW" DependentVersion="v4.0.0"/>
+		<DependedModule Id="Native" DependentVersion="v1.5.7"/>
+		<DependedModule Id="SandBoxCore" DependentVersion="v1.5.7"/>
+		<DependedModule Id="Sandbox" DependentVersion="v1.5.7"/>
+		<DependedModule Id="StoryMode" DependentVersion="v1.5.7"/>
+		<DependedModule Id="Belarusian Core" DependentVersion="v1.5.7"/>
 	</DependedModules>
 	<SubModules/>
 	<Xmls>
 		<XmlNode>
 			<XmlName id="Items" path="er_items"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="bandits"/>
+			<IncludedGameTypes>
+				<GameType value="Campaign"/>
+				<GameType value="CampaignStoryMode"/>
+				<GameType value="CustomGame"/>
+				<GameType value="EditorGame"/>
+			</IncludedGameTypes>
+		</XmlNode>
+
+		<XmlNode>
+			<XmlName id="NPCCharacters" path="npc"/>
 			<IncludedGameTypes>
 				<GameType value="Campaign"/>
 				<GameType value="CampaignStoryMode"/>

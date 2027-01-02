@@ -27,7 +27,7 @@ Inspect the actual source inventory and version notes when relevant. Match langu
 
 ## Title integration checks
 
-For title coverage or loading issues, read [the title integration notes](<../../../пераклады/Belarusian.BellumCivile/TitleLocalization.README.md>) and assess the current XML design:
+For title coverage or loading issues, use the [title integration notes](<../../../пераклады/Belarusian.BellumCivile/пераклад/TitleLocalization.README.md>) and the [source-to-preset workflow](../bannerlord-bellum-translate/SKILL.md#build-or-refresh-belarusian-title-presets-from-source-xml) as references for the following checks.
 
 - The additional presets use unique `presetId` values `by_anglicized`, `by_bannerkings`, and `by_immersive`. Their localization prefixes remain `anglicized`, `bannerkings`, and `immersive`; these are separate kinds of IDs.
 - `TitleName/@name` markers use `prefix.TitleName-id.name`. Rank markers use `prefix.selector-value.tier.attribute`; the parent selector can be `culture`, `kingdom`, or `rulerCulture`. Check actual case and context, including `Empire_w` versus `empire_w`, rather than pairing by tier or English wording alone.

@@ -1,6 +1,6 @@
 ---
 name: bannerlord-bellum-translate
-description: Translate, complete, or correct Bellum Civile localization in this Bannerlord repository into Belarusian classical orthography using its local glossary. Use for edits to this mod's BYc text, titles, names, and terminology; use bannerlord-bellum-review for review-only requests.
+description: Translate Bellum Civile into Belarusian classical orthography using its local glossary, or build and update localized title presets from source XML. Use for BYc text, titles, names, and terminology. Use bannerlord-bellum-review for review-only requests.
 ---
 
 # Bellum Civile translation
@@ -38,7 +38,16 @@ For title work, use the English title table for ID pairing, the original XML for
 - Runtime `presetId` values are `by_anglicized`, `by_bannerkings`, and `by_immersive`; localization prefixes remain `anglicized`, `bannerkings`, and `immersive`. Ordinary translation does not rename either kind of ID.
 - Root `presetName` labels are plain text ending in `(BY)`. The existing `*.presetName` language-table entries are retained references unused by these runtime XML files; translating them alone does not change the MCM label. Do not insert localization markers into those labels automatically.
 
-When installation or loading is in scope, read [the title integration notes](<../../../пераклады/Belarusian.BellumCivile/TitleLocalization.README.md>). In the inspected Bellum Civile 1.4.1, its custom loader discovers `ModuleData/bellum_title_styles_*.xml` in sibling module folders; these presets do not require `<Xmls>` registrations in `SubModule.xml`. The dependency controls load order, and the user selects a distinct `(BY)` preset in MCM. Repeated `presetId` values are ignored. The current integration uses XML and language tables without runtime scripts, a translation DLL, or XSLT. Preserve that design unless the user requests a change, and verify the loader again if upstream behavior changes.
+When installation or loading is in scope, read [the title integration notes](<../../../пераклады/Belarusian.BellumCivile/пераклад/TitleLocalization.README.md>). In the inspected Bellum Civile 1.4.1, its custom loader discovers `ModuleData/bellum_title_styles_*.xml` in sibling module folders; these presets do not require `<Xmls>` registrations in `SubModule.xml`. The dependency controls load order, and the user selects a distinct `(BY)` preset in MCM. Repeated `presetId` values are ignored. The current integration uses XML and language tables without runtime scripts, a translation DLL, or XSLT. Preserve that design unless the user requests a change, and verify the loader again if upstream behavior changes.
+
+## Build or refresh Belarusian title presets from source XML
+
+Apply these steps when asked to build the presets or sync them with updated originals. For wording-only edits, use the existing BYc tables.
+
+1. For each requested style (`anglicized`, `bannerkings`, `immersive`), derive `ModuleData/bellum_title_styles_by_<style>.xml` from `пераклад/зыходнікі/bellum_title_styles_<style>.xml`. Keep the original file as the upstream reference. On `BellumFeudalTitles`, set `presetId` to `by_<style>` and use the matching plain `presetName` (`Anglicized (BY)`, `BannerKings (BY)`, or `Immersive (BY)`). Carry over `presetOrder` and the source structure, selectors, title IDs, tiers, and format fields.
+2. Put `{=id}` before the original text of each nonempty `TitleName/@name` and each nonempty localized Rank attribute listed above. Reuse an existing marker for the same field and use the ID patterns above for new fields. Use the original text as the fallback and escape XML attribute values as needed. For example, `name="Epiridis"` on BannerKings `TitleName id="county_epiris"` becomes `name="{=bannerkings.county_epiris.name}Epiridis"`.
+3. Sync `ModuleData/Languages/EN_template/std_bellum_title_styles_<style>_en.xml` with the marker IDs and their fallback text. Sync the matching BYc table by case-sensitive ID, carrying forward existing translations and reviewing them where the English meaning changed. Translate new entries using the glossaries below. Keep the existing `*.presetName` entries. Check the BYc file registration and apply the shared BYl policy when the Latin output is in scope. [Shared translation guidance](../bannerlord-translate/SKILL.md)
+4. Parse the output XML. Compare the preset with its original after removing localization markers and accounting for the two root label fields. Check that the preset IDs are unique, each marker resolves once in the matching English and registered Belarusian tables in scope, and each English entry matches its fallback. Review removed or renamed IDs and check for other references before dropping their table entries.
 
 ## Read and apply the glossaries
 
